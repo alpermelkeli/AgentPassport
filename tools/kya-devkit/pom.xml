@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0">
+  <modelVersion>4.0.0</modelVersion>
+  <parent>
+    <groupId>dev.kya</groupId>
+    <artifactId>agentpassport-relying-party</artifactId>
+    <version>0.1.0-SNAPSHOT</version>
+    <relativePath>../../pom.xml</relativePath>
+  </parent>
+  <artifactId>kya-devkit</artifactId>
+  <description>Development only: a stand-in passport authority and signing proxy that produce signed sample requests.</description>
+  <dependencies>
+    <dependency><groupId>tools.jackson.core</groupId><artifactId>jackson-databind</artifactId></dependency>
+  </dependencies>
+  <build><plugins><plugin>
+    <groupId>org.springframework.boot</groupId>
+    <artifactId>spring-boot-maven-plugin</artifactId>
+    <configuration><classifier>app</classifier><layout>ZIP</layout><mainClass>dev.kya.devkit.DemoClient</mainClass></configuration>
+  </plugin></plugins></build>
+</project>

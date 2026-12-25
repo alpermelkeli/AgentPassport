@@ -39,38 +39,62 @@ Table~\ref{tab:stride} lists threats grouped by the STRIDE categories.
 
 \begin{table}[H]
 \small
-\begin{tabularx}{\linewidth}{@{}L{2.1cm}L{4.4cm}Y@{}}
+\begin{tabularx}{\linewidth}{@{}lL{2.0cm}L{4.2cm}Y@{}}
 \toprule
-\textbf{Category} & \textbf{Threat} & \textbf{Mitigation}\\
+\textbf{ID} & \textbf{Category} & \textbf{Threat} & \textbf{Mitigation}\\
 \midrule
-Spoofing & A3 sends requests pretending to be a legitimate agent. & Requests must carry a PA-signed passport and a fresh signature with the key in \code{cnf}; neither can be produced outside the signing proxy (Example~4).\\
-Spoofing & A principal or A2 calls \code{ax-server} directly to launch a task without a passport check. & NetworkPolicy: only the admission proxy and \code{ax-controller} can reach \code{ax-server}.\\
-Spoofing & A2 tries to act as another task in the cluster. & Keys stay in the signing proxy; the proxy credential binds a connection to one task; optional source-address check.\\
-Tampering & Request body changed between signing proxy and relying party. & \code{content-digest} is covered by the signature; TLS on both legs.\\
-Tampering & A principal changes a running task, or a workspace it uses, after the passport was issued. & Updates go through the admission proxy; a changed manifest hash requires a new passport; referenced workspaces are locked while tasks run; gateways and models are operator-only.\\
-Tampering & Audit entries changed afterwards (A5). & Hash chain plus signed, published checkpoints.\\
-Repudiation & Principal claims ``my agent did not do that''. & Ledger links every request to passport, task, image, manifest and authenticated principal.\\
-Information disclosure & Relying parties learn who the principal is. & Pairwise pseudonymous principal identifiers when identity is not needed.\\
-Information disclosure & A2 exfiltrates workspace data to an attacker host. & The AX gateway allows only the signing proxy, which enforces the visa's host allowlist; unknown hosts are unreachable. (Exfiltration \emph{through} an allowed host remains possible; see below.)\\
-Denial of service & A2 floods relying parties or burns the model budget. & Rate limits and spend metering at the signing proxy; observer suspension (Example~3).\\
-Elevation of privilege & A1 makes the agent perform an action outside its mandate. & Visa enforced by verifier; step-up approvals for risky amounts; observer suspension (Example~2).\\
-Elevation of privilege & A principal or A2 widens a task's network access by editing its gateway or pointing \code{spec.gateway} elsewhere. & The admission proxy overrides \code{spec.gateway}; gateway changes are operator-only; the gateway is part of the manifest hash.\\
-Elevation of privilege & A sub-task gets more rights than its parent. & PA-enforced attenuation and budget reservation (Example~5).\\
-Elevation of privilege & A1 makes the agent write a persuasive justification so that the principal approves a harmful step-up. & The console separates verified facts (host, item, amount from the refused request) from the agent's justification, which is labelled as unverified; grants are bound to the exact request digest.\\
-Elevation of privilege & A4 grants overly broad visas. & Policy caps what any group can request; narrower requests are encouraged by templates; console shows the effective visa before launch.\\
+T-S1 & Spoofing & A3 sends requests pretending to be a legitimate agent. & Requests must carry a PA-signed passport and a fresh signature with the key in \code{cnf}; neither can be produced outside the signing proxy (Example~4).\\
+T-S2 & Spoofing & A principal or A2 calls \code{ax-server} directly to launch a task without a passport check. & NetworkPolicy: only the admission proxy and \code{ax-controller} can reach \code{ax-server}.\\
+T-S3 & Spoofing & A2 tries to act as another task in the cluster. & Keys stay in the signing proxy; the proxy credential binds a connection to one task; optional source-address check.\\
+T-T1 & Tampering & Request body changed between signing proxy and relying party. & \code{content-digest} is covered by the signature; TLS on both legs.\\
+T-T2 & Tampering & A principal changes a running task, or a workspace it uses, after the passport was issued. & Updates go through the admission proxy; a changed manifest hash requires a new passport; referenced workspaces are locked while tasks run; gateways and models are operator-only.\\
+T-T3 & Tampering & Audit entries changed afterwards (A5). & Hash chain plus signed, published checkpoints.\\
+T-R1 & Repudiation & Principal claims ``my agent did not do that''. & Ledger links every request to passport, task, image, manifest and authenticated principal.\\
+T-I1 & Information disclosure & Relying parties learn who the principal is. & Pairwise pseudonymous principal identifiers when identity is not needed.\\
+T-I2 & Information disclosure & A2 exfiltrates workspace data to an attacker host. & The AX gateway allows only the signing proxy, which enforces the visa's host allowlist; unknown hosts are unreachable. (Exfiltration \emph{through} an allowed host remains possible; see below.)\\
+T-D1 & Denial of service & A2 floods relying parties or burns the model budget. & Rate limits and spend metering at the signing proxy; observer suspension (Example~3).\\
+T-E1 & Elevation of privilege & A1 makes the agent perform an action outside its mandate. & Visa enforced by verifier; step-up approvals for risky amounts; observer suspension (Example~2).\\
+T-E2 & Elevation of privilege & A principal or A2 widens a task's network access by editing its gateway or pointing \code{spec.gateway} elsewhere. & The admission proxy overrides \code{spec.gateway}; gateway changes are operator-only; the gateway is part of the manifest hash.\\
+T-E3 & Elevation of privilege & A sub-task gets more rights than its parent. & PA-enforced attenuation and budget reservation (Example~5).\\
+T-E4 & Elevation of privilege & A1 makes the agent write a persuasive justification so that the principal approves a harmful step-up. & The console separates verified facts (host, item, amount from the refused request) from the agent's justification, which is labelled as unverified; grants are bound to the exact request digest.\\
+T-E5 & Elevation of privilege & A4 grants overly broad visas. & Policy caps what any group can request; narrower requests are encouraged by templates; console shows the effective visa before launch.\\
 \bottomrule
 \end{tabularx}
 \caption{STRIDE analysis of AgentPassport.}
 \label{tab:stride}
 \end{table}
 
+Table~\ref{tab:stride-new} adds threats found when the model was reviewed against the detailed component design. They concern the state that the signing proxy, the verifier and the observer keep between requests. The mitigations are requirements for these components; they are not implemented yet unless stated otherwise.
+
+\begin{table}[H]
+\small
+\begin{tabularx}{\linewidth}{@{}lL{2.0cm}L{4.2cm}Y@{}}
+\toprule
+\textbf{ID} & \textbf{Category} & \textbf{Threat} & \textbf{Mitigation}\\
+\midrule
+T-S4 & Spoofing & A3 replays a captured request within its 60~seconds to a second instance of the same relying party, which has not seen the nonce. & Instances of one service share their nonce store; otherwise the service documents the remaining window.\\
+T-S5 & Spoofing & A3 removes all KYA headers so that a request is treated like one from a human user. & \code{kya.mode=required} on endpoints meant only for agents; elsewhere the service's normal user authentication still applies.\\
+T-T4 & Tampering & A2 (through the runner's event endpoint) or a dishonest relying party reports false events to hide an attack or to get a task suspended. & The queue authenticates each sender; request outcomes are accepted only from the signing proxy and the verifier; denials are checked against the signing proxy's record of the same request; no event can raise the score.\\
+T-T5 & Tampering & Runs used as ``benign'' training data already contain an attack, so the anomaly model learns it as normal. & Train only on scripted or reviewed runs; keep rules independent of the model.\\
+T-D1a & Denial of service & A2 sends a flood of varied, allowed requests that raises only one feature, to which the anomaly model reacts weakly. & Explicit rate rule in the observer in addition to the signing proxy's rate limit.\\
+T-D2 & Denial of service & A2 sends many harmless requests after a denial to win back trust, or spreads attempts over a long time. & The score recovers with elapsed time, not with the number of events; the recovery rate is tuned against slow attacks.\\
+T-D3 & Denial of service & The passport authority is unreachable, so verifiers hold an old revocation list: they either block valid agents or accept revoked ones. & Signed list served from a replica or cache; a maximum list age after which verifiers fail closed; behaviour tested in the attack suite.\\
+T-D4 & Denial of service & The signing proxy restarts and loses all task keys, which stops every running task. & New keys and passports for active tasks after a restart; old passports are revoked.\\
+\bottomrule
+\end{tabularx}
+\caption{Threats added after reviewing the component design.}
+\label{tab:stride-new}
+\end{table}
+
+Each scenario in the attack-suite catalogue (\code{attacks/scenarios.yaml}) names the threat it tests, or the residual risk (RR) below that it demonstrates.
+
 \subsection{Residual risks and limitations}\label{sec:residual}
 
 We state openly what the design does \emph{not} solve:
 
 \begin{itemize}
-  \item \textbf{Misuse within the mandate.} If the visa allows ordering up to 500~TRY at a shop, a hijacked agent can still place a bad order for 480~TRY. KYA bounds the \emph{blast radius}; it does not guarantee that every in-scope action matches the principal's intent. Tight visas, low approval thresholds and the observer reduce, but do not remove, this risk.
-  \item \textbf{Exfiltration through allowed channels.} An agent allowed to post reviews could hide stolen data in a review text. Content inspection is out of scope.
+  \item \textbf{RR1: Misuse within the mandate.} If the visa allows ordering up to 500~TRY at a shop, a hijacked agent can still place a bad order for 480~TRY. KYA bounds the \emph{blast radius}; it does not guarantee that every in-scope action matches the principal's intent. Tight visas, low approval thresholds and the observer reduce, but do not remove, this risk.
+  \item \textbf{RR2: Exfiltration through allowed channels.} An agent allowed to post reviews could hide stolen data in a review text. Content inspection is out of scope.
   \item \textbf{Relying parties that do not verify.} The signature only helps services that check it. For others, the signing proxy's allowlist and metering still apply.
   \item \textbf{Trusted signing proxy.} Because it terminates TLS and holds task keys, a compromised signing proxy is a serious incident. We mitigate with a minimal code base, keys in memory only, short passport lifetimes and separate deployment; hardware-backed key storage is future work.
   \item \textbf{Egress enforcement depends on the platform.} If AX's gateway does not restrict sandbox egress to the signing proxy reliably (Section~\ref{sec:seams}), a malicious agent could bypass the proxy. Continuous gateway reconciliation is still on the AX roadmap. The evaluation reports which mode was used.

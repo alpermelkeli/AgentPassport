@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AgentPassport observer event",
+  "description": "DRAFT, to be agreed with the signing-proxy and verifier owners. One JSON object per event.",
+  "type": "object",
+  "required": ["event_id", "ts", "type", "source", "task", "image"],
+  "additionalProperties": false,
+  "properties": {
+    "event_id": {"type": "string", "minLength": 1},
+    "ts": {"type": "number", "description": "Unix time in seconds, set by the emitting component"},
+    "type": {"enum": ["egress.denied", "request.allowed", "request.denied", "approval.requested"]},
+    "source": {"enum": ["signing-proxy", "verifier", "runner"]},
+    "task": {"type": "string", "description": "AX task name including namespace"},
+    "image": {"type": "string", "description": "Image digest; selects the anomaly model"},
+    "request_id": {"type": "string", "description": "Same value in every event about one HTTP request (e.g. the RFC 9421 nonce)"},
+    "host": {"type": "string"},
+    "method": {"type": "string"},
+    "path": {"type": "string"},
+    "body_digest": {"type": "string", "description": "content-digest; never the body itself"},
+    "action": {"type": "string", "description": "Visa action the route maps to, e.g. order.create"},
+    "reason": {"enum": ["host_not_in_visa", "action_not_in_visa", "limit_exceeded", "approval_required", "bad_signature", "revoked", "expired"]},
+    "amount": {"type": "number", "minimum": 0},
+    "budget_total": {"type": "number", "exclusiveMinimum": 0},
+    "budget_spent": {"type": "number", "minimum": 0, "description": "Total spent after this request"}
+  }
+}
