@@ -16,5 +16,6 @@
     <module>tools/kya-devkit</module>
     <module>sdk/java/kya-verifier</module>
     <module>sdk/java/kya-spring-boot-starter</module>
+    <module>demo/shop</module>
   </modules>
 </project>
