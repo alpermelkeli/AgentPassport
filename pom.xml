@@ -17,5 +17,6 @@
     <module>sdk/java/kya-verifier</module>
     <module>sdk/java/kya-spring-boot-starter</module>
     <module>demo/shop</module>
+    <module>console/server</module>
   </modules>
 </project>
