@@ -1,0 +1,94 @@
+{
+  "items": [
+    {
+      "seq": 1,
+      "entry": {
+        "details": {
+          "gateway": "kya-egress-only"
+        },
+        "seq": 1,
+        "subject": {
+          "idp": "http://127.0.0.1:9100/idp",
+          "passport": "pp_1f0d6d72",
+          "principal": "alper@cs.example.edu",
+          "task": "shop-0001"
+        },
+        "time": "2026-12-24T17:48:22Z",
+        "type": "task.created"
+      },
+      "prev": "0000000000000000000000000000000000000000000000000000000000000000",
+      "hash": "fcb8ed86873ca020ba22c1620f785b1f13f1ff4d8028489cd3b96cc1b9d02e14"
+    },
+    {
+      "seq": 2,
+      "entry": {
+        "details": {
+          "expires": 1798141702
+        },
+        "seq": 2,
+        "subject": {
+          "idp": "http://127.0.0.1:9100/idp",
+          "passport": "pp_1f0d6d72",
+          "principal": "alper@cs.example.edu",
+          "task": "shop-0001"
+        },
+        "time": "2026-12-24T17:48:22Z",
+        "type": "passport.issued"
+      },
+      "prev": "fcb8ed86873ca020ba22c1620f785b1f13f1ff4d8028489cd3b96cc1b9d02e14",
+      "hash": "2c9d30607148084ecd5268791ece1721d2960331d7e2273b59568cb166348fea"
+    },
+    {
+      "seq": 3,
+      "entry": {
+        "details": {
+          "code": "action-not-allowed",
+          "path": "/ödeme/\"x\"",
+          "settled": false,
+          "status": 403
+        },
+        "seq": 3,
+        "subject": {
+          "idp": "http://127.0.0.1:9100/idp",
+          "passport": "pp_1f0d6d72",
+          "principal": "alper@cs.example.edu",
+          "task": "shop-0001"
+        },
+        "time": "2026-12-24T17:48:22Z",
+        "type": "request.denied"
+      },
+      "prev": "2c9d30607148084ecd5268791ece1721d2960331d7e2273b59568cb166348fea",
+      "hash": "4f3e6fdf01de02d33fd606d04ad59ce7bbf38c2e4994e232b15d8429ec3418de"
+    },
+    {
+      "seq": 4,
+      "entry": {
+        "details": {
+          "from": "0.80",
+          "reason": "request.denied",
+          "to": "0.60"
+        },
+        "seq": 4,
+        "subject": {
+          "idp": "http://127.0.0.1:9100/idp",
+          "passport": "pp_1f0d6d72",
+          "principal": "alper@cs.example.edu",
+          "task": "shop-0001"
+        },
+        "time": "2026-12-24T17:48:22Z",
+        "type": "trust.changed"
+      },
+      "prev": "4f3e6fdf01de02d33fd606d04ad59ce7bbf38c2e4994e232b15d8429ec3418de",
+      "hash": "3e1c63e62523d6892b79aee6d1ae45decba9b664b332e8cf8de51d517ef25326"
+    }
+  ],
+  "checkpoint": "eyJhbGciOiJFZERTQSIsInR5cCI6Imt5YS1jaGVja3BvaW50K2p3dCIsImtpZCI6IkNpTkxOR3lhc25mUElkNnB0djNxYzFJUU9SS2JUUF9TWmRnTzRMa2ROREUifQ.eyJpc3MiOiJodHRwOi8vMTI3LjAuMC4xOjkxMDAiLCJzZXEiOjQsImhhc2giOiIzZTFjNjNlNjI1MjNkNjg5MmI3OWFlZTZkMWFlNDVkZWNiYTliNjY0YjMzMmU4Y2Y4ZGU1MWQ1MTdlZjI1MzI2IiwiaWF0IjoxNzk4MTM0NTAyfQ.kwrQe9ChhDnV35yJ4LvhJZi3v8bNNM_4ZsaZ7QvCBsmPEfoN3E2yx7-3VNx5ifGLVqP23j_C75zgl8XfXI7VAw",
+  "keys": [
+    {
+      "kty": "OKP",
+      "crv": "Ed25519",
+      "x": "5ltNtEEMU7cEK6QL-I5Y4AYw6CzqeAodxvztzBcG7yg",
+      "kid": "CiNLNGyasnfPId6ptv3qc1IQORKbTP_SZdgO4LkdNDE"
+    }
+  ]
+}
