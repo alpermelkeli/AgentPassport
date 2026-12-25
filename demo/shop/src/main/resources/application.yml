@@ -1,0 +1,6 @@
+server:
+  address: 127.0.0.1
+  port: 8080
+kya:
+  issuer: http://127.0.0.1:9100   # the development authority; the real one will be https://pa.kya.dev
+  audience: shop.example.com

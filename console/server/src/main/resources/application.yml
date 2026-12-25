@@ -1,0 +1,27 @@
+server:
+  address: 127.0.0.1
+  port: 8090
+  servlet:
+    session:
+      timeout: 1h
+      cookie:
+        http-only: true
+        same-site: lax   # strict would drop the session on the way back from the login page
+console:
+  platform-url: http://127.0.0.1:9100
+  service-token: ${KYA_SERVICE_TOKEN}
+  operator-group: kya-operators
+spring:
+  security:
+    oauth2:
+      client:
+        registration:
+          sso:
+            client-id: kya-console
+            client-authentication-method: none   # public client, protected by PKCE
+            authorization-grant-type: authorization_code
+            redirect-uri: "{baseUrl}/login/oauth2/code/{registrationId}"
+            scope: openid
+        provider:
+          sso:
+            issuer-uri: http://127.0.0.1:9100/idp

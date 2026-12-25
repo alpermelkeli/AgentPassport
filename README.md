@@ -8,7 +8,14 @@ AgentPassport gives every AX task a verifiable passport, signs its outbound requ
 
 ## Status
 
-Proposal and system design, before implementation. This is a graduation project at Hacettepe University, Department of Computer Engineering. The repository currently holds the design document (Draft v0.3, October 2026), aligned with Google AX release v0.3.0, and the project proposal.
+Proposal and system design, with a first version of the relying-party side and the console. This is a graduation project at Hacettepe University, Department of Computer Engineering. The repository holds the design document (Draft v0.3, October 2026), aligned with Google AX release v0.3.0, and the project proposal.
+
+## Relying-party side and console
+
+The verifier SDKs for Spring Boot and Go, two demo services, the web console and an attack suite for this layer. They work with development stand-ins so far, not yet with the real passport authority and signing proxy.
+
+- [How to run and use them](docs/relying-party.md)
+- [Formats to agree on](integration/FORMATS.md), with a checker for the other components
 
 ## Design document
 

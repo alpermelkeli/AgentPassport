@@ -1,3 +1,12 @@
+# Java, Go and web build output
+target/
+node_modules/
+dist/
+.idea/
+*.iml
+/integration/kya-check
+/integration/integration-kit.zip
+
 # LaTeX build output
 *.aux
 *.fdb_latexmk

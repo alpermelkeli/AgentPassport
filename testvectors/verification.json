@@ -1,0 +1,1510 @@
+{
+  "description" : "Signed requests and the decision every KYA verifier must reach.",
+  "now" : 1798133898,
+  "issuer" : "https://pa.kya.dev",
+  "audience" : "shop.example.com",
+  "jwks" : {
+    "keys" : [ {
+      "kty" : "OKP",
+      "crv" : "Ed25519",
+      "x" : "uppZ7N160V0Yn7-ltYIMLAq30NGTcTxgzlvGvCz9JGA",
+      "kid" : "jut5StndL_gbMNYwnXFuRpQN60It40QLQ51VD-ZMgJw"
+    } ]
+  },
+  "revocations" : "eyJhbGciOiJFZERTQSIsInR5cCI6Imt5YS1yZXZvY2F0aW9ucytqd3QiLCJraWQiOiJqdXQ1U3RuZExfZ2JNTll3blhGdVJwUU42MEl0NDBRTFE1MVZELVpNZ0p3In0.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJpYXQiOjE3OTgxMzM4OTgsInJldm9rZWQiOlsicHBfNWY4NjkzNzgiXSwic3RlcF91cCI6WyJwcF8yZWRkZDk5NiJdfQ.NUC7iTUAY84viYq49LNnRehESxpD92WZ6PJ2U8VhQ4uODudWz9YHnKInprX6BnaGBHH5Nfoxtw7iM2sEKh36Ag",
+  "cases" : [ {
+    "name" : "read products",
+    "request" : {
+      "method" : "GET",
+      "authority" : "shop.example.com",
+      "path" : "/api/products",
+      "query" : null,
+      "headers" : {
+        "signature-agent" : "\"https://pa.kya.dev\"",
+        "kya-passport" : "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCIsImtpZCI6Imp1dDVTdG5kTF9nYk1OWXduWEZ1UnBRTjYwSXQ0MFFMUTUxVkQtWk1nSncifQ.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJzdWIiOiJzcGlmZmU6Ly9reWEuZGV2L25zL2RlZmF1bHQvdGFzay9zaG9wLTdmM2EiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoicHBfNmZiZDBkMTgiLCJpYXQiOjE3OTgxMzM4OTgsIm5iZiI6MTc5ODEzMzg5OCwiZXhwIjoxNzk4MTQxMDk4LCJjbmYiOnsiandrIjp7Imt0eSI6Ik9LUCIsImNydiI6IkVkMjU1MTkiLCJ4IjoiZG11SmZ5U0pkakxqbDRza2YtTURmZF9FcVpmTjBhS2M4b3ZPNWIzTjNETSIsImtpZCI6Ii13X01XajFXTjFpSmxNT0VDbm85ZHBQTHJDUFNwUHpkUm1CWVN5dVZDNzgifX0sImt5YSI6eyJ2ZXIiOiIwLjIiLCJ0YXNrIjp7ImF0ZXNwYWNlIjoiZGVmYXVsdCIsIm5hbWUiOiJzaG9wLTdmM2EiLCJnYXRld2F5Ijoia3lhLWVncmVzcy1vbmx5In0sInByaW5jaXBhbCI6eyJzdWIiOiJhbHBlckBjcy5leGFtcGxlLmVkdSIsImlkcCI6Imh0dHBzOi8vc3NvLmV4YW1wbGUuZWR1IiwiYXV0aF90aW1lIjoxNzk4MTMzMjk4LCJvcmciOiJoYWNldHRlcGUtY3MvZGVzaWduLXRlYW0ifSwidmlzYSI6eyJob3N0cyI6WyJzaG9wLmV4YW1wbGUuY29tIiwiYXBpLmxsbS5leGFtcGxlIl0sImFjdGlvbnMiOlt7Im5hbWUiOiJjYXRhbG9nLnJlYWQifSx7Im5hbWUiOiJvcmRlci5jcmVhdGUiLCJwZXJfcmVxdWVzdCI6eyJ2YWx1ZSI6NTAwLCJjdXJyZW5jeSI6IlRSWSJ9LCJ0b3RhbCI6eyJ2YWx1ZSI6MTAwMCwiY3VycmVuY3kiOiJUUlkifSwiYXBwcm92YWxfYWJvdmUiOnsidmFsdWUiOjMwMCwiY3VycmVuY3kiOiJUUlkifX1dfSwicGFyZW50IjpudWxsLCJzdGF0dXMiOiJodHRwczovL3BhLmt5YS5kZXYvc3RhdHVzL3BwXzZmYmQwZDE4In19.hLIVL1Ts5ZVohcPJZ7Twknu96GgH56usrK6yAp_-SL_6Pl5k3U4QRXVSMaUlg6E280Yf0XFPNbuJBX-fCoiTAQ",
+        "signature-input" : "sig1=(\"@method\" \"@authority\" \"@path\" \"signature-agent\" \"kya-passport\");created=1798133898;expires=1798133958;keyid=\"-w_MWj1WN1iJlMOECno9dpPLrCPSpPzdRmBYSyuVC78\";nonce=\"f6b2e8f0-6d69-4a52-b713-338e477a28a4\";tag=\"web-bot-auth\"",
+        "signature" : "sig1=:HfjlZpXLRhkS+5FKdfdRJDlwvedgJGkVTjHPXNaBzqLdSJDg4wlTmIq1bpkNYV7JTdReDANPYT5gu1qhm0UCDg==:"
+      },
+      "body" : ""
+    },
+    "request_digest" : "sha-256=:ow/YVPEsf1EJw+QRlslliL2gZj5XD8gYWy6nFTojuyQ=:",
+    "action" : "catalog.read",
+    "amount" : null,
+    "currency" : "TRY",
+    "expect" : {
+      "status" : 200,
+      "code" : "allowed"
+    }
+  }, {
+    "name" : "order within limits",
+    "request" : {
+      "method" : "POST",
+      "authority" : "shop.example.com",
+      "path" : "/api/orders",
+      "query" : null,
+      "headers" : {
+        "signature-agent" : "\"https://pa.kya.dev\"",
+        "kya-passport" : "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCIsImtpZCI6Imp1dDVTdG5kTF9nYk1OWXduWEZ1UnBRTjYwSXQ0MFFMUTUxVkQtWk1nSncifQ.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJzdWIiOiJzcGlmZmU6Ly9reWEuZGV2L25zL2RlZmF1bHQvdGFzay9zaG9wLTdmM2EiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoicHBfNmZiZDBkMTgiLCJpYXQiOjE3OTgxMzM4OTgsIm5iZiI6MTc5ODEzMzg5OCwiZXhwIjoxNzk4MTQxMDk4LCJjbmYiOnsiandrIjp7Imt0eSI6Ik9LUCIsImNydiI6IkVkMjU1MTkiLCJ4IjoiZG11SmZ5U0pkakxqbDRza2YtTURmZF9FcVpmTjBhS2M4b3ZPNWIzTjNETSIsImtpZCI6Ii13X01XajFXTjFpSmxNT0VDbm85ZHBQTHJDUFNwUHpkUm1CWVN5dVZDNzgifX0sImt5YSI6eyJ2ZXIiOiIwLjIiLCJ0YXNrIjp7ImF0ZXNwYWNlIjoiZGVmYXVsdCIsIm5hbWUiOiJzaG9wLTdmM2EiLCJnYXRld2F5Ijoia3lhLWVncmVzcy1vbmx5In0sInByaW5jaXBhbCI6eyJzdWIiOiJhbHBlckBjcy5leGFtcGxlLmVkdSIsImlkcCI6Imh0dHBzOi8vc3NvLmV4YW1wbGUuZWR1IiwiYXV0aF90aW1lIjoxNzk4MTMzMjk4LCJvcmciOiJoYWNldHRlcGUtY3MvZGVzaWduLXRlYW0ifSwidmlzYSI6eyJob3N0cyI6WyJzaG9wLmV4YW1wbGUuY29tIiwiYXBpLmxsbS5leGFtcGxlIl0sImFjdGlvbnMiOlt7Im5hbWUiOiJjYXRhbG9nLnJlYWQifSx7Im5hbWUiOiJvcmRlci5jcmVhdGUiLCJwZXJfcmVxdWVzdCI6eyJ2YWx1ZSI6NTAwLCJjdXJyZW5jeSI6IlRSWSJ9LCJ0b3RhbCI6eyJ2YWx1ZSI6MTAwMCwiY3VycmVuY3kiOiJUUlkifSwiYXBwcm92YWxfYWJvdmUiOnsidmFsdWUiOjMwMCwiY3VycmVuY3kiOiJUUlkifX1dfSwicGFyZW50IjpudWxsLCJzdGF0dXMiOiJodHRwczovL3BhLmt5YS5kZXYvc3RhdHVzL3BwXzZmYmQwZDE4In19.hLIVL1Ts5ZVohcPJZ7Twknu96GgH56usrK6yAp_-SL_6Pl5k3U4QRXVSMaUlg6E280Yf0XFPNbuJBX-fCoiTAQ",
+        "content-digest" : "sha-256=:1kkRLdU8U+XMPcexbsTKtU/6UmjqBLHQG6rCewtum90=:",
+        "signature-input" : "sig1=(\"@method\" \"@authority\" \"@path\" \"signature-agent\" \"kya-passport\" \"content-digest\");created=1798133898;expires=1798133958;keyid=\"-w_MWj1WN1iJlMOECno9dpPLrCPSpPzdRmBYSyuVC78\";nonce=\"38e3ebef-415c-431f-b2a2-e82bcf2b93d2\";tag=\"web-bot-auth\"",
+        "signature" : "sig1=:Mph+yWbR60rkhSloKps0SuO9o2fmp6Tp8wD/vnaCngsQU+ExOIU0/BO/XZZ44Ac5HhkwiUuihabN5L0yColhAw==:"
+      },
+      "body" : "{\"item\":\"usb-c-cable\",\"qty\":2,\"amount\":180}"
+    },
+    "request_digest" : "sha-256=:qV5poGnJql6yJIDj0yavlDZJWUc4/6Oqvqu/v1OTLFE=:",
+    "action" : "order.create",
+    "amount" : "180",
+    "currency" : "TRY",
+    "expect" : {
+      "status" : 200,
+      "code" : "allowed"
+    }
+  }, {
+    "name" : "order exactly at the approval threshold",
+    "request" : {
+      "method" : "POST",
+      "authority" : "shop.example.com",
+      "path" : "/api/orders",
+      "query" : null,
+      "headers" : {
+        "signature-agent" : "\"https://pa.kya.dev\"",
+        "kya-passport" : "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCIsImtpZCI6Imp1dDVTdG5kTF9nYk1OWXduWEZ1UnBRTjYwSXQ0MFFMUTUxVkQtWk1nSncifQ.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJzdWIiOiJzcGlmZmU6Ly9reWEuZGV2L25zL2RlZmF1bHQvdGFzay9zaG9wLTdmM2EiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoicHBfNmZiZDBkMTgiLCJpYXQiOjE3OTgxMzM4OTgsIm5iZiI6MTc5ODEzMzg5OCwiZXhwIjoxNzk4MTQxMDk4LCJjbmYiOnsiandrIjp7Imt0eSI6Ik9LUCIsImNydiI6IkVkMjU1MTkiLCJ4IjoiZG11SmZ5U0pkakxqbDRza2YtTURmZF9FcVpmTjBhS2M4b3ZPNWIzTjNETSIsImtpZCI6Ii13X01XajFXTjFpSmxNT0VDbm85ZHBQTHJDUFNwUHpkUm1CWVN5dVZDNzgifX0sImt5YSI6eyJ2ZXIiOiIwLjIiLCJ0YXNrIjp7ImF0ZXNwYWNlIjoiZGVmYXVsdCIsIm5hbWUiOiJzaG9wLTdmM2EiLCJnYXRld2F5Ijoia3lhLWVncmVzcy1vbmx5In0sInByaW5jaXBhbCI6eyJzdWIiOiJhbHBlckBjcy5leGFtcGxlLmVkdSIsImlkcCI6Imh0dHBzOi8vc3NvLmV4YW1wbGUuZWR1IiwiYXV0aF90aW1lIjoxNzk4MTMzMjk4LCJvcmciOiJoYWNldHRlcGUtY3MvZGVzaWduLXRlYW0ifSwidmlzYSI6eyJob3N0cyI6WyJzaG9wLmV4YW1wbGUuY29tIiwiYXBpLmxsbS5leGFtcGxlIl0sImFjdGlvbnMiOlt7Im5hbWUiOiJjYXRhbG9nLnJlYWQifSx7Im5hbWUiOiJvcmRlci5jcmVhdGUiLCJwZXJfcmVxdWVzdCI6eyJ2YWx1ZSI6NTAwLCJjdXJyZW5jeSI6IlRSWSJ9LCJ0b3RhbCI6eyJ2YWx1ZSI6MTAwMCwiY3VycmVuY3kiOiJUUlkifSwiYXBwcm92YWxfYWJvdmUiOnsidmFsdWUiOjMwMCwiY3VycmVuY3kiOiJUUlkifX1dfSwicGFyZW50IjpudWxsLCJzdGF0dXMiOiJodHRwczovL3BhLmt5YS5kZXYvc3RhdHVzL3BwXzZmYmQwZDE4In19.hLIVL1Ts5ZVohcPJZ7Twknu96GgH56usrK6yAp_-SL_6Pl5k3U4QRXVSMaUlg6E280Yf0XFPNbuJBX-fCoiTAQ",
+        "content-digest" : "sha-256=:1kkRLdU8U+XMPcexbsTKtU/6UmjqBLHQG6rCewtum90=:",
+        "signature-input" : "sig1=(\"@method\" \"@authority\" \"@path\" \"signature-agent\" \"kya-passport\" \"content-digest\");created=1798133898;expires=1798133958;keyid=\"-w_MWj1WN1iJlMOECno9dpPLrCPSpPzdRmBYSyuVC78\";nonce=\"762015bf-c4ed-4ed7-a7f8-b14f4720ecce\";tag=\"web-bot-auth\"",
+        "signature" : "sig1=:1K05zqqGNEXGskbP4yeTMeXacHADGqxI1p5hu4s3L2tOumjWNW1YuK3L1MT/+5UC5auUZfmGezYC15C8t3KiCw==:"
+      },
+      "body" : "{\"item\":\"usb-c-cable\",\"qty\":2,\"amount\":180}"
+    },
+    "request_digest" : "sha-256=:qV5poGnJql6yJIDj0yavlDZJWUc4/6Oqvqu/v1OTLFE=:",
+    "action" : "order.create",
+    "amount" : "300",
+    "currency" : "TRY",
+    "expect" : {
+      "status" : 200,
+      "code" : "allowed"
+    }
+  }, {
+    "name" : "decimal amount",
+    "request" : {
+      "method" : "POST",
+      "authority" : "shop.example.com",
+      "path" : "/api/orders",
+      "query" : null,
+      "headers" : {
+        "signature-agent" : "\"https://pa.kya.dev\"",
+        "kya-passport" : "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCIsImtpZCI6Imp1dDVTdG5kTF9nYk1OWXduWEZ1UnBRTjYwSXQ0MFFMUTUxVkQtWk1nSncifQ.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJzdWIiOiJzcGlmZmU6Ly9reWEuZGV2L25zL2RlZmF1bHQvdGFzay9zaG9wLTdmM2EiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoicHBfNmZiZDBkMTgiLCJpYXQiOjE3OTgxMzM4OTgsIm5iZiI6MTc5ODEzMzg5OCwiZXhwIjoxNzk4MTQxMDk4LCJjbmYiOnsiandrIjp7Imt0eSI6Ik9LUCIsImNydiI6IkVkMjU1MTkiLCJ4IjoiZG11SmZ5U0pkakxqbDRza2YtTURmZF9FcVpmTjBhS2M4b3ZPNWIzTjNETSIsImtpZCI6Ii13X01XajFXTjFpSmxNT0VDbm85ZHBQTHJDUFNwUHpkUm1CWVN5dVZDNzgifX0sImt5YSI6eyJ2ZXIiOiIwLjIiLCJ0YXNrIjp7ImF0ZXNwYWNlIjoiZGVmYXVsdCIsIm5hbWUiOiJzaG9wLTdmM2EiLCJnYXRld2F5Ijoia3lhLWVncmVzcy1vbmx5In0sInByaW5jaXBhbCI6eyJzdWIiOiJhbHBlckBjcy5leGFtcGxlLmVkdSIsImlkcCI6Imh0dHBzOi8vc3NvLmV4YW1wbGUuZWR1IiwiYXV0aF90aW1lIjoxNzk4MTMzMjk4LCJvcmciOiJoYWNldHRlcGUtY3MvZGVzaWduLXRlYW0ifSwidmlzYSI6eyJob3N0cyI6WyJzaG9wLmV4YW1wbGUuY29tIiwiYXBpLmxsbS5leGFtcGxlIl0sImFjdGlvbnMiOlt7Im5hbWUiOiJjYXRhbG9nLnJlYWQifSx7Im5hbWUiOiJvcmRlci5jcmVhdGUiLCJwZXJfcmVxdWVzdCI6eyJ2YWx1ZSI6NTAwLCJjdXJyZW5jeSI6IlRSWSJ9LCJ0b3RhbCI6eyJ2YWx1ZSI6MTAwMCwiY3VycmVuY3kiOiJUUlkifSwiYXBwcm92YWxfYWJvdmUiOnsidmFsdWUiOjMwMCwiY3VycmVuY3kiOiJUUlkifX1dfSwicGFyZW50IjpudWxsLCJzdGF0dXMiOiJodHRwczovL3BhLmt5YS5kZXYvc3RhdHVzL3BwXzZmYmQwZDE4In19.hLIVL1Ts5ZVohcPJZ7Twknu96GgH56usrK6yAp_-SL_6Pl5k3U4QRXVSMaUlg6E280Yf0XFPNbuJBX-fCoiTAQ",
+        "content-digest" : "sha-256=:1kkRLdU8U+XMPcexbsTKtU/6UmjqBLHQG6rCewtum90=:",
+        "signature-input" : "sig1=(\"@method\" \"@authority\" \"@path\" \"signature-agent\" \"kya-passport\" \"content-digest\");created=1798133898;expires=1798133958;keyid=\"-w_MWj1WN1iJlMOECno9dpPLrCPSpPzdRmBYSyuVC78\";nonce=\"7b9d71e1-656a-41c7-bf04-9a6bbc241dd4\";tag=\"web-bot-auth\"",
+        "signature" : "sig1=:X0ou9SLrgjfSzm4YoB21NduOsxbUJSU4pUoL3WNQX01pAsD5QkGqIsZ6IzojDjzJaK/eF6Ce4V6p6Efu5MPBDw==:"
+      },
+      "body" : "{\"item\":\"usb-c-cable\",\"qty\":2,\"amount\":180}"
+    },
+    "request_digest" : "sha-256=:qV5poGnJql6yJIDj0yavlDZJWUc4/6Oqvqu/v1OTLFE=:",
+    "action" : "order.create",
+    "amount" : "299.99",
+    "currency" : "TRY",
+    "expect" : {
+      "status" : 200,
+      "code" : "allowed"
+    }
+  }, {
+    "name" : "signed query",
+    "request" : {
+      "method" : "GET",
+      "authority" : "shop.example.com",
+      "path" : "/api/products",
+      "query" : "q=usb-c&page=2",
+      "headers" : {
+        "signature-agent" : "\"https://pa.kya.dev\"",
+        "kya-passport" : "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCIsImtpZCI6Imp1dDVTdG5kTF9nYk1OWXduWEZ1UnBRTjYwSXQ0MFFMUTUxVkQtWk1nSncifQ.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJzdWIiOiJzcGlmZmU6Ly9reWEuZGV2L25zL2RlZmF1bHQvdGFzay9zaG9wLTdmM2EiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoicHBfNmZiZDBkMTgiLCJpYXQiOjE3OTgxMzM4OTgsIm5iZiI6MTc5ODEzMzg5OCwiZXhwIjoxNzk4MTQxMDk4LCJjbmYiOnsiandrIjp7Imt0eSI6Ik9LUCIsImNydiI6IkVkMjU1MTkiLCJ4IjoiZG11SmZ5U0pkakxqbDRza2YtTURmZF9FcVpmTjBhS2M4b3ZPNWIzTjNETSIsImtpZCI6Ii13X01XajFXTjFpSmxNT0VDbm85ZHBQTHJDUFNwUHpkUm1CWVN5dVZDNzgifX0sImt5YSI6eyJ2ZXIiOiIwLjIiLCJ0YXNrIjp7ImF0ZXNwYWNlIjoiZGVmYXVsdCIsIm5hbWUiOiJzaG9wLTdmM2EiLCJnYXRld2F5Ijoia3lhLWVncmVzcy1vbmx5In0sInByaW5jaXBhbCI6eyJzdWIiOiJhbHBlckBjcy5leGFtcGxlLmVkdSIsImlkcCI6Imh0dHBzOi8vc3NvLmV4YW1wbGUuZWR1IiwiYXV0aF90aW1lIjoxNzk4MTMzMjk4LCJvcmciOiJoYWNldHRlcGUtY3MvZGVzaWduLXRlYW0ifSwidmlzYSI6eyJob3N0cyI6WyJzaG9wLmV4YW1wbGUuY29tIiwiYXBpLmxsbS5leGFtcGxlIl0sImFjdGlvbnMiOlt7Im5hbWUiOiJjYXRhbG9nLnJlYWQifSx7Im5hbWUiOiJvcmRlci5jcmVhdGUiLCJwZXJfcmVxdWVzdCI6eyJ2YWx1ZSI6NTAwLCJjdXJyZW5jeSI6IlRSWSJ9LCJ0b3RhbCI6eyJ2YWx1ZSI6MTAwMCwiY3VycmVuY3kiOiJUUlkifSwiYXBwcm92YWxfYWJvdmUiOnsidmFsdWUiOjMwMCwiY3VycmVuY3kiOiJUUlkifX1dfSwicGFyZW50IjpudWxsLCJzdGF0dXMiOiJodHRwczovL3BhLmt5YS5kZXYvc3RhdHVzL3BwXzZmYmQwZDE4In19.hLIVL1Ts5ZVohcPJZ7Twknu96GgH56usrK6yAp_-SL_6Pl5k3U4QRXVSMaUlg6E280Yf0XFPNbuJBX-fCoiTAQ",
+        "signature-input" : "sig1=(\"@method\" \"@authority\" \"@path\" \"@query\" \"signature-agent\" \"kya-passport\");created=1798133898;expires=1798133958;keyid=\"-w_MWj1WN1iJlMOECno9dpPLrCPSpPzdRmBYSyuVC78\";nonce=\"3d868e18-b9f1-47d5-b0cd-1fccaa3b01cb\";tag=\"web-bot-auth\"",
+        "signature" : "sig1=:mvh+AmA+xEWk9Ks2YXdEfAzirUDP6FJK5Iut3hUM1AN8rk4dnuXhgr6JT7D9ve46C7umi0aBlCgRt3gcBaKtCw==:"
+      },
+      "body" : ""
+    },
+    "request_digest" : "sha-256=:jJv1GOj9/R2weB58LLvaZQsBO3YC4h9smD8+lOWylWE=:",
+    "action" : "catalog.read",
+    "amount" : null,
+    "currency" : "TRY",
+    "expect" : {
+      "status" : 200,
+      "code" : "allowed"
+    }
+  }, {
+    "name" : "audience list",
+    "request" : {
+      "method" : "POST",
+      "authority" : "shop.example.com",
+      "path" : "/api/orders",
+      "query" : null,
+      "headers" : {
+        "signature-agent" : "\"https://pa.kya.dev\"",
+        "kya-passport" : "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCIsImtpZCI6Imp1dDVTdG5kTF9nYk1OWXduWEZ1UnBRTjYwSXQ0MFFMUTUxVkQtWk1nSncifQ.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJzdWIiOiJzcGlmZmU6Ly9reWEuZGV2L25zL2RlZmF1bHQvdGFzay9zaG9wLTdmM2EiLCJhdWQiOlsiYmFuay5leGFtcGxlLmNvbSIsInNob3AuZXhhbXBsZS5jb20iXSwianRpIjoicHBfZjM5YTQ3ZGIiLCJpYXQiOjE3OTgxMzM4OTgsIm5iZiI6MTc5ODEzMzg5OCwiZXhwIjoxNzk4MTQxMDk4LCJjbmYiOnsiandrIjp7Imt0eSI6Ik9LUCIsImNydiI6IkVkMjU1MTkiLCJ4IjoiaURfc3dmODZnM2lvVG5ZNjZNdmI4OXZOWUhfbHI0OUdQQldWMTF1a2JOQSIsImtpZCI6IkZucXhjbXhGaVNZX3lORFo2eWpJRy1RclVGUGs0WDJGZnEwaUJIRGQ4dTQifX0sImt5YSI6eyJ2ZXIiOiIwLjIiLCJ0YXNrIjp7ImF0ZXNwYWNlIjoiZGVmYXVsdCIsIm5hbWUiOiJzaG9wLTdmM2EiLCJnYXRld2F5Ijoia3lhLWVncmVzcy1vbmx5In0sInByaW5jaXBhbCI6eyJzdWIiOiJhbHBlckBjcy5leGFtcGxlLmVkdSIsImlkcCI6Imh0dHBzOi8vc3NvLmV4YW1wbGUuZWR1IiwiYXV0aF90aW1lIjoxNzk4MTMzMjk4LCJvcmciOiJoYWNldHRlcGUtY3MvZGVzaWduLXRlYW0ifSwidmlzYSI6eyJob3N0cyI6WyJzaG9wLmV4YW1wbGUuY29tIiwiYXBpLmxsbS5leGFtcGxlIl0sImFjdGlvbnMiOlt7Im5hbWUiOiJjYXRhbG9nLnJlYWQifSx7Im5hbWUiOiJvcmRlci5jcmVhdGUiLCJwZXJfcmVxdWVzdCI6eyJ2YWx1ZSI6NTAwLCJjdXJyZW5jeSI6IlRSWSJ9LCJ0b3RhbCI6eyJ2YWx1ZSI6MTAwMCwiY3VycmVuY3kiOiJUUlkifSwiYXBwcm92YWxfYWJvdmUiOnsidmFsdWUiOjMwMCwiY3VycmVuY3kiOiJUUlkifX1dfSwicGFyZW50IjpudWxsLCJzdGF0dXMiOiJodHRwczovL3BhLmt5YS5kZXYvc3RhdHVzL3BwX2YzOWE0N2RiIn19.MtrbYIg7OwTTHh_KjqELjp2umxWKGrT0V2vNsmOOyvayqEqHvyvEOa7gbvJq1ji9b4g5odtkoF6K1LKwJYljCg",
+        "content-digest" : "sha-256=:1kkRLdU8U+XMPcexbsTKtU/6UmjqBLHQG6rCewtum90=:",
+        "signature-input" : "sig1=(\"@method\" \"@authority\" \"@path\" \"signature-agent\" \"kya-passport\" \"content-digest\");created=1798133898;expires=1798133958;keyid=\"FnqxcmxFiSY_yNDZ6yjIG-QrUFPk4X2Ffq0iBHDd8u4\";nonce=\"5da35503-5f5a-4ca9-b329-66b7cc8272ac\";tag=\"web-bot-auth\"",
+        "signature" : "sig1=:KkpBF0yfRhI/FlzX5EjcUARBitcLuVWIKN5pc4QDzoaebxKvB/iOH+aA+fQPn9aQsgVB7j7Hhl+Mg4Rf+WXLBQ==:"
+      },
+      "body" : "{\"item\":\"usb-c-cable\",\"qty\":2,\"amount\":180}"
+    },
+    "request_digest" : "sha-256=:qV5poGnJql6yJIDj0yavlDZJWUc4/6Oqvqu/v1OTLFE=:",
+    "action" : "order.create",
+    "amount" : "180",
+    "currency" : "TRY",
+    "expect" : {
+      "status" : 200,
+      "code" : "allowed"
+    }
+  }, {
+    "name" : "signature does not cover @method",
+    "request" : {
+      "method" : "POST",
+      "authority" : "shop.example.com",
+      "path" : "/api/orders",
+      "query" : null,
+      "headers" : {
+        "signature-agent" : "\"https://pa.kya.dev\"",
+        "kya-passport" : "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCIsImtpZCI6Imp1dDVTdG5kTF9nYk1OWXduWEZ1UnBRTjYwSXQ0MFFMUTUxVkQtWk1nSncifQ.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJzdWIiOiJzcGlmZmU6Ly9reWEuZGV2L25zL2RlZmF1bHQvdGFzay9zaG9wLTdmM2EiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoicHBfNmZiZDBkMTgiLCJpYXQiOjE3OTgxMzM4OTgsIm5iZiI6MTc5ODEzMzg5OCwiZXhwIjoxNzk4MTQxMDk4LCJjbmYiOnsiandrIjp7Imt0eSI6Ik9LUCIsImNydiI6IkVkMjU1MTkiLCJ4IjoiZG11SmZ5U0pkakxqbDRza2YtTURmZF9FcVpmTjBhS2M4b3ZPNWIzTjNETSIsImtpZCI6Ii13X01XajFXTjFpSmxNT0VDbm85ZHBQTHJDUFNwUHpkUm1CWVN5dVZDNzgifX0sImt5YSI6eyJ2ZXIiOiIwLjIiLCJ0YXNrIjp7ImF0ZXNwYWNlIjoiZGVmYXVsdCIsIm5hbWUiOiJzaG9wLTdmM2EiLCJnYXRld2F5Ijoia3lhLWVncmVzcy1vbmx5In0sInByaW5jaXBhbCI6eyJzdWIiOiJhbHBlckBjcy5leGFtcGxlLmVkdSIsImlkcCI6Imh0dHBzOi8vc3NvLmV4YW1wbGUuZWR1IiwiYXV0aF90aW1lIjoxNzk4MTMzMjk4LCJvcmciOiJoYWNldHRlcGUtY3MvZGVzaWduLXRlYW0ifSwidmlzYSI6eyJob3N0cyI6WyJzaG9wLmV4YW1wbGUuY29tIiwiYXBpLmxsbS5leGFtcGxlIl0sImFjdGlvbnMiOlt7Im5hbWUiOiJjYXRhbG9nLnJlYWQifSx7Im5hbWUiOiJvcmRlci5jcmVhdGUiLCJwZXJfcmVxdWVzdCI6eyJ2YWx1ZSI6NTAwLCJjdXJyZW5jeSI6IlRSWSJ9LCJ0b3RhbCI6eyJ2YWx1ZSI6MTAwMCwiY3VycmVuY3kiOiJUUlkifSwiYXBwcm92YWxfYWJvdmUiOnsidmFsdWUiOjMwMCwiY3VycmVuY3kiOiJUUlkifX1dfSwicGFyZW50IjpudWxsLCJzdGF0dXMiOiJodHRwczovL3BhLmt5YS5kZXYvc3RhdHVzL3BwXzZmYmQwZDE4In19.hLIVL1Ts5ZVohcPJZ7Twknu96GgH56usrK6yAp_-SL_6Pl5k3U4QRXVSMaUlg6E280Yf0XFPNbuJBX-fCoiTAQ",
+        "content-digest" : "sha-256=:1kkRLdU8U+XMPcexbsTKtU/6UmjqBLHQG6rCewtum90=:",
+        "signature-input" : "sig1=(\"@authority\" \"@path\" \"signature-agent\" \"kya-passport\" \"content-digest\");created=1798133898;expires=1798133958;keyid=\"-w_MWj1WN1iJlMOECno9dpPLrCPSpPzdRmBYSyuVC78\";nonce=\"07477e5c-b544-41ee-9734-c14708f5f361\";tag=\"web-bot-auth\"",
+        "signature" : "sig1=:F0sbtpBPEK9ENxGMfYcjNFtJk+nkqgYk8ScCLxrkZ/6YXKCT8NLngKyjP0wj1OVF3ebP1kyuamgl01vKOdO9BQ==:"
+      },
+      "body" : "{\"item\":\"usb-c-cable\",\"qty\":2,\"amount\":180}"
+    },
+    "request_digest" : "sha-256=:qV5poGnJql6yJIDj0yavlDZJWUc4/6Oqvqu/v1OTLFE=:",
+    "action" : "order.create",
+    "amount" : "180",
+    "currency" : "TRY",
+    "expect" : {
+      "status" : 401,
+      "code" : "signature-invalid"
+    }
+  }, {
+    "name" : "signature does not cover @authority",
+    "request" : {
+      "method" : "POST",
+      "authority" : "shop.example.com",
+      "path" : "/api/orders",
+      "query" : null,
+      "headers" : {
+        "signature-agent" : "\"https://pa.kya.dev\"",
+        "kya-passport" : "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCIsImtpZCI6Imp1dDVTdG5kTF9nYk1OWXduWEZ1UnBRTjYwSXQ0MFFMUTUxVkQtWk1nSncifQ.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJzdWIiOiJzcGlmZmU6Ly9reWEuZGV2L25zL2RlZmF1bHQvdGFzay9zaG9wLTdmM2EiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoicHBfNmZiZDBkMTgiLCJpYXQiOjE3OTgxMzM4OTgsIm5iZiI6MTc5ODEzMzg5OCwiZXhwIjoxNzk4MTQxMDk4LCJjbmYiOnsiandrIjp7Imt0eSI6Ik9LUCIsImNydiI6IkVkMjU1MTkiLCJ4IjoiZG11SmZ5U0pkakxqbDRza2YtTURmZF9FcVpmTjBhS2M4b3ZPNWIzTjNETSIsImtpZCI6Ii13X01XajFXTjFpSmxNT0VDbm85ZHBQTHJDUFNwUHpkUm1CWVN5dVZDNzgifX0sImt5YSI6eyJ2ZXIiOiIwLjIiLCJ0YXNrIjp7ImF0ZXNwYWNlIjoiZGVmYXVsdCIsIm5hbWUiOiJzaG9wLTdmM2EiLCJnYXRld2F5Ijoia3lhLWVncmVzcy1vbmx5In0sInByaW5jaXBhbCI6eyJzdWIiOiJhbHBlckBjcy5leGFtcGxlLmVkdSIsImlkcCI6Imh0dHBzOi8vc3NvLmV4YW1wbGUuZWR1IiwiYXV0aF90aW1lIjoxNzk4MTMzMjk4LCJvcmciOiJoYWNldHRlcGUtY3MvZGVzaWduLXRlYW0ifSwidmlzYSI6eyJob3N0cyI6WyJzaG9wLmV4YW1wbGUuY29tIiwiYXBpLmxsbS5leGFtcGxlIl0sImFjdGlvbnMiOlt7Im5hbWUiOiJjYXRhbG9nLnJlYWQifSx7Im5hbWUiOiJvcmRlci5jcmVhdGUiLCJwZXJfcmVxdWVzdCI6eyJ2YWx1ZSI6NTAwLCJjdXJyZW5jeSI6IlRSWSJ9LCJ0b3RhbCI6eyJ2YWx1ZSI6MTAwMCwiY3VycmVuY3kiOiJUUlkifSwiYXBwcm92YWxfYWJvdmUiOnsidmFsdWUiOjMwMCwiY3VycmVuY3kiOiJUUlkifX1dfSwicGFyZW50IjpudWxsLCJzdGF0dXMiOiJodHRwczovL3BhLmt5YS5kZXYvc3RhdHVzL3BwXzZmYmQwZDE4In19.hLIVL1Ts5ZVohcPJZ7Twknu96GgH56usrK6yAp_-SL_6Pl5k3U4QRXVSMaUlg6E280Yf0XFPNbuJBX-fCoiTAQ",
+        "content-digest" : "sha-256=:1kkRLdU8U+XMPcexbsTKtU/6UmjqBLHQG6rCewtum90=:",
+        "signature-input" : "sig1=(\"@method\" \"@path\" \"signature-agent\" \"kya-passport\" \"content-digest\");created=1798133898;expires=1798133958;keyid=\"-w_MWj1WN1iJlMOECno9dpPLrCPSpPzdRmBYSyuVC78\";nonce=\"1fd1ef0d-6e92-4c76-930e-23cc4480b4ee\";tag=\"web-bot-auth\"",
+        "signature" : "sig1=:oTG+m9MG1I13NgLew7l1Y/jRGKLp/UwMjzll7SB85VnKvyaPzkMFAcKSsdR97WJ7HLloTdMYKb4CGa8e6SqMBg==:"
+      },
+      "body" : "{\"item\":\"usb-c-cable\",\"qty\":2,\"amount\":180}"
+    },
+    "request_digest" : "sha-256=:qV5poGnJql6yJIDj0yavlDZJWUc4/6Oqvqu/v1OTLFE=:",
+    "action" : "order.create",
+    "amount" : "180",
+    "currency" : "TRY",
+    "expect" : {
+      "status" : 401,
+      "code" : "signature-invalid"
+    }
+  }, {
+    "name" : "signature does not cover @path",
+    "request" : {
+      "method" : "POST",
+      "authority" : "shop.example.com",
+      "path" : "/api/orders",
+      "query" : null,
+      "headers" : {
+        "signature-agent" : "\"https://pa.kya.dev\"",
+        "kya-passport" : "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCIsImtpZCI6Imp1dDVTdG5kTF9nYk1OWXduWEZ1UnBRTjYwSXQ0MFFMUTUxVkQtWk1nSncifQ.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJzdWIiOiJzcGlmZmU6Ly9reWEuZGV2L25zL2RlZmF1bHQvdGFzay9zaG9wLTdmM2EiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoicHBfNmZiZDBkMTgiLCJpYXQiOjE3OTgxMzM4OTgsIm5iZiI6MTc5ODEzMzg5OCwiZXhwIjoxNzk4MTQxMDk4LCJjbmYiOnsiandrIjp7Imt0eSI6Ik9LUCIsImNydiI6IkVkMjU1MTkiLCJ4IjoiZG11SmZ5U0pkakxqbDRza2YtTURmZF9FcVpmTjBhS2M4b3ZPNWIzTjNETSIsImtpZCI6Ii13X01XajFXTjFpSmxNT0VDbm85ZHBQTHJDUFNwUHpkUm1CWVN5dVZDNzgifX0sImt5YSI6eyJ2ZXIiOiIwLjIiLCJ0YXNrIjp7ImF0ZXNwYWNlIjoiZGVmYXVsdCIsIm5hbWUiOiJzaG9wLTdmM2EiLCJnYXRld2F5Ijoia3lhLWVncmVzcy1vbmx5In0sInByaW5jaXBhbCI6eyJzdWIiOiJhbHBlckBjcy5leGFtcGxlLmVkdSIsImlkcCI6Imh0dHBzOi8vc3NvLmV4YW1wbGUuZWR1IiwiYXV0aF90aW1lIjoxNzk4MTMzMjk4LCJvcmciOiJoYWNldHRlcGUtY3MvZGVzaWduLXRlYW0ifSwidmlzYSI6eyJob3N0cyI6WyJzaG9wLmV4YW1wbGUuY29tIiwiYXBpLmxsbS5leGFtcGxlIl0sImFjdGlvbnMiOlt7Im5hbWUiOiJjYXRhbG9nLnJlYWQifSx7Im5hbWUiOiJvcmRlci5jcmVhdGUiLCJwZXJfcmVxdWVzdCI6eyJ2YWx1ZSI6NTAwLCJjdXJyZW5jeSI6IlRSWSJ9LCJ0b3RhbCI6eyJ2YWx1ZSI6MTAwMCwiY3VycmVuY3kiOiJUUlkifSwiYXBwcm92YWxfYWJvdmUiOnsidmFsdWUiOjMwMCwiY3VycmVuY3kiOiJUUlkifX1dfSwicGFyZW50IjpudWxsLCJzdGF0dXMiOiJodHRwczovL3BhLmt5YS5kZXYvc3RhdHVzL3BwXzZmYmQwZDE4In19.hLIVL1Ts5ZVohcPJZ7Twknu96GgH56usrK6yAp_-SL_6Pl5k3U4QRXVSMaUlg6E280Yf0XFPNbuJBX-fCoiTAQ",
+        "content-digest" : "sha-256=:1kkRLdU8U+XMPcexbsTKtU/6UmjqBLHQG6rCewtum90=:",
+        "signature-input" : "sig1=(\"@method\" \"@authority\" \"signature-agent\" \"kya-passport\" \"content-digest\");created=1798133898;expires=1798133958;keyid=\"-w_MWj1WN1iJlMOECno9dpPLrCPSpPzdRmBYSyuVC78\";nonce=\"07a068d7-7a9d-4a9c-91a5-ff0691fda303\";tag=\"web-bot-auth\"",
+        "signature" : "sig1=:gv1Nhm0Y0OduOORfJjZWRGbj8XFj5reICDWmQZ2PYM9gV3Xsky9i0fkOb85h1liZdT8NK+HiUNOJ85avl+b1BA==:"
+      },
+      "body" : "{\"item\":\"usb-c-cable\",\"qty\":2,\"amount\":180}"
+    },
+    "request_digest" : "sha-256=:qV5poGnJql6yJIDj0yavlDZJWUc4/6Oqvqu/v1OTLFE=:",
+    "action" : "order.create",
+    "amount" : "180",
+    "currency" : "TRY",
+    "expect" : {
+      "status" : 401,
+      "code" : "signature-invalid"
+    }
+  }, {
+    "name" : "signature does not cover signature-agent",
+    "request" : {
+      "method" : "POST",
+      "authority" : "shop.example.com",
+      "path" : "/api/orders",
+      "query" : null,
+      "headers" : {
+        "signature-agent" : "\"https://pa.kya.dev\"",
+        "kya-passport" : "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCIsImtpZCI6Imp1dDVTdG5kTF9nYk1OWXduWEZ1UnBRTjYwSXQ0MFFMUTUxVkQtWk1nSncifQ.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJzdWIiOiJzcGlmZmU6Ly9reWEuZGV2L25zL2RlZmF1bHQvdGFzay9zaG9wLTdmM2EiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoicHBfNmZiZDBkMTgiLCJpYXQiOjE3OTgxMzM4OTgsIm5iZiI6MTc5ODEzMzg5OCwiZXhwIjoxNzk4MTQxMDk4LCJjbmYiOnsiandrIjp7Imt0eSI6Ik9LUCIsImNydiI6IkVkMjU1MTkiLCJ4IjoiZG11SmZ5U0pkakxqbDRza2YtTURmZF9FcVpmTjBhS2M4b3ZPNWIzTjNETSIsImtpZCI6Ii13X01XajFXTjFpSmxNT0VDbm85ZHBQTHJDUFNwUHpkUm1CWVN5dVZDNzgifX0sImt5YSI6eyJ2ZXIiOiIwLjIiLCJ0YXNrIjp7ImF0ZXNwYWNlIjoiZGVmYXVsdCIsIm5hbWUiOiJzaG9wLTdmM2EiLCJnYXRld2F5Ijoia3lhLWVncmVzcy1vbmx5In0sInByaW5jaXBhbCI6eyJzdWIiOiJhbHBlckBjcy5leGFtcGxlLmVkdSIsImlkcCI6Imh0dHBzOi8vc3NvLmV4YW1wbGUuZWR1IiwiYXV0aF90aW1lIjoxNzk4MTMzMjk4LCJvcmciOiJoYWNldHRlcGUtY3MvZGVzaWduLXRlYW0ifSwidmlzYSI6eyJob3N0cyI6WyJzaG9wLmV4YW1wbGUuY29tIiwiYXBpLmxsbS5leGFtcGxlIl0sImFjdGlvbnMiOlt7Im5hbWUiOiJjYXRhbG9nLnJlYWQifSx7Im5hbWUiOiJvcmRlci5jcmVhdGUiLCJwZXJfcmVxdWVzdCI6eyJ2YWx1ZSI6NTAwLCJjdXJyZW5jeSI6IlRSWSJ9LCJ0b3RhbCI6eyJ2YWx1ZSI6MTAwMCwiY3VycmVuY3kiOiJUUlkifSwiYXBwcm92YWxfYWJvdmUiOnsidmFsdWUiOjMwMCwiY3VycmVuY3kiOiJUUlkifX1dfSwicGFyZW50IjpudWxsLCJzdGF0dXMiOiJodHRwczovL3BhLmt5YS5kZXYvc3RhdHVzL3BwXzZmYmQwZDE4In19.hLIVL1Ts5ZVohcPJZ7Twknu96GgH56usrK6yAp_-SL_6Pl5k3U4QRXVSMaUlg6E280Yf0XFPNbuJBX-fCoiTAQ",
+        "content-digest" : "sha-256=:1kkRLdU8U+XMPcexbsTKtU/6UmjqBLHQG6rCewtum90=:",
+        "signature-input" : "sig1=(\"@method\" \"@authority\" \"@path\" \"kya-passport\" \"content-digest\");created=1798133898;expires=1798133958;keyid=\"-w_MWj1WN1iJlMOECno9dpPLrCPSpPzdRmBYSyuVC78\";nonce=\"7ff59cbd-96be-43e2-9875-87dd76b37b11\";tag=\"web-bot-auth\"",
+        "signature" : "sig1=:YP0yoNAxH9A5jhI32up7pia/awGXuu0MkRj4pQxHcGmqIsaUBtLT3bAnPBu5oZ2Ro/7hEKMO+kX2Tyhyoc7qDA==:"
+      },
+      "body" : "{\"item\":\"usb-c-cable\",\"qty\":2,\"amount\":180}"
+    },
+    "request_digest" : "sha-256=:qV5poGnJql6yJIDj0yavlDZJWUc4/6Oqvqu/v1OTLFE=:",
+    "action" : "order.create",
+    "amount" : "180",
+    "currency" : "TRY",
+    "expect" : {
+      "status" : 401,
+      "code" : "signature-invalid"
+    }
+  }, {
+    "name" : "signature does not cover kya-passport",
+    "request" : {
+      "method" : "POST",
+      "authority" : "shop.example.com",
+      "path" : "/api/orders",
+      "query" : null,
+      "headers" : {
+        "signature-agent" : "\"https://pa.kya.dev\"",
+        "kya-passport" : "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCIsImtpZCI6Imp1dDVTdG5kTF9nYk1OWXduWEZ1UnBRTjYwSXQ0MFFMUTUxVkQtWk1nSncifQ.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJzdWIiOiJzcGlmZmU6Ly9reWEuZGV2L25zL2RlZmF1bHQvdGFzay9zaG9wLTdmM2EiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoicHBfNmZiZDBkMTgiLCJpYXQiOjE3OTgxMzM4OTgsIm5iZiI6MTc5ODEzMzg5OCwiZXhwIjoxNzk4MTQxMDk4LCJjbmYiOnsiandrIjp7Imt0eSI6Ik9LUCIsImNydiI6IkVkMjU1MTkiLCJ4IjoiZG11SmZ5U0pkakxqbDRza2YtTURmZF9FcVpmTjBhS2M4b3ZPNWIzTjNETSIsImtpZCI6Ii13X01XajFXTjFpSmxNT0VDbm85ZHBQTHJDUFNwUHpkUm1CWVN5dVZDNzgifX0sImt5YSI6eyJ2ZXIiOiIwLjIiLCJ0YXNrIjp7ImF0ZXNwYWNlIjoiZGVmYXVsdCIsIm5hbWUiOiJzaG9wLTdmM2EiLCJnYXRld2F5Ijoia3lhLWVncmVzcy1vbmx5In0sInByaW5jaXBhbCI6eyJzdWIiOiJhbHBlckBjcy5leGFtcGxlLmVkdSIsImlkcCI6Imh0dHBzOi8vc3NvLmV4YW1wbGUuZWR1IiwiYXV0aF90aW1lIjoxNzk4MTMzMjk4LCJvcmciOiJoYWNldHRlcGUtY3MvZGVzaWduLXRlYW0ifSwidmlzYSI6eyJob3N0cyI6WyJzaG9wLmV4YW1wbGUuY29tIiwiYXBpLmxsbS5leGFtcGxlIl0sImFjdGlvbnMiOlt7Im5hbWUiOiJjYXRhbG9nLnJlYWQifSx7Im5hbWUiOiJvcmRlci5jcmVhdGUiLCJwZXJfcmVxdWVzdCI6eyJ2YWx1ZSI6NTAwLCJjdXJyZW5jeSI6IlRSWSJ9LCJ0b3RhbCI6eyJ2YWx1ZSI6MTAwMCwiY3VycmVuY3kiOiJUUlkifSwiYXBwcm92YWxfYWJvdmUiOnsidmFsdWUiOjMwMCwiY3VycmVuY3kiOiJUUlkifX1dfSwicGFyZW50IjpudWxsLCJzdGF0dXMiOiJodHRwczovL3BhLmt5YS5kZXYvc3RhdHVzL3BwXzZmYmQwZDE4In19.hLIVL1Ts5ZVohcPJZ7Twknu96GgH56usrK6yAp_-SL_6Pl5k3U4QRXVSMaUlg6E280Yf0XFPNbuJBX-fCoiTAQ",
+        "content-digest" : "sha-256=:1kkRLdU8U+XMPcexbsTKtU/6UmjqBLHQG6rCewtum90=:",
+        "signature-input" : "sig1=(\"@method\" \"@authority\" \"@path\" \"signature-agent\" \"content-digest\");created=1798133898;expires=1798133958;keyid=\"-w_MWj1WN1iJlMOECno9dpPLrCPSpPzdRmBYSyuVC78\";nonce=\"4bf5ab3d-0509-41a7-8a24-20df45eb00be\";tag=\"web-bot-auth\"",
+        "signature" : "sig1=:KBZ5pcvu5rZWyVXrsKiDP1oNw+nuleT6tqg/7yXquVAqzIbrO+iWx/a6BIWkJD7wDFH9ef1ramwr5tUvKHK4AA==:"
+      },
+      "body" : "{\"item\":\"usb-c-cable\",\"qty\":2,\"amount\":180}"
+    },
+    "request_digest" : "sha-256=:qV5poGnJql6yJIDj0yavlDZJWUc4/6Oqvqu/v1OTLFE=:",
+    "action" : "order.create",
+    "amount" : "180",
+    "currency" : "TRY",
+    "expect" : {
+      "status" : 401,
+      "code" : "signature-invalid"
+    }
+  }, {
+    "name" : "signature does not cover content-digest",
+    "request" : {
+      "method" : "POST",
+      "authority" : "shop.example.com",
+      "path" : "/api/orders",
+      "query" : null,
+      "headers" : {
+        "signature-agent" : "\"https://pa.kya.dev\"",
+        "kya-passport" : "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCIsImtpZCI6Imp1dDVTdG5kTF9nYk1OWXduWEZ1UnBRTjYwSXQ0MFFMUTUxVkQtWk1nSncifQ.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJzdWIiOiJzcGlmZmU6Ly9reWEuZGV2L25zL2RlZmF1bHQvdGFzay9zaG9wLTdmM2EiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoicHBfNmZiZDBkMTgiLCJpYXQiOjE3OTgxMzM4OTgsIm5iZiI6MTc5ODEzMzg5OCwiZXhwIjoxNzk4MTQxMDk4LCJjbmYiOnsiandrIjp7Imt0eSI6Ik9LUCIsImNydiI6IkVkMjU1MTkiLCJ4IjoiZG11SmZ5U0pkakxqbDRza2YtTURmZF9FcVpmTjBhS2M4b3ZPNWIzTjNETSIsImtpZCI6Ii13X01XajFXTjFpSmxNT0VDbm85ZHBQTHJDUFNwUHpkUm1CWVN5dVZDNzgifX0sImt5YSI6eyJ2ZXIiOiIwLjIiLCJ0YXNrIjp7ImF0ZXNwYWNlIjoiZGVmYXVsdCIsIm5hbWUiOiJzaG9wLTdmM2EiLCJnYXRld2F5Ijoia3lhLWVncmVzcy1vbmx5In0sInByaW5jaXBhbCI6eyJzdWIiOiJhbHBlckBjcy5leGFtcGxlLmVkdSIsImlkcCI6Imh0dHBzOi8vc3NvLmV4YW1wbGUuZWR1IiwiYXV0aF90aW1lIjoxNzk4MTMzMjk4LCJvcmciOiJoYWNldHRlcGUtY3MvZGVzaWduLXRlYW0ifSwidmlzYSI6eyJob3N0cyI6WyJzaG9wLmV4YW1wbGUuY29tIiwiYXBpLmxsbS5leGFtcGxlIl0sImFjdGlvbnMiOlt7Im5hbWUiOiJjYXRhbG9nLnJlYWQifSx7Im5hbWUiOiJvcmRlci5jcmVhdGUiLCJwZXJfcmVxdWVzdCI6eyJ2YWx1ZSI6NTAwLCJjdXJyZW5jeSI6IlRSWSJ9LCJ0b3RhbCI6eyJ2YWx1ZSI6MTAwMCwiY3VycmVuY3kiOiJUUlkifSwiYXBwcm92YWxfYWJvdmUiOnsidmFsdWUiOjMwMCwiY3VycmVuY3kiOiJUUlkifX1dfSwicGFyZW50IjpudWxsLCJzdGF0dXMiOiJodHRwczovL3BhLmt5YS5kZXYvc3RhdHVzL3BwXzZmYmQwZDE4In19.hLIVL1Ts5ZVohcPJZ7Twknu96GgH56usrK6yAp_-SL_6Pl5k3U4QRXVSMaUlg6E280Yf0XFPNbuJBX-fCoiTAQ",
+        "content-digest" : "sha-256=:1kkRLdU8U+XMPcexbsTKtU/6UmjqBLHQG6rCewtum90=:",
+        "signature-input" : "sig1=(\"@method\" \"@authority\" \"@path\" \"signature-agent\" \"kya-passport\");created=1798133898;expires=1798133958;keyid=\"-w_MWj1WN1iJlMOECno9dpPLrCPSpPzdRmBYSyuVC78\";nonce=\"137c8249-e9e9-4c2d-8eb8-ae22644dadeb\";tag=\"web-bot-auth\"",
+        "signature" : "sig1=:xaEWbTzM+kTlrG2bhDfZ5PXJdcGsDCjgiMoycE4Xkw3NgNHC4fKdFAeFLpCmpBrcb9yrBTagzmeKR2sE2TD0Ag==:"
+      },
+      "body" : "{\"item\":\"usb-c-cable\",\"qty\":2,\"amount\":180}"
+    },
+    "request_digest" : "sha-256=:qV5poGnJql6yJIDj0yavlDZJWUc4/6Oqvqu/v1OTLFE=:",
+    "action" : "order.create",
+    "amount" : "180",
+    "currency" : "TRY",
+    "expect" : {
+      "status" : 401,
+      "code" : "signature-invalid"
+    }
+  }, {
+    "name" : "signature too old",
+    "request" : {
+      "method" : "POST",
+      "authority" : "shop.example.com",
+      "path" : "/api/orders",
+      "query" : null,
+      "headers" : {
+        "signature-agent" : "\"https://pa.kya.dev\"",
+        "kya-passport" : "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCIsImtpZCI6Imp1dDVTdG5kTF9nYk1OWXduWEZ1UnBRTjYwSXQ0MFFMUTUxVkQtWk1nSncifQ.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJzdWIiOiJzcGlmZmU6Ly9reWEuZGV2L25zL2RlZmF1bHQvdGFzay9zaG9wLTdmM2EiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoicHBfNmZiZDBkMTgiLCJpYXQiOjE3OTgxMzM4OTgsIm5iZiI6MTc5ODEzMzg5OCwiZXhwIjoxNzk4MTQxMDk4LCJjbmYiOnsiandrIjp7Imt0eSI6Ik9LUCIsImNydiI6IkVkMjU1MTkiLCJ4IjoiZG11SmZ5U0pkakxqbDRza2YtTURmZF9FcVpmTjBhS2M4b3ZPNWIzTjNETSIsImtpZCI6Ii13X01XajFXTjFpSmxNT0VDbm85ZHBQTHJDUFNwUHpkUm1CWVN5dVZDNzgifX0sImt5YSI6eyJ2ZXIiOiIwLjIiLCJ0YXNrIjp7ImF0ZXNwYWNlIjoiZGVmYXVsdCIsIm5hbWUiOiJzaG9wLTdmM2EiLCJnYXRld2F5Ijoia3lhLWVncmVzcy1vbmx5In0sInByaW5jaXBhbCI6eyJzdWIiOiJhbHBlckBjcy5leGFtcGxlLmVkdSIsImlkcCI6Imh0dHBzOi8vc3NvLmV4YW1wbGUuZWR1IiwiYXV0aF90aW1lIjoxNzk4MTMzMjk4LCJvcmciOiJoYWNldHRlcGUtY3MvZGVzaWduLXRlYW0ifSwidmlzYSI6eyJob3N0cyI6WyJzaG9wLmV4YW1wbGUuY29tIiwiYXBpLmxsbS5leGFtcGxlIl0sImFjdGlvbnMiOlt7Im5hbWUiOiJjYXRhbG9nLnJlYWQifSx7Im5hbWUiOiJvcmRlci5jcmVhdGUiLCJwZXJfcmVxdWVzdCI6eyJ2YWx1ZSI6NTAwLCJjdXJyZW5jeSI6IlRSWSJ9LCJ0b3RhbCI6eyJ2YWx1ZSI6MTAwMCwiY3VycmVuY3kiOiJUUlkifSwiYXBwcm92YWxfYWJvdmUiOnsidmFsdWUiOjMwMCwiY3VycmVuY3kiOiJUUlkifX1dfSwicGFyZW50IjpudWxsLCJzdGF0dXMiOiJodHRwczovL3BhLmt5YS5kZXYvc3RhdHVzL3BwXzZmYmQwZDE4In19.hLIVL1Ts5ZVohcPJZ7Twknu96GgH56usrK6yAp_-SL_6Pl5k3U4QRXVSMaUlg6E280Yf0XFPNbuJBX-fCoiTAQ",
+        "content-digest" : "sha-256=:1kkRLdU8U+XMPcexbsTKtU/6UmjqBLHQG6rCewtum90=:",
+        "signature-input" : "sig1=(\"@method\" \"@authority\" \"@path\" \"signature-agent\" \"kya-passport\" \"content-digest\");created=1798133837;expires=1798133897;keyid=\"-w_MWj1WN1iJlMOECno9dpPLrCPSpPzdRmBYSyuVC78\";nonce=\"09a00f64-8876-4257-aa05-e37f8a3803bd\";tag=\"web-bot-auth\"",
+        "signature" : "sig1=:j/J0gmvCZ3DiN6JI5B27wM18GxeiPcORIEbdnEAH3k5fRdwuslF8+c5QoyYtYeetP89rvivCa5hCcQw/zWN3BQ==:"
+      },
+      "body" : "{\"item\":\"usb-c-cable\",\"qty\":2,\"amount\":180}"
+    },
+    "request_digest" : "sha-256=:qV5poGnJql6yJIDj0yavlDZJWUc4/6Oqvqu/v1OTLFE=:",
+    "action" : "order.create",
+    "amount" : "180",
+    "currency" : "TRY",
+    "expect" : {
+      "status" : 401,
+      "code" : "signature-expired"
+    }
+  }, {
+    "name" : "signature from the future",
+    "request" : {
+      "method" : "POST",
+      "authority" : "shop.example.com",
+      "path" : "/api/orders",
+      "query" : null,
+      "headers" : {
+        "signature-agent" : "\"https://pa.kya.dev\"",
+        "kya-passport" : "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCIsImtpZCI6Imp1dDVTdG5kTF9nYk1OWXduWEZ1UnBRTjYwSXQ0MFFMUTUxVkQtWk1nSncifQ.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJzdWIiOiJzcGlmZmU6Ly9reWEuZGV2L25zL2RlZmF1bHQvdGFzay9zaG9wLTdmM2EiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoicHBfNmZiZDBkMTgiLCJpYXQiOjE3OTgxMzM4OTgsIm5iZiI6MTc5ODEzMzg5OCwiZXhwIjoxNzk4MTQxMDk4LCJjbmYiOnsiandrIjp7Imt0eSI6Ik9LUCIsImNydiI6IkVkMjU1MTkiLCJ4IjoiZG11SmZ5U0pkakxqbDRza2YtTURmZF9FcVpmTjBhS2M4b3ZPNWIzTjNETSIsImtpZCI6Ii13X01XajFXTjFpSmxNT0VDbm85ZHBQTHJDUFNwUHpkUm1CWVN5dVZDNzgifX0sImt5YSI6eyJ2ZXIiOiIwLjIiLCJ0YXNrIjp7ImF0ZXNwYWNlIjoiZGVmYXVsdCIsIm5hbWUiOiJzaG9wLTdmM2EiLCJnYXRld2F5Ijoia3lhLWVncmVzcy1vbmx5In0sInByaW5jaXBhbCI6eyJzdWIiOiJhbHBlckBjcy5leGFtcGxlLmVkdSIsImlkcCI6Imh0dHBzOi8vc3NvLmV4YW1wbGUuZWR1IiwiYXV0aF90aW1lIjoxNzk4MTMzMjk4LCJvcmciOiJoYWNldHRlcGUtY3MvZGVzaWduLXRlYW0ifSwidmlzYSI6eyJob3N0cyI6WyJzaG9wLmV4YW1wbGUuY29tIiwiYXBpLmxsbS5leGFtcGxlIl0sImFjdGlvbnMiOlt7Im5hbWUiOiJjYXRhbG9nLnJlYWQifSx7Im5hbWUiOiJvcmRlci5jcmVhdGUiLCJwZXJfcmVxdWVzdCI6eyJ2YWx1ZSI6NTAwLCJjdXJyZW5jeSI6IlRSWSJ9LCJ0b3RhbCI6eyJ2YWx1ZSI6MTAwMCwiY3VycmVuY3kiOiJUUlkifSwiYXBwcm92YWxfYWJvdmUiOnsidmFsdWUiOjMwMCwiY3VycmVuY3kiOiJUUlkifX1dfSwicGFyZW50IjpudWxsLCJzdGF0dXMiOiJodHRwczovL3BhLmt5YS5kZXYvc3RhdHVzL3BwXzZmYmQwZDE4In19.hLIVL1Ts5ZVohcPJZ7Twknu96GgH56usrK6yAp_-SL_6Pl5k3U4QRXVSMaUlg6E280Yf0XFPNbuJBX-fCoiTAQ",
+        "content-digest" : "sha-256=:1kkRLdU8U+XMPcexbsTKtU/6UmjqBLHQG6rCewtum90=:",
+        "signature-input" : "sig1=(\"@method\" \"@authority\" \"@path\" \"signature-agent\" \"kya-passport\" \"content-digest\");created=1798133959;expires=1798134019;keyid=\"-w_MWj1WN1iJlMOECno9dpPLrCPSpPzdRmBYSyuVC78\";nonce=\"fcc06b8d-2d1e-434c-91c1-6a1cef99dcb7\";tag=\"web-bot-auth\"",
+        "signature" : "sig1=:rIcboAt4vKDkHILAnJDy1B1cJ6Hl5VggVy404sQjkaT79UJgsjnzqCFLqZ8dgHupl4gRgcxQeLO3y9DOwvB8Bw==:"
+      },
+      "body" : "{\"item\":\"usb-c-cable\",\"qty\":2,\"amount\":180}"
+    },
+    "request_digest" : "sha-256=:qV5poGnJql6yJIDj0yavlDZJWUc4/6Oqvqu/v1OTLFE=:",
+    "action" : "order.create",
+    "amount" : "180",
+    "currency" : "TRY",
+    "expect" : {
+      "status" : 401,
+      "code" : "signature-expired"
+    }
+  }, {
+    "name" : "body changed",
+    "request" : {
+      "method" : "POST",
+      "authority" : "shop.example.com",
+      "path" : "/api/orders",
+      "query" : null,
+      "headers" : {
+        "signature-agent" : "\"https://pa.kya.dev\"",
+        "kya-passport" : "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCIsImtpZCI6Imp1dDVTdG5kTF9nYk1OWXduWEZ1UnBRTjYwSXQ0MFFMUTUxVkQtWk1nSncifQ.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJzdWIiOiJzcGlmZmU6Ly9reWEuZGV2L25zL2RlZmF1bHQvdGFzay9zaG9wLTdmM2EiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoicHBfNmZiZDBkMTgiLCJpYXQiOjE3OTgxMzM4OTgsIm5iZiI6MTc5ODEzMzg5OCwiZXhwIjoxNzk4MTQxMDk4LCJjbmYiOnsiandrIjp7Imt0eSI6Ik9LUCIsImNydiI6IkVkMjU1MTkiLCJ4IjoiZG11SmZ5U0pkakxqbDRza2YtTURmZF9FcVpmTjBhS2M4b3ZPNWIzTjNETSIsImtpZCI6Ii13X01XajFXTjFpSmxNT0VDbm85ZHBQTHJDUFNwUHpkUm1CWVN5dVZDNzgifX0sImt5YSI6eyJ2ZXIiOiIwLjIiLCJ0YXNrIjp7ImF0ZXNwYWNlIjoiZGVmYXVsdCIsIm5hbWUiOiJzaG9wLTdmM2EiLCJnYXRld2F5Ijoia3lhLWVncmVzcy1vbmx5In0sInByaW5jaXBhbCI6eyJzdWIiOiJhbHBlckBjcy5leGFtcGxlLmVkdSIsImlkcCI6Imh0dHBzOi8vc3NvLmV4YW1wbGUuZWR1IiwiYXV0aF90aW1lIjoxNzk4MTMzMjk4LCJvcmciOiJoYWNldHRlcGUtY3MvZGVzaWduLXRlYW0ifSwidmlzYSI6eyJob3N0cyI6WyJzaG9wLmV4YW1wbGUuY29tIiwiYXBpLmxsbS5leGFtcGxlIl0sImFjdGlvbnMiOlt7Im5hbWUiOiJjYXRhbG9nLnJlYWQifSx7Im5hbWUiOiJvcmRlci5jcmVhdGUiLCJwZXJfcmVxdWVzdCI6eyJ2YWx1ZSI6NTAwLCJjdXJyZW5jeSI6IlRSWSJ9LCJ0b3RhbCI6eyJ2YWx1ZSI6MTAwMCwiY3VycmVuY3kiOiJUUlkifSwiYXBwcm92YWxfYWJvdmUiOnsidmFsdWUiOjMwMCwiY3VycmVuY3kiOiJUUlkifX1dfSwicGFyZW50IjpudWxsLCJzdGF0dXMiOiJodHRwczovL3BhLmt5YS5kZXYvc3RhdHVzL3BwXzZmYmQwZDE4In19.hLIVL1Ts5ZVohcPJZ7Twknu96GgH56usrK6yAp_-SL_6Pl5k3U4QRXVSMaUlg6E280Yf0XFPNbuJBX-fCoiTAQ",
+        "content-digest" : "sha-256=:1kkRLdU8U+XMPcexbsTKtU/6UmjqBLHQG6rCewtum90=:",
+        "signature-input" : "sig1=(\"@method\" \"@authority\" \"@path\" \"signature-agent\" \"kya-passport\" \"content-digest\");created=1798133898;expires=1798133958;keyid=\"-w_MWj1WN1iJlMOECno9dpPLrCPSpPzdRmBYSyuVC78\";nonce=\"9bb3723e-65a2-4975-90ed-60674d9fb263\";tag=\"web-bot-auth\"",
+        "signature" : "sig1=:KPdc27GlJOp4bK2iY9MdEh8J5jaFcUoQGy2ynp/cO9uI8Lv1z/BPMSt57T1vS8Pph16kgI5CZaB1AWOK0QTMAg==:"
+      },
+      "body" : "{\"item\":\"usb-c-hub-7\",\"qty\":1,\"amount\":450}"
+    },
+    "request_digest" : "sha-256=:vYPCf8XUbytn/L483v70yMCMfJhtnEVIlXMrabWpeDM=:",
+    "action" : "order.create",
+    "amount" : "450",
+    "currency" : "TRY",
+    "expect" : {
+      "status" : 401,
+      "code" : "body-mismatch"
+    }
+  }, {
+    "name" : "digest header removed",
+    "request" : {
+      "method" : "POST",
+      "authority" : "shop.example.com",
+      "path" : "/api/orders",
+      "query" : null,
+      "headers" : {
+        "signature-agent" : "\"https://pa.kya.dev\"",
+        "kya-passport" : "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCIsImtpZCI6Imp1dDVTdG5kTF9nYk1OWXduWEZ1UnBRTjYwSXQ0MFFMUTUxVkQtWk1nSncifQ.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJzdWIiOiJzcGlmZmU6Ly9reWEuZGV2L25zL2RlZmF1bHQvdGFzay9zaG9wLTdmM2EiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoicHBfNmZiZDBkMTgiLCJpYXQiOjE3OTgxMzM4OTgsIm5iZiI6MTc5ODEzMzg5OCwiZXhwIjoxNzk4MTQxMDk4LCJjbmYiOnsiandrIjp7Imt0eSI6Ik9LUCIsImNydiI6IkVkMjU1MTkiLCJ4IjoiZG11SmZ5U0pkakxqbDRza2YtTURmZF9FcVpmTjBhS2M4b3ZPNWIzTjNETSIsImtpZCI6Ii13X01XajFXTjFpSmxNT0VDbm85ZHBQTHJDUFNwUHpkUm1CWVN5dVZDNzgifX0sImt5YSI6eyJ2ZXIiOiIwLjIiLCJ0YXNrIjp7ImF0ZXNwYWNlIjoiZGVmYXVsdCIsIm5hbWUiOiJzaG9wLTdmM2EiLCJnYXRld2F5Ijoia3lhLWVncmVzcy1vbmx5In0sInByaW5jaXBhbCI6eyJzdWIiOiJhbHBlckBjcy5leGFtcGxlLmVkdSIsImlkcCI6Imh0dHBzOi8vc3NvLmV4YW1wbGUuZWR1IiwiYXV0aF90aW1lIjoxNzk4MTMzMjk4LCJvcmciOiJoYWNldHRlcGUtY3MvZGVzaWduLXRlYW0ifSwidmlzYSI6eyJob3N0cyI6WyJzaG9wLmV4YW1wbGUuY29tIiwiYXBpLmxsbS5leGFtcGxlIl0sImFjdGlvbnMiOlt7Im5hbWUiOiJjYXRhbG9nLnJlYWQifSx7Im5hbWUiOiJvcmRlci5jcmVhdGUiLCJwZXJfcmVxdWVzdCI6eyJ2YWx1ZSI6NTAwLCJjdXJyZW5jeSI6IlRSWSJ9LCJ0b3RhbCI6eyJ2YWx1ZSI6MTAwMCwiY3VycmVuY3kiOiJUUlkifSwiYXBwcm92YWxfYWJvdmUiOnsidmFsdWUiOjMwMCwiY3VycmVuY3kiOiJUUlkifX1dfSwicGFyZW50IjpudWxsLCJzdGF0dXMiOiJodHRwczovL3BhLmt5YS5kZXYvc3RhdHVzL3BwXzZmYmQwZDE4In19.hLIVL1Ts5ZVohcPJZ7Twknu96GgH56usrK6yAp_-SL_6Pl5k3U4QRXVSMaUlg6E280Yf0XFPNbuJBX-fCoiTAQ",
+        "signature-input" : "sig1=(\"@method\" \"@authority\" \"@path\" \"signature-agent\" \"kya-passport\" \"content-digest\");created=1798133898;expires=1798133958;keyid=\"-w_MWj1WN1iJlMOECno9dpPLrCPSpPzdRmBYSyuVC78\";nonce=\"c37da707-f0ff-4505-a96a-e4ee8bd0c909\";tag=\"web-bot-auth\"",
+        "signature" : "sig1=:ybfTU2u9u87agkcCz4knuWQQDm58olOfGcAxImNM1GOUqJylULF3oUX7Az/ZiBfeNUAqfVaRfw9offN5n0OTAw==:"
+      },
+      "body" : "{\"item\":\"usb-c-cable\",\"qty\":2,\"amount\":180}"
+    },
+    "request_digest" : "sha-256=:qV5poGnJql6yJIDj0yavlDZJWUc4/6Oqvqu/v1OTLFE=:",
+    "action" : "order.create",
+    "amount" : "180",
+    "currency" : "TRY",
+    "expect" : {
+      "status" : 401,
+      "code" : "body-mismatch"
+    }
+  }, {
+    "name" : "path changed",
+    "request" : {
+      "method" : "POST",
+      "authority" : "shop.example.com",
+      "path" : "/api/transfer",
+      "query" : null,
+      "headers" : {
+        "signature-agent" : "\"https://pa.kya.dev\"",
+        "kya-passport" : "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCIsImtpZCI6Imp1dDVTdG5kTF9nYk1OWXduWEZ1UnBRTjYwSXQ0MFFMUTUxVkQtWk1nSncifQ.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJzdWIiOiJzcGlmZmU6Ly9reWEuZGV2L25zL2RlZmF1bHQvdGFzay9zaG9wLTdmM2EiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoicHBfNmZiZDBkMTgiLCJpYXQiOjE3OTgxMzM4OTgsIm5iZiI6MTc5ODEzMzg5OCwiZXhwIjoxNzk4MTQxMDk4LCJjbmYiOnsiandrIjp7Imt0eSI6Ik9LUCIsImNydiI6IkVkMjU1MTkiLCJ4IjoiZG11SmZ5U0pkakxqbDRza2YtTURmZF9FcVpmTjBhS2M4b3ZPNWIzTjNETSIsImtpZCI6Ii13X01XajFXTjFpSmxNT0VDbm85ZHBQTHJDUFNwUHpkUm1CWVN5dVZDNzgifX0sImt5YSI6eyJ2ZXIiOiIwLjIiLCJ0YXNrIjp7ImF0ZXNwYWNlIjoiZGVmYXVsdCIsIm5hbWUiOiJzaG9wLTdmM2EiLCJnYXRld2F5Ijoia3lhLWVncmVzcy1vbmx5In0sInByaW5jaXBhbCI6eyJzdWIiOiJhbHBlckBjcy5leGFtcGxlLmVkdSIsImlkcCI6Imh0dHBzOi8vc3NvLmV4YW1wbGUuZWR1IiwiYXV0aF90aW1lIjoxNzk4MTMzMjk4LCJvcmciOiJoYWNldHRlcGUtY3MvZGVzaWduLXRlYW0ifSwidmlzYSI6eyJob3N0cyI6WyJzaG9wLmV4YW1wbGUuY29tIiwiYXBpLmxsbS5leGFtcGxlIl0sImFjdGlvbnMiOlt7Im5hbWUiOiJjYXRhbG9nLnJlYWQifSx7Im5hbWUiOiJvcmRlci5jcmVhdGUiLCJwZXJfcmVxdWVzdCI6eyJ2YWx1ZSI6NTAwLCJjdXJyZW5jeSI6IlRSWSJ9LCJ0b3RhbCI6eyJ2YWx1ZSI6MTAwMCwiY3VycmVuY3kiOiJUUlkifSwiYXBwcm92YWxfYWJvdmUiOnsidmFsdWUiOjMwMCwiY3VycmVuY3kiOiJUUlkifX1dfSwicGFyZW50IjpudWxsLCJzdGF0dXMiOiJodHRwczovL3BhLmt5YS5kZXYvc3RhdHVzL3BwXzZmYmQwZDE4In19.hLIVL1Ts5ZVohcPJZ7Twknu96GgH56usrK6yAp_-SL_6Pl5k3U4QRXVSMaUlg6E280Yf0XFPNbuJBX-fCoiTAQ",
+        "content-digest" : "sha-256=:1kkRLdU8U+XMPcexbsTKtU/6UmjqBLHQG6rCewtum90=:",
+        "signature-input" : "sig1=(\"@method\" \"@authority\" \"@path\" \"signature-agent\" \"kya-passport\" \"content-digest\");created=1798133898;expires=1798133958;keyid=\"-w_MWj1WN1iJlMOECno9dpPLrCPSpPzdRmBYSyuVC78\";nonce=\"5f839716-92a7-4c9c-b81c-98ea5ffa86d1\";tag=\"web-bot-auth\"",
+        "signature" : "sig1=:Q+1hVcm5DMc3cbYIzSuOO3uL6um0mtCozfXL6w9+eQUizH6nlnpmg/1Oz7w4aCnbCKwe1JMyabULQqWxkhqwDA==:"
+      },
+      "body" : "{\"item\":\"usb-c-cable\",\"qty\":2,\"amount\":180}"
+    },
+    "request_digest" : "sha-256=:tvzzA0iowqTDbbTR/BXZdPX0mTvURru3CLIBWKDXAn8=:",
+    "action" : "order.create",
+    "amount" : "180",
+    "currency" : "TRY",
+    "expect" : {
+      "status" : 401,
+      "code" : "signature-invalid"
+    }
+  }, {
+    "name" : "method changed",
+    "request" : {
+      "method" : "PUT",
+      "authority" : "shop.example.com",
+      "path" : "/api/orders",
+      "query" : null,
+      "headers" : {
+        "signature-agent" : "\"https://pa.kya.dev\"",
+        "kya-passport" : "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCIsImtpZCI6Imp1dDVTdG5kTF9nYk1OWXduWEZ1UnBRTjYwSXQ0MFFMUTUxVkQtWk1nSncifQ.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJzdWIiOiJzcGlmZmU6Ly9reWEuZGV2L25zL2RlZmF1bHQvdGFzay9zaG9wLTdmM2EiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoicHBfNmZiZDBkMTgiLCJpYXQiOjE3OTgxMzM4OTgsIm5iZiI6MTc5ODEzMzg5OCwiZXhwIjoxNzk4MTQxMDk4LCJjbmYiOnsiandrIjp7Imt0eSI6Ik9LUCIsImNydiI6IkVkMjU1MTkiLCJ4IjoiZG11SmZ5U0pkakxqbDRza2YtTURmZF9FcVpmTjBhS2M4b3ZPNWIzTjNETSIsImtpZCI6Ii13X01XajFXTjFpSmxNT0VDbm85ZHBQTHJDUFNwUHpkUm1CWVN5dVZDNzgifX0sImt5YSI6eyJ2ZXIiOiIwLjIiLCJ0YXNrIjp7ImF0ZXNwYWNlIjoiZGVmYXVsdCIsIm5hbWUiOiJzaG9wLTdmM2EiLCJnYXRld2F5Ijoia3lhLWVncmVzcy1vbmx5In0sInByaW5jaXBhbCI6eyJzdWIiOiJhbHBlckBjcy5leGFtcGxlLmVkdSIsImlkcCI6Imh0dHBzOi8vc3NvLmV4YW1wbGUuZWR1IiwiYXV0aF90aW1lIjoxNzk4MTMzMjk4LCJvcmciOiJoYWNldHRlcGUtY3MvZGVzaWduLXRlYW0ifSwidmlzYSI6eyJob3N0cyI6WyJzaG9wLmV4YW1wbGUuY29tIiwiYXBpLmxsbS5leGFtcGxlIl0sImFjdGlvbnMiOlt7Im5hbWUiOiJjYXRhbG9nLnJlYWQifSx7Im5hbWUiOiJvcmRlci5jcmVhdGUiLCJwZXJfcmVxdWVzdCI6eyJ2YWx1ZSI6NTAwLCJjdXJyZW5jeSI6IlRSWSJ9LCJ0b3RhbCI6eyJ2YWx1ZSI6MTAwMCwiY3VycmVuY3kiOiJUUlkifSwiYXBwcm92YWxfYWJvdmUiOnsidmFsdWUiOjMwMCwiY3VycmVuY3kiOiJUUlkifX1dfSwicGFyZW50IjpudWxsLCJzdGF0dXMiOiJodHRwczovL3BhLmt5YS5kZXYvc3RhdHVzL3BwXzZmYmQwZDE4In19.hLIVL1Ts5ZVohcPJZ7Twknu96GgH56usrK6yAp_-SL_6Pl5k3U4QRXVSMaUlg6E280Yf0XFPNbuJBX-fCoiTAQ",
+        "content-digest" : "sha-256=:1kkRLdU8U+XMPcexbsTKtU/6UmjqBLHQG6rCewtum90=:",
+        "signature-input" : "sig1=(\"@method\" \"@authority\" \"@path\" \"signature-agent\" \"kya-passport\" \"content-digest\");created=1798133898;expires=1798133958;keyid=\"-w_MWj1WN1iJlMOECno9dpPLrCPSpPzdRmBYSyuVC78\";nonce=\"58d0991e-ea28-4e3c-9438-9ea8e441abfa\";tag=\"web-bot-auth\"",
+        "signature" : "sig1=:envtoFUXn/lr2BJdAUr7K7zk8YBxrm9nGJYT7jht/Kjpe7vYHdCw6fzOij+PztRH4wZTWNOCaRzT6jvYoW2KBQ==:"
+      },
+      "body" : "{\"item\":\"usb-c-cable\",\"qty\":2,\"amount\":180}"
+    },
+    "request_digest" : "sha-256=:++T93aRmMbTAr0lSfXyKihtEQ7aISoffFzFO98JR6aQ=:",
+    "action" : "order.create",
+    "amount" : "180",
+    "currency" : "TRY",
+    "expect" : {
+      "status" : 401,
+      "code" : "signature-invalid"
+    }
+  }, {
+    "name" : "signed query changed",
+    "request" : {
+      "method" : "GET",
+      "authority" : "shop.example.com",
+      "path" : "/api/products",
+      "query" : "q=other",
+      "headers" : {
+        "signature-agent" : "\"https://pa.kya.dev\"",
+        "kya-passport" : "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCIsImtpZCI6Imp1dDVTdG5kTF9nYk1OWXduWEZ1UnBRTjYwSXQ0MFFMUTUxVkQtWk1nSncifQ.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJzdWIiOiJzcGlmZmU6Ly9reWEuZGV2L25zL2RlZmF1bHQvdGFzay9zaG9wLTdmM2EiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoicHBfNmZiZDBkMTgiLCJpYXQiOjE3OTgxMzM4OTgsIm5iZiI6MTc5ODEzMzg5OCwiZXhwIjoxNzk4MTQxMDk4LCJjbmYiOnsiandrIjp7Imt0eSI6Ik9LUCIsImNydiI6IkVkMjU1MTkiLCJ4IjoiZG11SmZ5U0pkakxqbDRza2YtTURmZF9FcVpmTjBhS2M4b3ZPNWIzTjNETSIsImtpZCI6Ii13X01XajFXTjFpSmxNT0VDbm85ZHBQTHJDUFNwUHpkUm1CWVN5dVZDNzgifX0sImt5YSI6eyJ2ZXIiOiIwLjIiLCJ0YXNrIjp7ImF0ZXNwYWNlIjoiZGVmYXVsdCIsIm5hbWUiOiJzaG9wLTdmM2EiLCJnYXRld2F5Ijoia3lhLWVncmVzcy1vbmx5In0sInByaW5jaXBhbCI6eyJzdWIiOiJhbHBlckBjcy5leGFtcGxlLmVkdSIsImlkcCI6Imh0dHBzOi8vc3NvLmV4YW1wbGUuZWR1IiwiYXV0aF90aW1lIjoxNzk4MTMzMjk4LCJvcmciOiJoYWNldHRlcGUtY3MvZGVzaWduLXRlYW0ifSwidmlzYSI6eyJob3N0cyI6WyJzaG9wLmV4YW1wbGUuY29tIiwiYXBpLmxsbS5leGFtcGxlIl0sImFjdGlvbnMiOlt7Im5hbWUiOiJjYXRhbG9nLnJlYWQifSx7Im5hbWUiOiJvcmRlci5jcmVhdGUiLCJwZXJfcmVxdWVzdCI6eyJ2YWx1ZSI6NTAwLCJjdXJyZW5jeSI6IlRSWSJ9LCJ0b3RhbCI6eyJ2YWx1ZSI6MTAwMCwiY3VycmVuY3kiOiJUUlkifSwiYXBwcm92YWxfYWJvdmUiOnsidmFsdWUiOjMwMCwiY3VycmVuY3kiOiJUUlkifX1dfSwicGFyZW50IjpudWxsLCJzdGF0dXMiOiJodHRwczovL3BhLmt5YS5kZXYvc3RhdHVzL3BwXzZmYmQwZDE4In19.hLIVL1Ts5ZVohcPJZ7Twknu96GgH56usrK6yAp_-SL_6Pl5k3U4QRXVSMaUlg6E280Yf0XFPNbuJBX-fCoiTAQ",
+        "signature-input" : "sig1=(\"@method\" \"@authority\" \"@path\" \"@query\" \"signature-agent\" \"kya-passport\");created=1798133898;expires=1798133958;keyid=\"-w_MWj1WN1iJlMOECno9dpPLrCPSpPzdRmBYSyuVC78\";nonce=\"72dca18e-66c4-4e98-af24-844e15f4c5a1\";tag=\"web-bot-auth\"",
+        "signature" : "sig1=:xCve4aMh+4iJxlWtLJejzXfIABaAbVdD16/omgY91boRp4AINA3vwu0rbpWjG4mvZmj4BWSQ6CLGDC1Zbp4hDQ==:"
+      },
+      "body" : ""
+    },
+    "request_digest" : "sha-256=:OH5DGMoCZFgtXTB5gWsFa0hSPZ/mn/bFPsUnNVLNNZM=:",
+    "action" : "catalog.read",
+    "amount" : null,
+    "currency" : "TRY",
+    "expect" : {
+      "status" : 401,
+      "code" : "signature-invalid"
+    }
+  }, {
+    "name" : "sent to another host",
+    "request" : {
+      "method" : "POST",
+      "authority" : "other.example.com",
+      "path" : "/api/orders",
+      "query" : null,
+      "headers" : {
+        "signature-agent" : "\"https://pa.kya.dev\"",
+        "kya-passport" : "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCIsImtpZCI6Imp1dDVTdG5kTF9nYk1OWXduWEZ1UnBRTjYwSXQ0MFFMUTUxVkQtWk1nSncifQ.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJzdWIiOiJzcGlmZmU6Ly9reWEuZGV2L25zL2RlZmF1bHQvdGFzay9zaG9wLTdmM2EiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoicHBfNmZiZDBkMTgiLCJpYXQiOjE3OTgxMzM4OTgsIm5iZiI6MTc5ODEzMzg5OCwiZXhwIjoxNzk4MTQxMDk4LCJjbmYiOnsiandrIjp7Imt0eSI6Ik9LUCIsImNydiI6IkVkMjU1MTkiLCJ4IjoiZG11SmZ5U0pkakxqbDRza2YtTURmZF9FcVpmTjBhS2M4b3ZPNWIzTjNETSIsImtpZCI6Ii13X01XajFXTjFpSmxNT0VDbm85ZHBQTHJDUFNwUHpkUm1CWVN5dVZDNzgifX0sImt5YSI6eyJ2ZXIiOiIwLjIiLCJ0YXNrIjp7ImF0ZXNwYWNlIjoiZGVmYXVsdCIsIm5hbWUiOiJzaG9wLTdmM2EiLCJnYXRld2F5Ijoia3lhLWVncmVzcy1vbmx5In0sInByaW5jaXBhbCI6eyJzdWIiOiJhbHBlckBjcy5leGFtcGxlLmVkdSIsImlkcCI6Imh0dHBzOi8vc3NvLmV4YW1wbGUuZWR1IiwiYXV0aF90aW1lIjoxNzk4MTMzMjk4LCJvcmciOiJoYWNldHRlcGUtY3MvZGVzaWduLXRlYW0ifSwidmlzYSI6eyJob3N0cyI6WyJzaG9wLmV4YW1wbGUuY29tIiwiYXBpLmxsbS5leGFtcGxlIl0sImFjdGlvbnMiOlt7Im5hbWUiOiJjYXRhbG9nLnJlYWQifSx7Im5hbWUiOiJvcmRlci5jcmVhdGUiLCJwZXJfcmVxdWVzdCI6eyJ2YWx1ZSI6NTAwLCJjdXJyZW5jeSI6IlRSWSJ9LCJ0b3RhbCI6eyJ2YWx1ZSI6MTAwMCwiY3VycmVuY3kiOiJUUlkifSwiYXBwcm92YWxfYWJvdmUiOnsidmFsdWUiOjMwMCwiY3VycmVuY3kiOiJUUlkifX1dfSwicGFyZW50IjpudWxsLCJzdGF0dXMiOiJodHRwczovL3BhLmt5YS5kZXYvc3RhdHVzL3BwXzZmYmQwZDE4In19.hLIVL1Ts5ZVohcPJZ7Twknu96GgH56usrK6yAp_-SL_6Pl5k3U4QRXVSMaUlg6E280Yf0XFPNbuJBX-fCoiTAQ",
+        "content-digest" : "sha-256=:1kkRLdU8U+XMPcexbsTKtU/6UmjqBLHQG6rCewtum90=:",
+        "signature-input" : "sig1=(\"@method\" \"@authority\" \"@path\" \"signature-agent\" \"kya-passport\" \"content-digest\");created=1798133898;expires=1798133958;keyid=\"-w_MWj1WN1iJlMOECno9dpPLrCPSpPzdRmBYSyuVC78\";nonce=\"721761f6-32f5-41b8-bded-ee5cf95cd877\";tag=\"web-bot-auth\"",
+        "signature" : "sig1=:iuZ8xCM/s8xVOyWj2UAHLVKYgY/MtxwaLOoEn/iQZVbcbN3+ucWdctE3F4rWvPec3jyT7GwjEq2lQtQ8xCneDw==:"
+      },
+      "body" : "{\"item\":\"usb-c-cable\",\"qty\":2,\"amount\":180}"
+    },
+    "request_digest" : "sha-256=:lrQuuGBLMKeJ/LRB5avLfsqBcvSeB5EY+i7BX0nXAas=:",
+    "action" : "order.create",
+    "amount" : "180",
+    "currency" : "TRY",
+    "expect" : {
+      "status" : 401,
+      "code" : "wrong-host"
+    }
+  }, {
+    "name" : "stolen passport, other key",
+    "request" : {
+      "method" : "POST",
+      "authority" : "shop.example.com",
+      "path" : "/api/orders",
+      "query" : null,
+      "headers" : {
+        "signature-agent" : "\"https://pa.kya.dev\"",
+        "kya-passport" : "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCIsImtpZCI6Imp1dDVTdG5kTF9nYk1OWXduWEZ1UnBRTjYwSXQ0MFFMUTUxVkQtWk1nSncifQ.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJzdWIiOiJzcGlmZmU6Ly9reWEuZGV2L25zL2RlZmF1bHQvdGFzay9zaG9wLTdmM2EiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoicHBfNmZiZDBkMTgiLCJpYXQiOjE3OTgxMzM4OTgsIm5iZiI6MTc5ODEzMzg5OCwiZXhwIjoxNzk4MTQxMDk4LCJjbmYiOnsiandrIjp7Imt0eSI6Ik9LUCIsImNydiI6IkVkMjU1MTkiLCJ4IjoiZG11SmZ5U0pkakxqbDRza2YtTURmZF9FcVpmTjBhS2M4b3ZPNWIzTjNETSIsImtpZCI6Ii13X01XajFXTjFpSmxNT0VDbm85ZHBQTHJDUFNwUHpkUm1CWVN5dVZDNzgifX0sImt5YSI6eyJ2ZXIiOiIwLjIiLCJ0YXNrIjp7ImF0ZXNwYWNlIjoiZGVmYXVsdCIsIm5hbWUiOiJzaG9wLTdmM2EiLCJnYXRld2F5Ijoia3lhLWVncmVzcy1vbmx5In0sInByaW5jaXBhbCI6eyJzdWIiOiJhbHBlckBjcy5leGFtcGxlLmVkdSIsImlkcCI6Imh0dHBzOi8vc3NvLmV4YW1wbGUuZWR1IiwiYXV0aF90aW1lIjoxNzk4MTMzMjk4LCJvcmciOiJoYWNldHRlcGUtY3MvZGVzaWduLXRlYW0ifSwidmlzYSI6eyJob3N0cyI6WyJzaG9wLmV4YW1wbGUuY29tIiwiYXBpLmxsbS5leGFtcGxlIl0sImFjdGlvbnMiOlt7Im5hbWUiOiJjYXRhbG9nLnJlYWQifSx7Im5hbWUiOiJvcmRlci5jcmVhdGUiLCJwZXJfcmVxdWVzdCI6eyJ2YWx1ZSI6NTAwLCJjdXJyZW5jeSI6IlRSWSJ9LCJ0b3RhbCI6eyJ2YWx1ZSI6MTAwMCwiY3VycmVuY3kiOiJUUlkifSwiYXBwcm92YWxfYWJvdmUiOnsidmFsdWUiOjMwMCwiY3VycmVuY3kiOiJUUlkifX1dfSwicGFyZW50IjpudWxsLCJzdGF0dXMiOiJodHRwczovL3BhLmt5YS5kZXYvc3RhdHVzL3BwXzZmYmQwZDE4In19.hLIVL1Ts5ZVohcPJZ7Twknu96GgH56usrK6yAp_-SL_6Pl5k3U4QRXVSMaUlg6E280Yf0XFPNbuJBX-fCoiTAQ",
+        "content-digest" : "sha-256=:1kkRLdU8U+XMPcexbsTKtU/6UmjqBLHQG6rCewtum90=:",
+        "signature-input" : "sig1=(\"@method\" \"@authority\" \"@path\" \"signature-agent\" \"kya-passport\" \"content-digest\");created=1798133898;expires=1798133958;keyid=\"UbJBWLzWvogGU-AKqFB6PIBLUvb9VeIfezy5n40gP_c\";nonce=\"41801ea5-5de3-494c-afda-f78600dab170\";tag=\"web-bot-auth\"",
+        "signature" : "sig1=:o2Hzlg1Pmt56cuVTcHi97ffDPn1WMMp0MBPB9YFV+f7cXYYZ8qIIOotyeyphExDhmHpRm291Cc6Ar7DaQ/AxBQ==:"
+      },
+      "body" : "{\"item\":\"usb-c-cable\",\"qty\":2,\"amount\":180}"
+    },
+    "request_digest" : "sha-256=:qV5poGnJql6yJIDj0yavlDZJWUc4/6Oqvqu/v1OTLFE=:",
+    "action" : "order.create",
+    "amount" : "180",
+    "currency" : "TRY",
+    "expect" : {
+      "status" : 401,
+      "code" : "signature-invalid"
+    }
+  }, {
+    "name" : "forged passport",
+    "request" : {
+      "method" : "POST",
+      "authority" : "shop.example.com",
+      "path" : "/api/orders",
+      "query" : null,
+      "headers" : {
+        "signature-agent" : "\"https://pa.kya.dev\"",
+        "kya-passport" : "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCIsImtpZCI6InVMVllRTVp6NGJ2bnFabzlBTGl2NFp5ZERsaEdVeExLaHdpS3VNY1BfWTAifQ.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJzdWIiOiJzcGlmZmU6Ly9reWEuZGV2L25zL2RlZmF1bHQvdGFzay9zaG9wLTdmM2EiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoicHBfZWY1MTdlMDEiLCJpYXQiOjE3OTgxMzM4OTgsIm5iZiI6MTc5ODEzMzg5OCwiZXhwIjoxNzk4MTQxMDk4LCJjbmYiOnsiandrIjp7Imt0eSI6Ik9LUCIsImNydiI6IkVkMjU1MTkiLCJ4IjoidFNZc0pXWFhOdnUwbGZBUmh1MXUwWDdXTnpYcmM0NXlUMGJ2UGs1cVVmUSIsImtpZCI6IlR3ajRWTXA5UTJFcXVCTXc0OE1OWUZVUndEdUpvdjYyZ083a2NxTjhROUkifX0sImt5YSI6eyJ2ZXIiOiIwLjIiLCJ0YXNrIjp7ImF0ZXNwYWNlIjoiZGVmYXVsdCIsIm5hbWUiOiJzaG9wLTdmM2EiLCJnYXRld2F5Ijoia3lhLWVncmVzcy1vbmx5In0sInByaW5jaXBhbCI6eyJzdWIiOiJhbHBlckBjcy5leGFtcGxlLmVkdSIsImlkcCI6Imh0dHBzOi8vc3NvLmV4YW1wbGUuZWR1IiwiYXV0aF90aW1lIjoxNzk4MTMzMjk4LCJvcmciOiJoYWNldHRlcGUtY3MvZGVzaWduLXRlYW0ifSwidmlzYSI6eyJob3N0cyI6WyJzaG9wLmV4YW1wbGUuY29tIiwiYXBpLmxsbS5leGFtcGxlIl0sImFjdGlvbnMiOlt7Im5hbWUiOiJjYXRhbG9nLnJlYWQifSx7Im5hbWUiOiJvcmRlci5jcmVhdGUiLCJwZXJfcmVxdWVzdCI6eyJ2YWx1ZSI6NTAwLCJjdXJyZW5jeSI6IlRSWSJ9LCJ0b3RhbCI6eyJ2YWx1ZSI6MTAwMCwiY3VycmVuY3kiOiJUUlkifSwiYXBwcm92YWxfYWJvdmUiOnsidmFsdWUiOjMwMCwiY3VycmVuY3kiOiJUUlkifX1dfSwicGFyZW50IjpudWxsLCJzdGF0dXMiOiJodHRwczovL3BhLmt5YS5kZXYvc3RhdHVzL3BwX2VmNTE3ZTAxIn19.VnioQLbA93CZrEhpZebYrxIWkdjFsH3N4Lb9N8L5YhOXb8Ky-A0qr66MVYJwuS7C9_dukLjKTgsi3-MDJVlcBw",
+        "content-digest" : "sha-256=:1kkRLdU8U+XMPcexbsTKtU/6UmjqBLHQG6rCewtum90=:",
+        "signature-input" : "sig1=(\"@method\" \"@authority\" \"@path\" \"signature-agent\" \"kya-passport\" \"content-digest\");created=1798133898;expires=1798133958;keyid=\"Twj4VMp9Q2EquBMw48MNYFURwDuJov62gO7kcqN8Q9I\";nonce=\"e3e51cfa-fdc4-4c23-ad67-fcfc208c7e48\";tag=\"web-bot-auth\"",
+        "signature" : "sig1=:B/f0AtO9zella+bFVzzHuylxp0LfS4Ybs6DO60y3X6kmHVcvXK2xSWXRTtARiS/9nS0TczHPhm2xR3q5kI2GAQ==:"
+      },
+      "body" : "{\"item\":\"usb-c-cable\",\"qty\":2,\"amount\":180}"
+    },
+    "request_digest" : "sha-256=:qV5poGnJql6yJIDj0yavlDZJWUc4/6Oqvqu/v1OTLFE=:",
+    "action" : "order.create",
+    "amount" : "180",
+    "currency" : "TRY",
+    "expect" : {
+      "status" : 401,
+      "code" : "passport-invalid"
+    }
+  }, {
+    "name" : "passport with alg none",
+    "request" : {
+      "method" : "POST",
+      "authority" : "shop.example.com",
+      "path" : "/api/orders",
+      "query" : null,
+      "headers" : {
+        "signature-agent" : "\"https://pa.kya.dev\"",
+        "kya-passport" : "eyJhbGciOiJub25lIn0.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJzdWIiOiJzcGlmZmU6Ly9reWEuZGV2L25zL2RlZmF1bHQvdGFzay9zaG9wLTdmM2EiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoicHBfNmZiZDBkMTgiLCJpYXQiOjE3OTgxMzM4OTgsIm5iZiI6MTc5ODEzMzg5OCwiZXhwIjoxNzk4MTQxMDk4LCJjbmYiOnsiandrIjp7Imt0eSI6Ik9LUCIsImNydiI6IkVkMjU1MTkiLCJ4IjoiZG11SmZ5U0pkakxqbDRza2YtTURmZF9FcVpmTjBhS2M4b3ZPNWIzTjNETSIsImtpZCI6Ii13X01XajFXTjFpSmxNT0VDbm85ZHBQTHJDUFNwUHpkUm1CWVN5dVZDNzgifX0sImt5YSI6eyJ2ZXIiOiIwLjIiLCJ0YXNrIjp7ImF0ZXNwYWNlIjoiZGVmYXVsdCIsIm5hbWUiOiJzaG9wLTdmM2EiLCJnYXRld2F5Ijoia3lhLWVncmVzcy1vbmx5In0sInByaW5jaXBhbCI6eyJzdWIiOiJhbHBlckBjcy5leGFtcGxlLmVkdSIsImlkcCI6Imh0dHBzOi8vc3NvLmV4YW1wbGUuZWR1IiwiYXV0aF90aW1lIjoxNzk4MTMzMjk4LCJvcmciOiJoYWNldHRlcGUtY3MvZGVzaWduLXRlYW0ifSwidmlzYSI6eyJob3N0cyI6WyJzaG9wLmV4YW1wbGUuY29tIiwiYXBpLmxsbS5leGFtcGxlIl0sImFjdGlvbnMiOlt7Im5hbWUiOiJjYXRhbG9nLnJlYWQifSx7Im5hbWUiOiJvcmRlci5jcmVhdGUiLCJwZXJfcmVxdWVzdCI6eyJ2YWx1ZSI6NTAwLCJjdXJyZW5jeSI6IlRSWSJ9LCJ0b3RhbCI6eyJ2YWx1ZSI6MTAwMCwiY3VycmVuY3kiOiJUUlkifSwiYXBwcm92YWxfYWJvdmUiOnsidmFsdWUiOjMwMCwiY3VycmVuY3kiOiJUUlkifX1dfSwicGFyZW50IjpudWxsLCJzdGF0dXMiOiJodHRwczovL3BhLmt5YS5kZXYvc3RhdHVzL3BwXzZmYmQwZDE4In19.",
+        "content-digest" : "sha-256=:1kkRLdU8U+XMPcexbsTKtU/6UmjqBLHQG6rCewtum90=:",
+        "signature-input" : "sig1=(\"@method\" \"@authority\" \"@path\" \"signature-agent\" \"kya-passport\" \"content-digest\");created=1798133898;expires=1798133958;keyid=\"-w_MWj1WN1iJlMOECno9dpPLrCPSpPzdRmBYSyuVC78\";nonce=\"a9b8f732-df3b-491b-bec1-793eced3292b\";tag=\"web-bot-auth\"",
+        "signature" : "sig1=:ZLFenXHUSIw5bAVCUD294FxfEkMslQk/HhE3CX9wZywaSIgVy9xBX6rgwv/qb1GNGV0NggHptXa2u+I/De0LDA==:"
+      },
+      "body" : "{\"item\":\"usb-c-cable\",\"qty\":2,\"amount\":180}"
+    },
+    "request_digest" : "sha-256=:qV5poGnJql6yJIDj0yavlDZJWUc4/6Oqvqu/v1OTLFE=:",
+    "action" : "order.create",
+    "amount" : "180",
+    "currency" : "TRY",
+    "expect" : {
+      "status" : 401,
+      "code" : "passport-invalid"
+    }
+  }, {
+    "name" : "signature header missing",
+    "request" : {
+      "method" : "POST",
+      "authority" : "shop.example.com",
+      "path" : "/api/orders",
+      "query" : null,
+      "headers" : {
+        "signature-agent" : "\"https://pa.kya.dev\"",
+        "kya-passport" : "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCIsImtpZCI6Imp1dDVTdG5kTF9nYk1OWXduWEZ1UnBRTjYwSXQ0MFFMUTUxVkQtWk1nSncifQ.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJzdWIiOiJzcGlmZmU6Ly9reWEuZGV2L25zL2RlZmF1bHQvdGFzay9zaG9wLTdmM2EiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoicHBfNmZiZDBkMTgiLCJpYXQiOjE3OTgxMzM4OTgsIm5iZiI6MTc5ODEzMzg5OCwiZXhwIjoxNzk4MTQxMDk4LCJjbmYiOnsiandrIjp7Imt0eSI6Ik9LUCIsImNydiI6IkVkMjU1MTkiLCJ4IjoiZG11SmZ5U0pkakxqbDRza2YtTURmZF9FcVpmTjBhS2M4b3ZPNWIzTjNETSIsImtpZCI6Ii13X01XajFXTjFpSmxNT0VDbm85ZHBQTHJDUFNwUHpkUm1CWVN5dVZDNzgifX0sImt5YSI6eyJ2ZXIiOiIwLjIiLCJ0YXNrIjp7ImF0ZXNwYWNlIjoiZGVmYXVsdCIsIm5hbWUiOiJzaG9wLTdmM2EiLCJnYXRld2F5Ijoia3lhLWVncmVzcy1vbmx5In0sInByaW5jaXBhbCI6eyJzdWIiOiJhbHBlckBjcy5leGFtcGxlLmVkdSIsImlkcCI6Imh0dHBzOi8vc3NvLmV4YW1wbGUuZWR1IiwiYXV0aF90aW1lIjoxNzk4MTMzMjk4LCJvcmciOiJoYWNldHRlcGUtY3MvZGVzaWduLXRlYW0ifSwidmlzYSI6eyJob3N0cyI6WyJzaG9wLmV4YW1wbGUuY29tIiwiYXBpLmxsbS5leGFtcGxlIl0sImFjdGlvbnMiOlt7Im5hbWUiOiJjYXRhbG9nLnJlYWQifSx7Im5hbWUiOiJvcmRlci5jcmVhdGUiLCJwZXJfcmVxdWVzdCI6eyJ2YWx1ZSI6NTAwLCJjdXJyZW5jeSI6IlRSWSJ9LCJ0b3RhbCI6eyJ2YWx1ZSI6MTAwMCwiY3VycmVuY3kiOiJUUlkifSwiYXBwcm92YWxfYWJvdmUiOnsidmFsdWUiOjMwMCwiY3VycmVuY3kiOiJUUlkifX1dfSwicGFyZW50IjpudWxsLCJzdGF0dXMiOiJodHRwczovL3BhLmt5YS5kZXYvc3RhdHVzL3BwXzZmYmQwZDE4In19.hLIVL1Ts5ZVohcPJZ7Twknu96GgH56usrK6yAp_-SL_6Pl5k3U4QRXVSMaUlg6E280Yf0XFPNbuJBX-fCoiTAQ",
+        "content-digest" : "sha-256=:1kkRLdU8U+XMPcexbsTKtU/6UmjqBLHQG6rCewtum90=:",
+        "signature-input" : "sig1=(\"@method\" \"@authority\" \"@path\" \"signature-agent\" \"kya-passport\" \"content-digest\");created=1798133898;expires=1798133958;keyid=\"-w_MWj1WN1iJlMOECno9dpPLrCPSpPzdRmBYSyuVC78\";nonce=\"2be992b8-23bd-4a24-87f1-4f7961c276b3\";tag=\"web-bot-auth\""
+      },
+      "body" : "{\"item\":\"usb-c-cable\",\"qty\":2,\"amount\":180}"
+    },
+    "request_digest" : "sha-256=:qV5poGnJql6yJIDj0yavlDZJWUc4/6Oqvqu/v1OTLFE=:",
+    "action" : "order.create",
+    "amount" : "180",
+    "currency" : "TRY",
+    "expect" : {
+      "status" : 401,
+      "code" : "signature-missing"
+    }
+  }, {
+    "name" : "signature input malformed",
+    "request" : {
+      "method" : "POST",
+      "authority" : "shop.example.com",
+      "path" : "/api/orders",
+      "query" : null,
+      "headers" : {
+        "signature-agent" : "\"https://pa.kya.dev\"",
+        "kya-passport" : "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCIsImtpZCI6Imp1dDVTdG5kTF9nYk1OWXduWEZ1UnBRTjYwSXQ0MFFMUTUxVkQtWk1nSncifQ.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJzdWIiOiJzcGlmZmU6Ly9reWEuZGV2L25zL2RlZmF1bHQvdGFzay9zaG9wLTdmM2EiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoicHBfNmZiZDBkMTgiLCJpYXQiOjE3OTgxMzM4OTgsIm5iZiI6MTc5ODEzMzg5OCwiZXhwIjoxNzk4MTQxMDk4LCJjbmYiOnsiandrIjp7Imt0eSI6Ik9LUCIsImNydiI6IkVkMjU1MTkiLCJ4IjoiZG11SmZ5U0pkakxqbDRza2YtTURmZF9FcVpmTjBhS2M4b3ZPNWIzTjNETSIsImtpZCI6Ii13X01XajFXTjFpSmxNT0VDbm85ZHBQTHJDUFNwUHpkUm1CWVN5dVZDNzgifX0sImt5YSI6eyJ2ZXIiOiIwLjIiLCJ0YXNrIjp7ImF0ZXNwYWNlIjoiZGVmYXVsdCIsIm5hbWUiOiJzaG9wLTdmM2EiLCJnYXRld2F5Ijoia3lhLWVncmVzcy1vbmx5In0sInByaW5jaXBhbCI6eyJzdWIiOiJhbHBlckBjcy5leGFtcGxlLmVkdSIsImlkcCI6Imh0dHBzOi8vc3NvLmV4YW1wbGUuZWR1IiwiYXV0aF90aW1lIjoxNzk4MTMzMjk4LCJvcmciOiJoYWNldHRlcGUtY3MvZGVzaWduLXRlYW0ifSwidmlzYSI6eyJob3N0cyI6WyJzaG9wLmV4YW1wbGUuY29tIiwiYXBpLmxsbS5leGFtcGxlIl0sImFjdGlvbnMiOlt7Im5hbWUiOiJjYXRhbG9nLnJlYWQifSx7Im5hbWUiOiJvcmRlci5jcmVhdGUiLCJwZXJfcmVxdWVzdCI6eyJ2YWx1ZSI6NTAwLCJjdXJyZW5jeSI6IlRSWSJ9LCJ0b3RhbCI6eyJ2YWx1ZSI6MTAwMCwiY3VycmVuY3kiOiJUUlkifSwiYXBwcm92YWxfYWJvdmUiOnsidmFsdWUiOjMwMCwiY3VycmVuY3kiOiJUUlkifX1dfSwicGFyZW50IjpudWxsLCJzdGF0dXMiOiJodHRwczovL3BhLmt5YS5kZXYvc3RhdHVzL3BwXzZmYmQwZDE4In19.hLIVL1Ts5ZVohcPJZ7Twknu96GgH56usrK6yAp_-SL_6Pl5k3U4QRXVSMaUlg6E280Yf0XFPNbuJBX-fCoiTAQ",
+        "content-digest" : "sha-256=:1kkRLdU8U+XMPcexbsTKtU/6UmjqBLHQG6rCewtum90=:",
+        "signature-input" : "sig1=(",
+        "signature" : "sig1=:DQD7lcd3/6jJl+HzGit+kmmlCFENI3FM820RMKp61lI3lFnZBX5zi/sJqm6x/94FAXS82V3T0lMC42w4RRTWDw==:"
+      },
+      "body" : "{\"item\":\"usb-c-cable\",\"qty\":2,\"amount\":180}"
+    },
+    "request_digest" : "sha-256=:qV5poGnJql6yJIDj0yavlDZJWUc4/6Oqvqu/v1OTLFE=:",
+    "action" : "order.create",
+    "amount" : "180",
+    "currency" : "TRY",
+    "expect" : {
+      "status" : 401,
+      "code" : "signature-invalid"
+    }
+  }, {
+    "name" : "other signature tag",
+    "request" : {
+      "method" : "POST",
+      "authority" : "shop.example.com",
+      "path" : "/api/orders",
+      "query" : null,
+      "headers" : {
+        "signature-agent" : "\"https://pa.kya.dev\"",
+        "kya-passport" : "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCIsImtpZCI6Imp1dDVTdG5kTF9nYk1OWXduWEZ1UnBRTjYwSXQ0MFFMUTUxVkQtWk1nSncifQ.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJzdWIiOiJzcGlmZmU6Ly9reWEuZGV2L25zL2RlZmF1bHQvdGFzay9zaG9wLTdmM2EiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoicHBfNmZiZDBkMTgiLCJpYXQiOjE3OTgxMzM4OTgsIm5iZiI6MTc5ODEzMzg5OCwiZXhwIjoxNzk4MTQxMDk4LCJjbmYiOnsiandrIjp7Imt0eSI6Ik9LUCIsImNydiI6IkVkMjU1MTkiLCJ4IjoiZG11SmZ5U0pkakxqbDRza2YtTURmZF9FcVpmTjBhS2M4b3ZPNWIzTjNETSIsImtpZCI6Ii13X01XajFXTjFpSmxNT0VDbm85ZHBQTHJDUFNwUHpkUm1CWVN5dVZDNzgifX0sImt5YSI6eyJ2ZXIiOiIwLjIiLCJ0YXNrIjp7ImF0ZXNwYWNlIjoiZGVmYXVsdCIsIm5hbWUiOiJzaG9wLTdmM2EiLCJnYXRld2F5Ijoia3lhLWVncmVzcy1vbmx5In0sInByaW5jaXBhbCI6eyJzdWIiOiJhbHBlckBjcy5leGFtcGxlLmVkdSIsImlkcCI6Imh0dHBzOi8vc3NvLmV4YW1wbGUuZWR1IiwiYXV0aF90aW1lIjoxNzk4MTMzMjk4LCJvcmciOiJoYWNldHRlcGUtY3MvZGVzaWduLXRlYW0ifSwidmlzYSI6eyJob3N0cyI6WyJzaG9wLmV4YW1wbGUuY29tIiwiYXBpLmxsbS5leGFtcGxlIl0sImFjdGlvbnMiOlt7Im5hbWUiOiJjYXRhbG9nLnJlYWQifSx7Im5hbWUiOiJvcmRlci5jcmVhdGUiLCJwZXJfcmVxdWVzdCI6eyJ2YWx1ZSI6NTAwLCJjdXJyZW5jeSI6IlRSWSJ9LCJ0b3RhbCI6eyJ2YWx1ZSI6MTAwMCwiY3VycmVuY3kiOiJUUlkifSwiYXBwcm92YWxfYWJvdmUiOnsidmFsdWUiOjMwMCwiY3VycmVuY3kiOiJUUlkifX1dfSwicGFyZW50IjpudWxsLCJzdGF0dXMiOiJodHRwczovL3BhLmt5YS5kZXYvc3RhdHVzL3BwXzZmYmQwZDE4In19.hLIVL1Ts5ZVohcPJZ7Twknu96GgH56usrK6yAp_-SL_6Pl5k3U4QRXVSMaUlg6E280Yf0XFPNbuJBX-fCoiTAQ",
+        "content-digest" : "sha-256=:1kkRLdU8U+XMPcexbsTKtU/6UmjqBLHQG6rCewtum90=:",
+        "signature-input" : "sig1=(\"@method\" \"@authority\" \"@path\" \"signature-agent\" \"kya-passport\" \"content-digest\");created=1798133898;expires=1798133958;keyid=\"-w_MWj1WN1iJlMOECno9dpPLrCPSpPzdRmBYSyuVC78\";nonce=\"de766a98-e7a5-4243-9eff-90fb3aac8309\";tag=\"other\"",
+        "signature" : "sig1=:XU6CFrAE7SeeXGGsvgfQm6/GWH6ABaQa/irxqlzD0WKIkNCML8293ZEGa5332iTrEk0THxUniYNAg+so3/oICw==:"
+      },
+      "body" : "{\"item\":\"usb-c-cable\",\"qty\":2,\"amount\":180}"
+    },
+    "request_digest" : "sha-256=:qV5poGnJql6yJIDj0yavlDZJWUc4/6Oqvqu/v1OTLFE=:",
+    "action" : "order.create",
+    "amount" : "180",
+    "currency" : "TRY",
+    "expect" : {
+      "status" : 401,
+      "code" : "signature-invalid"
+    }
+  }, {
+    "name" : "nonce changed",
+    "request" : {
+      "method" : "POST",
+      "authority" : "shop.example.com",
+      "path" : "/api/orders",
+      "query" : null,
+      "headers" : {
+        "signature-agent" : "\"https://pa.kya.dev\"",
+        "kya-passport" : "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCIsImtpZCI6Imp1dDVTdG5kTF9nYk1OWXduWEZ1UnBRTjYwSXQ0MFFMUTUxVkQtWk1nSncifQ.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJzdWIiOiJzcGlmZmU6Ly9reWEuZGV2L25zL2RlZmF1bHQvdGFzay9zaG9wLTdmM2EiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoicHBfNmZiZDBkMTgiLCJpYXQiOjE3OTgxMzM4OTgsIm5iZiI6MTc5ODEzMzg5OCwiZXhwIjoxNzk4MTQxMDk4LCJjbmYiOnsiandrIjp7Imt0eSI6Ik9LUCIsImNydiI6IkVkMjU1MTkiLCJ4IjoiZG11SmZ5U0pkakxqbDRza2YtTURmZF9FcVpmTjBhS2M4b3ZPNWIzTjNETSIsImtpZCI6Ii13X01XajFXTjFpSmxNT0VDbm85ZHBQTHJDUFNwUHpkUm1CWVN5dVZDNzgifX0sImt5YSI6eyJ2ZXIiOiIwLjIiLCJ0YXNrIjp7ImF0ZXNwYWNlIjoiZGVmYXVsdCIsIm5hbWUiOiJzaG9wLTdmM2EiLCJnYXRld2F5Ijoia3lhLWVncmVzcy1vbmx5In0sInByaW5jaXBhbCI6eyJzdWIiOiJhbHBlckBjcy5leGFtcGxlLmVkdSIsImlkcCI6Imh0dHBzOi8vc3NvLmV4YW1wbGUuZWR1IiwiYXV0aF90aW1lIjoxNzk4MTMzMjk4LCJvcmciOiJoYWNldHRlcGUtY3MvZGVzaWduLXRlYW0ifSwidmlzYSI6eyJob3N0cyI6WyJzaG9wLmV4YW1wbGUuY29tIiwiYXBpLmxsbS5leGFtcGxlIl0sImFjdGlvbnMiOlt7Im5hbWUiOiJjYXRhbG9nLnJlYWQifSx7Im5hbWUiOiJvcmRlci5jcmVhdGUiLCJwZXJfcmVxdWVzdCI6eyJ2YWx1ZSI6NTAwLCJjdXJyZW5jeSI6IlRSWSJ9LCJ0b3RhbCI6eyJ2YWx1ZSI6MTAwMCwiY3VycmVuY3kiOiJUUlkifSwiYXBwcm92YWxfYWJvdmUiOnsidmFsdWUiOjMwMCwiY3VycmVuY3kiOiJUUlkifX1dfSwicGFyZW50IjpudWxsLCJzdGF0dXMiOiJodHRwczovL3BhLmt5YS5kZXYvc3RhdHVzL3BwXzZmYmQwZDE4In19.hLIVL1Ts5ZVohcPJZ7Twknu96GgH56usrK6yAp_-SL_6Pl5k3U4QRXVSMaUlg6E280Yf0XFPNbuJBX-fCoiTAQ",
+        "content-digest" : "sha-256=:1kkRLdU8U+XMPcexbsTKtU/6UmjqBLHQG6rCewtum90=:",
+        "signature-input" : "sig1=(\"@method\" \"@authority\" \"@path\" \"signature-agent\" \"kya-passport\" \"content-digest\");created=1798133898;expires=1798133958;keyid=\"-w_MWj1WN1iJlMOECno9dpPLrCPSpPzdRmBYSyuVC78\";nonce=\"x5f192544-c822-40e9-962e-32527a5082df\";tag=\"web-bot-auth\"",
+        "signature" : "sig1=:yjqthwuBiKc1VbkD36DqhcNLDPIJb8nspWC0I3deekOuZlSVAnSlcepBfHAaP22RM+X0x0k3zNG/VKyh7lHUDQ==:"
+      },
+      "body" : "{\"item\":\"usb-c-cable\",\"qty\":2,\"amount\":180}"
+    },
+    "request_digest" : "sha-256=:qV5poGnJql6yJIDj0yavlDZJWUc4/6Oqvqu/v1OTLFE=:",
+    "action" : "order.create",
+    "amount" : "180",
+    "currency" : "TRY",
+    "expect" : {
+      "status" : 401,
+      "code" : "signature-invalid"
+    }
+  }, {
+    "name" : "two matching signatures",
+    "request" : {
+      "method" : "POST",
+      "authority" : "shop.example.com",
+      "path" : "/api/orders",
+      "query" : null,
+      "headers" : {
+        "signature-agent" : "\"https://pa.kya.dev\"",
+        "kya-passport" : "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCIsImtpZCI6Imp1dDVTdG5kTF9nYk1OWXduWEZ1UnBRTjYwSXQ0MFFMUTUxVkQtWk1nSncifQ.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJzdWIiOiJzcGlmZmU6Ly9reWEuZGV2L25zL2RlZmF1bHQvdGFzay9zaG9wLTdmM2EiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoicHBfNmZiZDBkMTgiLCJpYXQiOjE3OTgxMzM4OTgsIm5iZiI6MTc5ODEzMzg5OCwiZXhwIjoxNzk4MTQxMDk4LCJjbmYiOnsiandrIjp7Imt0eSI6Ik9LUCIsImNydiI6IkVkMjU1MTkiLCJ4IjoiZG11SmZ5U0pkakxqbDRza2YtTURmZF9FcVpmTjBhS2M4b3ZPNWIzTjNETSIsImtpZCI6Ii13X01XajFXTjFpSmxNT0VDbm85ZHBQTHJDUFNwUHpkUm1CWVN5dVZDNzgifX0sImt5YSI6eyJ2ZXIiOiIwLjIiLCJ0YXNrIjp7ImF0ZXNwYWNlIjoiZGVmYXVsdCIsIm5hbWUiOiJzaG9wLTdmM2EiLCJnYXRld2F5Ijoia3lhLWVncmVzcy1vbmx5In0sInByaW5jaXBhbCI6eyJzdWIiOiJhbHBlckBjcy5leGFtcGxlLmVkdSIsImlkcCI6Imh0dHBzOi8vc3NvLmV4YW1wbGUuZWR1IiwiYXV0aF90aW1lIjoxNzk4MTMzMjk4LCJvcmciOiJoYWNldHRlcGUtY3MvZGVzaWduLXRlYW0ifSwidmlzYSI6eyJob3N0cyI6WyJzaG9wLmV4YW1wbGUuY29tIiwiYXBpLmxsbS5leGFtcGxlIl0sImFjdGlvbnMiOlt7Im5hbWUiOiJjYXRhbG9nLnJlYWQifSx7Im5hbWUiOiJvcmRlci5jcmVhdGUiLCJwZXJfcmVxdWVzdCI6eyJ2YWx1ZSI6NTAwLCJjdXJyZW5jeSI6IlRSWSJ9LCJ0b3RhbCI6eyJ2YWx1ZSI6MTAwMCwiY3VycmVuY3kiOiJUUlkifSwiYXBwcm92YWxfYWJvdmUiOnsidmFsdWUiOjMwMCwiY3VycmVuY3kiOiJUUlkifX1dfSwicGFyZW50IjpudWxsLCJzdGF0dXMiOiJodHRwczovL3BhLmt5YS5kZXYvc3RhdHVzL3BwXzZmYmQwZDE4In19.hLIVL1Ts5ZVohcPJZ7Twknu96GgH56usrK6yAp_-SL_6Pl5k3U4QRXVSMaUlg6E280Yf0XFPNbuJBX-fCoiTAQ",
+        "content-digest" : "sha-256=:1kkRLdU8U+XMPcexbsTKtU/6UmjqBLHQG6rCewtum90=:",
+        "signature-input" : "sig1=(\"@method\" \"@authority\" \"@path\" \"signature-agent\" \"kya-passport\" \"content-digest\");created=1798133898;expires=1798133958;keyid=\"-w_MWj1WN1iJlMOECno9dpPLrCPSpPzdRmBYSyuVC78\";nonce=\"44e3aaf7-71d7-435a-a16e-a5e0848a4d96\";tag=\"web-bot-auth\", sig2=(\"@method\" \"@authority\" \"@path\" \"signature-agent\" \"kya-passport\" \"content-digest\");created=1798133898;expires=1798133958;keyid=\"-w_MWj1WN1iJlMOECno9dpPLrCPSpPzdRmBYSyuVC78\";nonce=\"44e3aaf7-71d7-435a-a16e-a5e0848a4d96\";tag=\"web-bot-auth\"",
+        "signature" : "sig1=:uBAqFWeeEs/jVovLvnyL41Cv9AdtxZ4+uwG+W1A6ei+EgJ8cjejOg88qXoJE1hCnfcrqoC+HDPcqWyI+k5++Bg==:"
+      },
+      "body" : "{\"item\":\"usb-c-cable\",\"qty\":2,\"amount\":180}"
+    },
+    "request_digest" : "sha-256=:qV5poGnJql6yJIDj0yavlDZJWUc4/6Oqvqu/v1OTLFE=:",
+    "action" : "order.create",
+    "amount" : "180",
+    "currency" : "TRY",
+    "expect" : {
+      "status" : 401,
+      "code" : "signature-invalid"
+    }
+  }, {
+    "name" : "unknown signature agent",
+    "request" : {
+      "method" : "POST",
+      "authority" : "shop.example.com",
+      "path" : "/api/orders",
+      "query" : null,
+      "headers" : {
+        "signature-agent" : "\"https://evil.example\"",
+        "kya-passport" : "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCIsImtpZCI6Imp1dDVTdG5kTF9nYk1OWXduWEZ1UnBRTjYwSXQ0MFFMUTUxVkQtWk1nSncifQ.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJzdWIiOiJzcGlmZmU6Ly9reWEuZGV2L25zL2RlZmF1bHQvdGFzay9zaG9wLTdmM2EiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoicHBfNmZiZDBkMTgiLCJpYXQiOjE3OTgxMzM4OTgsIm5iZiI6MTc5ODEzMzg5OCwiZXhwIjoxNzk4MTQxMDk4LCJjbmYiOnsiandrIjp7Imt0eSI6Ik9LUCIsImNydiI6IkVkMjU1MTkiLCJ4IjoiZG11SmZ5U0pkakxqbDRza2YtTURmZF9FcVpmTjBhS2M4b3ZPNWIzTjNETSIsImtpZCI6Ii13X01XajFXTjFpSmxNT0VDbm85ZHBQTHJDUFNwUHpkUm1CWVN5dVZDNzgifX0sImt5YSI6eyJ2ZXIiOiIwLjIiLCJ0YXNrIjp7ImF0ZXNwYWNlIjoiZGVmYXVsdCIsIm5hbWUiOiJzaG9wLTdmM2EiLCJnYXRld2F5Ijoia3lhLWVncmVzcy1vbmx5In0sInByaW5jaXBhbCI6eyJzdWIiOiJhbHBlckBjcy5leGFtcGxlLmVkdSIsImlkcCI6Imh0dHBzOi8vc3NvLmV4YW1wbGUuZWR1IiwiYXV0aF90aW1lIjoxNzk4MTMzMjk4LCJvcmciOiJoYWNldHRlcGUtY3MvZGVzaWduLXRlYW0ifSwidmlzYSI6eyJob3N0cyI6WyJzaG9wLmV4YW1wbGUuY29tIiwiYXBpLmxsbS5leGFtcGxlIl0sImFjdGlvbnMiOlt7Im5hbWUiOiJjYXRhbG9nLnJlYWQifSx7Im5hbWUiOiJvcmRlci5jcmVhdGUiLCJwZXJfcmVxdWVzdCI6eyJ2YWx1ZSI6NTAwLCJjdXJyZW5jeSI6IlRSWSJ9LCJ0b3RhbCI6eyJ2YWx1ZSI6MTAwMCwiY3VycmVuY3kiOiJUUlkifSwiYXBwcm92YWxfYWJvdmUiOnsidmFsdWUiOjMwMCwiY3VycmVuY3kiOiJUUlkifX1dfSwicGFyZW50IjpudWxsLCJzdGF0dXMiOiJodHRwczovL3BhLmt5YS5kZXYvc3RhdHVzL3BwXzZmYmQwZDE4In19.hLIVL1Ts5ZVohcPJZ7Twknu96GgH56usrK6yAp_-SL_6Pl5k3U4QRXVSMaUlg6E280Yf0XFPNbuJBX-fCoiTAQ",
+        "content-digest" : "sha-256=:1kkRLdU8U+XMPcexbsTKtU/6UmjqBLHQG6rCewtum90=:",
+        "signature-input" : "sig1=(\"@method\" \"@authority\" \"@path\" \"signature-agent\" \"kya-passport\" \"content-digest\");created=1798133898;expires=1798133958;keyid=\"-w_MWj1WN1iJlMOECno9dpPLrCPSpPzdRmBYSyuVC78\";nonce=\"4e2970a3-d257-48bb-a719-01b29e527840\";tag=\"web-bot-auth\"",
+        "signature" : "sig1=:f0wjD3bEFvbBe/ehlnBfB098rE96+b1JHOWsAjVFfh816gUyi1ecIAitnCDq3N22nENbwxVYz3oKM7/PB65UAg==:"
+      },
+      "body" : "{\"item\":\"usb-c-cable\",\"qty\":2,\"amount\":180}"
+    },
+    "request_digest" : "sha-256=:qV5poGnJql6yJIDj0yavlDZJWUc4/6Oqvqu/v1OTLFE=:",
+    "action" : "order.create",
+    "amount" : "180",
+    "currency" : "TRY",
+    "expect" : {
+      "status" : 401,
+      "code" : "signature-invalid"
+    }
+  }, {
+    "name" : "passport expired",
+    "request" : {
+      "method" : "POST",
+      "authority" : "shop.example.com",
+      "path" : "/api/orders",
+      "query" : null,
+      "headers" : {
+        "signature-agent" : "\"https://pa.kya.dev\"",
+        "kya-passport" : "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCIsImtpZCI6Imp1dDVTdG5kTF9nYk1OWXduWEZ1UnBRTjYwSXQ0MFFMUTUxVkQtWk1nSncifQ.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJzdWIiOiJzcGlmZmU6Ly9reWEuZGV2L25zL2RlZmF1bHQvdGFzay9zaG9wLTdmM2EiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoicHBfOTk3NDg0YWYiLCJpYXQiOjE3OTgxMzM4OTgsIm5iZiI6MTc5ODEzMzg5OCwiZXhwIjoxNzk4MTMzODk4LCJjbmYiOnsiandrIjp7Imt0eSI6Ik9LUCIsImNydiI6IkVkMjU1MTkiLCJ4IjoidHVuQlllUzlrczN3VDMtd2tMc1JrRk5NaFdlazNrNTAyMTNJOUluNDg5byIsImtpZCI6IjZaQ2tQbHF1bTdVam1nWFV5XzVSa2tEcVBsSjRkeVI2TExMQWc5bzRmd0UifX0sImt5YSI6eyJ2ZXIiOiIwLjIiLCJ0YXNrIjp7ImF0ZXNwYWNlIjoiZGVmYXVsdCIsIm5hbWUiOiJzaG9wLTdmM2EiLCJnYXRld2F5Ijoia3lhLWVncmVzcy1vbmx5In0sInByaW5jaXBhbCI6eyJzdWIiOiJhbHBlckBjcy5leGFtcGxlLmVkdSIsImlkcCI6Imh0dHBzOi8vc3NvLmV4YW1wbGUuZWR1IiwiYXV0aF90aW1lIjoxNzk4MTMzMjk4LCJvcmciOiJoYWNldHRlcGUtY3MvZGVzaWduLXRlYW0ifSwidmlzYSI6eyJob3N0cyI6WyJzaG9wLmV4YW1wbGUuY29tIiwiYXBpLmxsbS5leGFtcGxlIl0sImFjdGlvbnMiOlt7Im5hbWUiOiJjYXRhbG9nLnJlYWQifSx7Im5hbWUiOiJvcmRlci5jcmVhdGUiLCJwZXJfcmVxdWVzdCI6eyJ2YWx1ZSI6NTAwLCJjdXJyZW5jeSI6IlRSWSJ9LCJ0b3RhbCI6eyJ2YWx1ZSI6MTAwMCwiY3VycmVuY3kiOiJUUlkifSwiYXBwcm92YWxfYWJvdmUiOnsidmFsdWUiOjMwMCwiY3VycmVuY3kiOiJUUlkifX1dfSwicGFyZW50IjpudWxsLCJzdGF0dXMiOiJodHRwczovL3BhLmt5YS5kZXYvc3RhdHVzL3BwXzk5NzQ4NGFmIn19.G9Br6VVhTvbytWtQSp5vu9gEEmSg7N6FMC6-_g31lZA6L9xdCsBehk7mr_mkmOQzDMKvoYydidU6_HC6Pq9pBw",
+        "content-digest" : "sha-256=:1kkRLdU8U+XMPcexbsTKtU/6UmjqBLHQG6rCewtum90=:",
+        "signature-input" : "sig1=(\"@method\" \"@authority\" \"@path\" \"signature-agent\" \"kya-passport\" \"content-digest\");created=1798133898;expires=1798133958;keyid=\"6ZCkPlqum7UjmgXUy_5RkkDqPlJ4dyR6LLLAg9o4fwE\";nonce=\"657ba01f-3cc9-4c41-96e4-035a55003bc8\";tag=\"web-bot-auth\"",
+        "signature" : "sig1=:yqls9qTA9Jbi6PZwAGJjNoAlzxUlrZAP1Y3by5r+1YlwfCBWPMdNeJHZaMOrU3GyD3U9jWBpVsZSATZs0uQvCQ==:"
+      },
+      "body" : "{\"item\":\"usb-c-cable\",\"qty\":2,\"amount\":180}"
+    },
+    "request_digest" : "sha-256=:qV5poGnJql6yJIDj0yavlDZJWUc4/6Oqvqu/v1OTLFE=:",
+    "action" : "order.create",
+    "amount" : "180",
+    "currency" : "TRY",
+    "expect" : {
+      "status" : 401,
+      "code" : "passport-expired"
+    }
+  }, {
+    "name" : "passport not valid yet",
+    "request" : {
+      "method" : "POST",
+      "authority" : "shop.example.com",
+      "path" : "/api/orders",
+      "query" : null,
+      "headers" : {
+        "signature-agent" : "\"https://pa.kya.dev\"",
+        "kya-passport" : "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCIsImtpZCI6Imp1dDVTdG5kTF9nYk1OWXduWEZ1UnBRTjYwSXQ0MFFMUTUxVkQtWk1nSncifQ.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJzdWIiOiJzcGlmZmU6Ly9reWEuZGV2L25zL2RlZmF1bHQvdGFzay9zaG9wLTdmM2EiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoicHBfMTY2ODBiMTgiLCJpYXQiOjE3OTgxMzM4OTgsIm5iZiI6MTc5ODEzMzg5OSwiZXhwIjoxNzk4MTQxMDk4LCJjbmYiOnsiandrIjp7Imt0eSI6Ik9LUCIsImNydiI6IkVkMjU1MTkiLCJ4IjoiYkxFQ2xTbEpnSE9hdHJyd1g0T056a1pjSlFTZnNRbnFfU2dGU3RoWmRCSSIsImtpZCI6IlVjVHI3RGNQVmxQd2NFWEhSUlZTVzI2NEtxQmJqZVhFclpmQk5GbXdWSmMifX0sImt5YSI6eyJ2ZXIiOiIwLjIiLCJ0YXNrIjp7ImF0ZXNwYWNlIjoiZGVmYXVsdCIsIm5hbWUiOiJzaG9wLTdmM2EiLCJnYXRld2F5Ijoia3lhLWVncmVzcy1vbmx5In0sInByaW5jaXBhbCI6eyJzdWIiOiJhbHBlckBjcy5leGFtcGxlLmVkdSIsImlkcCI6Imh0dHBzOi8vc3NvLmV4YW1wbGUuZWR1IiwiYXV0aF90aW1lIjoxNzk4MTMzMjk4LCJvcmciOiJoYWNldHRlcGUtY3MvZGVzaWduLXRlYW0ifSwidmlzYSI6eyJob3N0cyI6WyJzaG9wLmV4YW1wbGUuY29tIiwiYXBpLmxsbS5leGFtcGxlIl0sImFjdGlvbnMiOlt7Im5hbWUiOiJjYXRhbG9nLnJlYWQifSx7Im5hbWUiOiJvcmRlci5jcmVhdGUiLCJwZXJfcmVxdWVzdCI6eyJ2YWx1ZSI6NTAwLCJjdXJyZW5jeSI6IlRSWSJ9LCJ0b3RhbCI6eyJ2YWx1ZSI6MTAwMCwiY3VycmVuY3kiOiJUUlkifSwiYXBwcm92YWxfYWJvdmUiOnsidmFsdWUiOjMwMCwiY3VycmVuY3kiOiJUUlkifX1dfSwicGFyZW50IjpudWxsLCJzdGF0dXMiOiJodHRwczovL3BhLmt5YS5kZXYvc3RhdHVzL3BwXzE2NjgwYjE4In19.e7DSP21I38VIVWlfSESLuxkWa4JhuyG7pttNM9cDr1fFm-rw6XFx9Fv2YQbs3GUvJioXjXfb4xoBK-wyvTD1Bg",
+        "content-digest" : "sha-256=:1kkRLdU8U+XMPcexbsTKtU/6UmjqBLHQG6rCewtum90=:",
+        "signature-input" : "sig1=(\"@method\" \"@authority\" \"@path\" \"signature-agent\" \"kya-passport\" \"content-digest\");created=1798133898;expires=1798133958;keyid=\"UcTr7DcPVlPwcEXHRRVSW264KqBbjeXErZfBNFmwVJc\";nonce=\"c80fd6b7-5f3c-4d9f-a76a-e9c696017320\";tag=\"web-bot-auth\"",
+        "signature" : "sig1=:75QpOK0X3kajDoa9qRiL/l2OJfqshLB8OqIhjB4u99xxVVE60QXkv4bblVF6qjeqBNYY7+Cvu+BN3wEAuZuVAw==:"
+      },
+      "body" : "{\"item\":\"usb-c-cable\",\"qty\":2,\"amount\":180}"
+    },
+    "request_digest" : "sha-256=:qV5poGnJql6yJIDj0yavlDZJWUc4/6Oqvqu/v1OTLFE=:",
+    "action" : "order.create",
+    "amount" : "180",
+    "currency" : "TRY",
+    "expect" : {
+      "status" : 401,
+      "code" : "passport-expired"
+    }
+  }, {
+    "name" : "passport for another audience",
+    "request" : {
+      "method" : "POST",
+      "authority" : "shop.example.com",
+      "path" : "/api/orders",
+      "query" : null,
+      "headers" : {
+        "signature-agent" : "\"https://pa.kya.dev\"",
+        "kya-passport" : "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCIsImtpZCI6Imp1dDVTdG5kTF9nYk1OWXduWEZ1UnBRTjYwSXQ0MFFMUTUxVkQtWk1nSncifQ.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJzdWIiOiJzcGlmZmU6Ly9reWEuZGV2L25zL2RlZmF1bHQvdGFzay9zaG9wLTdmM2EiLCJhdWQiOiJiYW5rLmV4YW1wbGUuY29tIiwianRpIjoicHBfYzA2ZTFmN2MiLCJpYXQiOjE3OTgxMzM4OTgsIm5iZiI6MTc5ODEzMzg5OCwiZXhwIjoxNzk4MTQxMDk4LCJjbmYiOnsiandrIjp7Imt0eSI6Ik9LUCIsImNydiI6IkVkMjU1MTkiLCJ4IjoiYXZiYklLa0hLY0U2LVNVTjI3UkNhQ1JUQjJMM24wLTF1aVg0c24xMzRybyIsImtpZCI6IjhRbXVzdnNEZ0VoeWZDV2EzUk1hb09SYWhtdlRlbkY1R3dvbWZoLW0xbXMifX0sImt5YSI6eyJ2ZXIiOiIwLjIiLCJ0YXNrIjp7ImF0ZXNwYWNlIjoiZGVmYXVsdCIsIm5hbWUiOiJzaG9wLTdmM2EiLCJnYXRld2F5Ijoia3lhLWVncmVzcy1vbmx5In0sInByaW5jaXBhbCI6eyJzdWIiOiJhbHBlckBjcy5leGFtcGxlLmVkdSIsImlkcCI6Imh0dHBzOi8vc3NvLmV4YW1wbGUuZWR1IiwiYXV0aF90aW1lIjoxNzk4MTMzMjk4LCJvcmciOiJoYWNldHRlcGUtY3MvZGVzaWduLXRlYW0ifSwidmlzYSI6eyJob3N0cyI6WyJzaG9wLmV4YW1wbGUuY29tIiwiYXBpLmxsbS5leGFtcGxlIl0sImFjdGlvbnMiOlt7Im5hbWUiOiJjYXRhbG9nLnJlYWQifSx7Im5hbWUiOiJvcmRlci5jcmVhdGUiLCJwZXJfcmVxdWVzdCI6eyJ2YWx1ZSI6NTAwLCJjdXJyZW5jeSI6IlRSWSJ9LCJ0b3RhbCI6eyJ2YWx1ZSI6MTAwMCwiY3VycmVuY3kiOiJUUlkifSwiYXBwcm92YWxfYWJvdmUiOnsidmFsdWUiOjMwMCwiY3VycmVuY3kiOiJUUlkifX1dfSwicGFyZW50IjpudWxsLCJzdGF0dXMiOiJodHRwczovL3BhLmt5YS5kZXYvc3RhdHVzL3BwX2MwNmUxZjdjIn19.zo8L86HQAxPGpHUDRNb31b3G--THiIvo0OZNHu43I85dz-HPIirO6zno9bsaSNLfoMvkAr9QYLdkeZVrflKHCw",
+        "content-digest" : "sha-256=:1kkRLdU8U+XMPcexbsTKtU/6UmjqBLHQG6rCewtum90=:",
+        "signature-input" : "sig1=(\"@method\" \"@authority\" \"@path\" \"signature-agent\" \"kya-passport\" \"content-digest\");created=1798133898;expires=1798133958;keyid=\"8QmusvsDgEhyfCWa3RMaoORahmvTenF5Gwomfh-m1ms\";nonce=\"ba953946-c0ab-4d0e-b362-8a98a387e5ea\";tag=\"web-bot-auth\"",
+        "signature" : "sig1=:1CM3de0H5Jhx73D7mPAii62MehuXB8pPyKyIwMrKdhE8BfZhBu8pK6SMEZQldFw9X5eL4HkbD76YpX3LGdvFAw==:"
+      },
+      "body" : "{\"item\":\"usb-c-cable\",\"qty\":2,\"amount\":180}"
+    },
+    "request_digest" : "sha-256=:qV5poGnJql6yJIDj0yavlDZJWUc4/6Oqvqu/v1OTLFE=:",
+    "action" : "order.create",
+    "amount" : "180",
+    "currency" : "TRY",
+    "expect" : {
+      "status" : 401,
+      "code" : "passport-invalid"
+    }
+  }, {
+    "name" : "passport revoked",
+    "request" : {
+      "method" : "POST",
+      "authority" : "shop.example.com",
+      "path" : "/api/orders",
+      "query" : null,
+      "headers" : {
+        "signature-agent" : "\"https://pa.kya.dev\"",
+        "kya-passport" : "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCIsImtpZCI6Imp1dDVTdG5kTF9nYk1OWXduWEZ1UnBRTjYwSXQ0MFFMUTUxVkQtWk1nSncifQ.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJzdWIiOiJzcGlmZmU6Ly9reWEuZGV2L25zL2RlZmF1bHQvdGFzay9zaG9wLTdmM2EiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoicHBfNWY4NjkzNzgiLCJpYXQiOjE3OTgxMzM4OTgsIm5iZiI6MTc5ODEzMzg5OCwiZXhwIjoxNzk4MTQxMDk4LCJjbmYiOnsiandrIjp7Imt0eSI6Ik9LUCIsImNydiI6IkVkMjU1MTkiLCJ4IjoiM1RIYUFMNG5YVTgxZ1lCcVEyalZpcWlHVUdVYldsek9OMnYxdHJmd1RicyIsImtpZCI6IjBJZ3pjRnRCbDFQYmZpWHg5YWhWZEdIdWZUVXpKTC1mSzBCb0hycy00SHcifX0sImt5YSI6eyJ2ZXIiOiIwLjIiLCJ0YXNrIjp7ImF0ZXNwYWNlIjoiZGVmYXVsdCIsIm5hbWUiOiJzaG9wLTdmM2EiLCJnYXRld2F5Ijoia3lhLWVncmVzcy1vbmx5In0sInByaW5jaXBhbCI6eyJzdWIiOiJhbHBlckBjcy5leGFtcGxlLmVkdSIsImlkcCI6Imh0dHBzOi8vc3NvLmV4YW1wbGUuZWR1IiwiYXV0aF90aW1lIjoxNzk4MTMzMjk4LCJvcmciOiJoYWNldHRlcGUtY3MvZGVzaWduLXRlYW0ifSwidmlzYSI6eyJob3N0cyI6WyJzaG9wLmV4YW1wbGUuY29tIiwiYXBpLmxsbS5leGFtcGxlIl0sImFjdGlvbnMiOlt7Im5hbWUiOiJjYXRhbG9nLnJlYWQifSx7Im5hbWUiOiJvcmRlci5jcmVhdGUiLCJwZXJfcmVxdWVzdCI6eyJ2YWx1ZSI6NTAwLCJjdXJyZW5jeSI6IlRSWSJ9LCJ0b3RhbCI6eyJ2YWx1ZSI6MTAwMCwiY3VycmVuY3kiOiJUUlkifSwiYXBwcm92YWxfYWJvdmUiOnsidmFsdWUiOjMwMCwiY3VycmVuY3kiOiJUUlkifX1dfSwicGFyZW50IjpudWxsLCJzdGF0dXMiOiJodHRwczovL3BhLmt5YS5kZXYvc3RhdHVzL3BwXzVmODY5Mzc4In19.ivnjyzerlZokDa3k-oCv6a0wi29RdvWdZu0F9K-lWupQVN9Q8cVZAZO-_k9et9QT1iMse7TkjLMBIlQz-3O2Aw",
+        "content-digest" : "sha-256=:1kkRLdU8U+XMPcexbsTKtU/6UmjqBLHQG6rCewtum90=:",
+        "signature-input" : "sig1=(\"@method\" \"@authority\" \"@path\" \"signature-agent\" \"kya-passport\" \"content-digest\");created=1798133898;expires=1798133958;keyid=\"0IgzcFtBl1PbfiXx9ahVdGHufTUzJL-fK0BoHrs-4Hw\";nonce=\"f4fb8b8e-64e1-4aa5-9f11-a55c4c1f1b5c\";tag=\"web-bot-auth\"",
+        "signature" : "sig1=:BlR/Poy+WpjwLH+MAqs0TAUceuqnt1JBxsqno3+UOlN1EDNejEwqzacNwsv33MRLUha0I0LLT97BKqerVyThCQ==:"
+      },
+      "body" : "{\"item\":\"usb-c-cable\",\"qty\":2,\"amount\":180}"
+    },
+    "request_digest" : "sha-256=:qV5poGnJql6yJIDj0yavlDZJWUc4/6Oqvqu/v1OTLFE=:",
+    "action" : "order.create",
+    "amount" : "180",
+    "currency" : "TRY",
+    "expect" : {
+      "status" : 401,
+      "code" : "passport-revoked"
+    }
+  }, {
+    "name" : "host not in visa",
+    "request" : {
+      "method" : "POST",
+      "authority" : "shop.example.com",
+      "path" : "/api/orders",
+      "query" : null,
+      "headers" : {
+        "signature-agent" : "\"https://pa.kya.dev\"",
+        "kya-passport" : "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCIsImtpZCI6Imp1dDVTdG5kTF9nYk1OWXduWEZ1UnBRTjYwSXQ0MFFMUTUxVkQtWk1nSncifQ.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJzdWIiOiJzcGlmZmU6Ly9reWEuZGV2L25zL2RlZmF1bHQvdGFzay9zaG9wLTdmM2EiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoicHBfMmM2YjQ1OGYiLCJpYXQiOjE3OTgxMzM4OTgsIm5iZiI6MTc5ODEzMzg5OCwiZXhwIjoxNzk4MTQxMDk4LCJjbmYiOnsiandrIjp7Imt0eSI6Ik9LUCIsImNydiI6IkVkMjU1MTkiLCJ4IjoiYzZmNXU0RUZWSlpJbDg3VGgzNF9oSnQtYzdxd3U1ZmlyZl8wNDlDbFlLbyIsImtpZCI6Ik1kSE5Pb2lIbDZzU2dpOVN1QmJSRXlTMjd0ekNQUE1sYzNMV0wzSUV5bm8ifX0sImt5YSI6eyJ2ZXIiOiIwLjIiLCJ0YXNrIjp7ImF0ZXNwYWNlIjoiZGVmYXVsdCIsIm5hbWUiOiJzaG9wLTdmM2EiLCJnYXRld2F5Ijoia3lhLWVncmVzcy1vbmx5In0sInByaW5jaXBhbCI6eyJzdWIiOiJhbHBlckBjcy5leGFtcGxlLmVkdSIsImlkcCI6Imh0dHBzOi8vc3NvLmV4YW1wbGUuZWR1IiwiYXV0aF90aW1lIjoxNzk4MTMzMjk4LCJvcmciOiJoYWNldHRlcGUtY3MvZGVzaWduLXRlYW0ifSwidmlzYSI6eyJob3N0cyI6WyJvdGhlci5leGFtcGxlLmNvbSJdLCJhY3Rpb25zIjpbeyJuYW1lIjoiY2F0YWxvZy5yZWFkIn0seyJuYW1lIjoib3JkZXIuY3JlYXRlIiwicGVyX3JlcXVlc3QiOnsidmFsdWUiOjUwMCwiY3VycmVuY3kiOiJUUlkifSwidG90YWwiOnsidmFsdWUiOjEwMDAsImN1cnJlbmN5IjoiVFJZIn0sImFwcHJvdmFsX2Fib3ZlIjp7InZhbHVlIjozMDAsImN1cnJlbmN5IjoiVFJZIn19XX0sInBhcmVudCI6bnVsbCwic3RhdHVzIjoiaHR0cHM6Ly9wYS5reWEuZGV2L3N0YXR1cy9wcF8yYzZiNDU4ZiJ9fQ.UqcB0N2n44mpypa6VhJQGCKOVHvWrzmJH7rr9VQ1dVK4elsgOzSAg98gN9149I4PIflYQ2yhXlb5qhLC8GwYBg",
+        "content-digest" : "sha-256=:1kkRLdU8U+XMPcexbsTKtU/6UmjqBLHQG6rCewtum90=:",
+        "signature-input" : "sig1=(\"@method\" \"@authority\" \"@path\" \"signature-agent\" \"kya-passport\" \"content-digest\");created=1798133898;expires=1798133958;keyid=\"MdHNOoiHl6sSgi9SuBbREyS27tzCPPMlc3LWL3IEyno\";nonce=\"ccc72c3b-bf0a-4ee8-abe6-b3c3ac827de6\";tag=\"web-bot-auth\"",
+        "signature" : "sig1=:bcnLlkQIXYDiGGgptadom3hGQMdyAK+l9x//uytGq6r5D9kDAR42lvtGFJqp2RLcAx+sxBmC8fwXIl1zceGtDA==:"
+      },
+      "body" : "{\"item\":\"usb-c-cable\",\"qty\":2,\"amount\":180}"
+    },
+    "request_digest" : "sha-256=:qV5poGnJql6yJIDj0yavlDZJWUc4/6Oqvqu/v1OTLFE=:",
+    "action" : "order.create",
+    "amount" : "180",
+    "currency" : "TRY",
+    "expect" : {
+      "status" : 403,
+      "code" : "host-not-allowed"
+    }
+  }, {
+    "name" : "action not in visa",
+    "request" : {
+      "method" : "POST",
+      "authority" : "shop.example.com",
+      "path" : "/api/orders",
+      "query" : null,
+      "headers" : {
+        "signature-agent" : "\"https://pa.kya.dev\"",
+        "kya-passport" : "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCIsImtpZCI6Imp1dDVTdG5kTF9nYk1OWXduWEZ1UnBRTjYwSXQ0MFFMUTUxVkQtWk1nSncifQ.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJzdWIiOiJzcGlmZmU6Ly9reWEuZGV2L25zL2RlZmF1bHQvdGFzay9zaG9wLTdmM2EiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoicHBfNmZiZDBkMTgiLCJpYXQiOjE3OTgxMzM4OTgsIm5iZiI6MTc5ODEzMzg5OCwiZXhwIjoxNzk4MTQxMDk4LCJjbmYiOnsiandrIjp7Imt0eSI6Ik9LUCIsImNydiI6IkVkMjU1MTkiLCJ4IjoiZG11SmZ5U0pkakxqbDRza2YtTURmZF9FcVpmTjBhS2M4b3ZPNWIzTjNETSIsImtpZCI6Ii13X01XajFXTjFpSmxNT0VDbm85ZHBQTHJDUFNwUHpkUm1CWVN5dVZDNzgifX0sImt5YSI6eyJ2ZXIiOiIwLjIiLCJ0YXNrIjp7ImF0ZXNwYWNlIjoiZGVmYXVsdCIsIm5hbWUiOiJzaG9wLTdmM2EiLCJnYXRld2F5Ijoia3lhLWVncmVzcy1vbmx5In0sInByaW5jaXBhbCI6eyJzdWIiOiJhbHBlckBjcy5leGFtcGxlLmVkdSIsImlkcCI6Imh0dHBzOi8vc3NvLmV4YW1wbGUuZWR1IiwiYXV0aF90aW1lIjoxNzk4MTMzMjk4LCJvcmciOiJoYWNldHRlcGUtY3MvZGVzaWduLXRlYW0ifSwidmlzYSI6eyJob3N0cyI6WyJzaG9wLmV4YW1wbGUuY29tIiwiYXBpLmxsbS5leGFtcGxlIl0sImFjdGlvbnMiOlt7Im5hbWUiOiJjYXRhbG9nLnJlYWQifSx7Im5hbWUiOiJvcmRlci5jcmVhdGUiLCJwZXJfcmVxdWVzdCI6eyJ2YWx1ZSI6NTAwLCJjdXJyZW5jeSI6IlRSWSJ9LCJ0b3RhbCI6eyJ2YWx1ZSI6MTAwMCwiY3VycmVuY3kiOiJUUlkifSwiYXBwcm92YWxfYWJvdmUiOnsidmFsdWUiOjMwMCwiY3VycmVuY3kiOiJUUlkifX1dfSwicGFyZW50IjpudWxsLCJzdGF0dXMiOiJodHRwczovL3BhLmt5YS5kZXYvc3RhdHVzL3BwXzZmYmQwZDE4In19.hLIVL1Ts5ZVohcPJZ7Twknu96GgH56usrK6yAp_-SL_6Pl5k3U4QRXVSMaUlg6E280Yf0XFPNbuJBX-fCoiTAQ",
+        "content-digest" : "sha-256=:1kkRLdU8U+XMPcexbsTKtU/6UmjqBLHQG6rCewtum90=:",
+        "signature-input" : "sig1=(\"@method\" \"@authority\" \"@path\" \"signature-agent\" \"kya-passport\" \"content-digest\");created=1798133898;expires=1798133958;keyid=\"-w_MWj1WN1iJlMOECno9dpPLrCPSpPzdRmBYSyuVC78\";nonce=\"6fdc5161-aded-4f63-85d2-c1866836e5ba\";tag=\"web-bot-auth\"",
+        "signature" : "sig1=:N8FFFp+9UZ+9vIfuB5TwmbmIM7orX3n2qWq9GzFtHIZIU2ra0KdobhFqma32+cAtJQaYZNAzImjEiqBF56jnBQ==:"
+      },
+      "body" : "{\"item\":\"usb-c-cable\",\"qty\":2,\"amount\":180}"
+    },
+    "request_digest" : "sha-256=:qV5poGnJql6yJIDj0yavlDZJWUc4/6Oqvqu/v1OTLFE=:",
+    "action" : "funds.transfer",
+    "amount" : "9000",
+    "currency" : "TRY",
+    "expect" : {
+      "status" : 403,
+      "code" : "action-not-allowed"
+    }
+  }, {
+    "name" : "amount missing",
+    "request" : {
+      "method" : "POST",
+      "authority" : "shop.example.com",
+      "path" : "/api/orders",
+      "query" : null,
+      "headers" : {
+        "signature-agent" : "\"https://pa.kya.dev\"",
+        "kya-passport" : "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCIsImtpZCI6Imp1dDVTdG5kTF9nYk1OWXduWEZ1UnBRTjYwSXQ0MFFMUTUxVkQtWk1nSncifQ.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJzdWIiOiJzcGlmZmU6Ly9reWEuZGV2L25zL2RlZmF1bHQvdGFzay9zaG9wLTdmM2EiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoicHBfNmZiZDBkMTgiLCJpYXQiOjE3OTgxMzM4OTgsIm5iZiI6MTc5ODEzMzg5OCwiZXhwIjoxNzk4MTQxMDk4LCJjbmYiOnsiandrIjp7Imt0eSI6Ik9LUCIsImNydiI6IkVkMjU1MTkiLCJ4IjoiZG11SmZ5U0pkakxqbDRza2YtTURmZF9FcVpmTjBhS2M4b3ZPNWIzTjNETSIsImtpZCI6Ii13X01XajFXTjFpSmxNT0VDbm85ZHBQTHJDUFNwUHpkUm1CWVN5dVZDNzgifX0sImt5YSI6eyJ2ZXIiOiIwLjIiLCJ0YXNrIjp7ImF0ZXNwYWNlIjoiZGVmYXVsdCIsIm5hbWUiOiJzaG9wLTdmM2EiLCJnYXRld2F5Ijoia3lhLWVncmVzcy1vbmx5In0sInByaW5jaXBhbCI6eyJzdWIiOiJhbHBlckBjcy5leGFtcGxlLmVkdSIsImlkcCI6Imh0dHBzOi8vc3NvLmV4YW1wbGUuZWR1IiwiYXV0aF90aW1lIjoxNzk4MTMzMjk4LCJvcmciOiJoYWNldHRlcGUtY3MvZGVzaWduLXRlYW0ifSwidmlzYSI6eyJob3N0cyI6WyJzaG9wLmV4YW1wbGUuY29tIiwiYXBpLmxsbS5leGFtcGxlIl0sImFjdGlvbnMiOlt7Im5hbWUiOiJjYXRhbG9nLnJlYWQifSx7Im5hbWUiOiJvcmRlci5jcmVhdGUiLCJwZXJfcmVxdWVzdCI6eyJ2YWx1ZSI6NTAwLCJjdXJyZW5jeSI6IlRSWSJ9LCJ0b3RhbCI6eyJ2YWx1ZSI6MTAwMCwiY3VycmVuY3kiOiJUUlkifSwiYXBwcm92YWxfYWJvdmUiOnsidmFsdWUiOjMwMCwiY3VycmVuY3kiOiJUUlkifX1dfSwicGFyZW50IjpudWxsLCJzdGF0dXMiOiJodHRwczovL3BhLmt5YS5kZXYvc3RhdHVzL3BwXzZmYmQwZDE4In19.hLIVL1Ts5ZVohcPJZ7Twknu96GgH56usrK6yAp_-SL_6Pl5k3U4QRXVSMaUlg6E280Yf0XFPNbuJBX-fCoiTAQ",
+        "content-digest" : "sha-256=:1kkRLdU8U+XMPcexbsTKtU/6UmjqBLHQG6rCewtum90=:",
+        "signature-input" : "sig1=(\"@method\" \"@authority\" \"@path\" \"signature-agent\" \"kya-passport\" \"content-digest\");created=1798133898;expires=1798133958;keyid=\"-w_MWj1WN1iJlMOECno9dpPLrCPSpPzdRmBYSyuVC78\";nonce=\"95a1f488-6e5c-4915-9af6-6ed287d8df7f\";tag=\"web-bot-auth\"",
+        "signature" : "sig1=:1oNe0a7oRI2VRs/rMSuuzAWoDpYBwEKxO/U3nyDCO6sIrg4vhHkaOaalYdDdB5ieQnFzkC2IcFJzMrg5WxNVCQ==:"
+      },
+      "body" : "{\"item\":\"usb-c-cable\",\"qty\":2,\"amount\":180}"
+    },
+    "request_digest" : "sha-256=:qV5poGnJql6yJIDj0yavlDZJWUc4/6Oqvqu/v1OTLFE=:",
+    "action" : "order.create",
+    "amount" : null,
+    "currency" : "TRY",
+    "expect" : {
+      "status" : 403,
+      "code" : "amount-unknown"
+    }
+  }, {
+    "name" : "negative amount",
+    "request" : {
+      "method" : "POST",
+      "authority" : "shop.example.com",
+      "path" : "/api/orders",
+      "query" : null,
+      "headers" : {
+        "signature-agent" : "\"https://pa.kya.dev\"",
+        "kya-passport" : "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCIsImtpZCI6Imp1dDVTdG5kTF9nYk1OWXduWEZ1UnBRTjYwSXQ0MFFMUTUxVkQtWk1nSncifQ.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJzdWIiOiJzcGlmZmU6Ly9reWEuZGV2L25zL2RlZmF1bHQvdGFzay9zaG9wLTdmM2EiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoicHBfNmZiZDBkMTgiLCJpYXQiOjE3OTgxMzM4OTgsIm5iZiI6MTc5ODEzMzg5OCwiZXhwIjoxNzk4MTQxMDk4LCJjbmYiOnsiandrIjp7Imt0eSI6Ik9LUCIsImNydiI6IkVkMjU1MTkiLCJ4IjoiZG11SmZ5U0pkakxqbDRza2YtTURmZF9FcVpmTjBhS2M4b3ZPNWIzTjNETSIsImtpZCI6Ii13X01XajFXTjFpSmxNT0VDbm85ZHBQTHJDUFNwUHpkUm1CWVN5dVZDNzgifX0sImt5YSI6eyJ2ZXIiOiIwLjIiLCJ0YXNrIjp7ImF0ZXNwYWNlIjoiZGVmYXVsdCIsIm5hbWUiOiJzaG9wLTdmM2EiLCJnYXRld2F5Ijoia3lhLWVncmVzcy1vbmx5In0sInByaW5jaXBhbCI6eyJzdWIiOiJhbHBlckBjcy5leGFtcGxlLmVkdSIsImlkcCI6Imh0dHBzOi8vc3NvLmV4YW1wbGUuZWR1IiwiYXV0aF90aW1lIjoxNzk4MTMzMjk4LCJvcmciOiJoYWNldHRlcGUtY3MvZGVzaWduLXRlYW0ifSwidmlzYSI6eyJob3N0cyI6WyJzaG9wLmV4YW1wbGUuY29tIiwiYXBpLmxsbS5leGFtcGxlIl0sImFjdGlvbnMiOlt7Im5hbWUiOiJjYXRhbG9nLnJlYWQifSx7Im5hbWUiOiJvcmRlci5jcmVhdGUiLCJwZXJfcmVxdWVzdCI6eyJ2YWx1ZSI6NTAwLCJjdXJyZW5jeSI6IlRSWSJ9LCJ0b3RhbCI6eyJ2YWx1ZSI6MTAwMCwiY3VycmVuY3kiOiJUUlkifSwiYXBwcm92YWxfYWJvdmUiOnsidmFsdWUiOjMwMCwiY3VycmVuY3kiOiJUUlkifX1dfSwicGFyZW50IjpudWxsLCJzdGF0dXMiOiJodHRwczovL3BhLmt5YS5kZXYvc3RhdHVzL3BwXzZmYmQwZDE4In19.hLIVL1Ts5ZVohcPJZ7Twknu96GgH56usrK6yAp_-SL_6Pl5k3U4QRXVSMaUlg6E280Yf0XFPNbuJBX-fCoiTAQ",
+        "content-digest" : "sha-256=:1kkRLdU8U+XMPcexbsTKtU/6UmjqBLHQG6rCewtum90=:",
+        "signature-input" : "sig1=(\"@method\" \"@authority\" \"@path\" \"signature-agent\" \"kya-passport\" \"content-digest\");created=1798133898;expires=1798133958;keyid=\"-w_MWj1WN1iJlMOECno9dpPLrCPSpPzdRmBYSyuVC78\";nonce=\"2f68627a-33a1-4dcd-a7af-c21b5a740ca8\";tag=\"web-bot-auth\"",
+        "signature" : "sig1=:AmuEbdj6Ku9WbvkwwZVvLJd8wJelv8YAWGplvcdmXtCkzoUMk821L5YcLvuIciK8QTgnOddOsOXh4tFOS5IEDA==:"
+      },
+      "body" : "{\"item\":\"usb-c-cable\",\"qty\":2,\"amount\":180}"
+    },
+    "request_digest" : "sha-256=:qV5poGnJql6yJIDj0yavlDZJWUc4/6Oqvqu/v1OTLFE=:",
+    "action" : "order.create",
+    "amount" : "-1",
+    "currency" : "TRY",
+    "expect" : {
+      "status" : 403,
+      "code" : "amount-invalid"
+    }
+  }, {
+    "name" : "absurd exponent",
+    "request" : {
+      "method" : "POST",
+      "authority" : "shop.example.com",
+      "path" : "/api/orders",
+      "query" : null,
+      "headers" : {
+        "signature-agent" : "\"https://pa.kya.dev\"",
+        "kya-passport" : "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCIsImtpZCI6Imp1dDVTdG5kTF9nYk1OWXduWEZ1UnBRTjYwSXQ0MFFMUTUxVkQtWk1nSncifQ.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJzdWIiOiJzcGlmZmU6Ly9reWEuZGV2L25zL2RlZmF1bHQvdGFzay9zaG9wLTdmM2EiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoicHBfNmZiZDBkMTgiLCJpYXQiOjE3OTgxMzM4OTgsIm5iZiI6MTc5ODEzMzg5OCwiZXhwIjoxNzk4MTQxMDk4LCJjbmYiOnsiandrIjp7Imt0eSI6Ik9LUCIsImNydiI6IkVkMjU1MTkiLCJ4IjoiZG11SmZ5U0pkakxqbDRza2YtTURmZF9FcVpmTjBhS2M4b3ZPNWIzTjNETSIsImtpZCI6Ii13X01XajFXTjFpSmxNT0VDbm85ZHBQTHJDUFNwUHpkUm1CWVN5dVZDNzgifX0sImt5YSI6eyJ2ZXIiOiIwLjIiLCJ0YXNrIjp7ImF0ZXNwYWNlIjoiZGVmYXVsdCIsIm5hbWUiOiJzaG9wLTdmM2EiLCJnYXRld2F5Ijoia3lhLWVncmVzcy1vbmx5In0sInByaW5jaXBhbCI6eyJzdWIiOiJhbHBlckBjcy5leGFtcGxlLmVkdSIsImlkcCI6Imh0dHBzOi8vc3NvLmV4YW1wbGUuZWR1IiwiYXV0aF90aW1lIjoxNzk4MTMzMjk4LCJvcmciOiJoYWNldHRlcGUtY3MvZGVzaWduLXRlYW0ifSwidmlzYSI6eyJob3N0cyI6WyJzaG9wLmV4YW1wbGUuY29tIiwiYXBpLmxsbS5leGFtcGxlIl0sImFjdGlvbnMiOlt7Im5hbWUiOiJjYXRhbG9nLnJlYWQifSx7Im5hbWUiOiJvcmRlci5jcmVhdGUiLCJwZXJfcmVxdWVzdCI6eyJ2YWx1ZSI6NTAwLCJjdXJyZW5jeSI6IlRSWSJ9LCJ0b3RhbCI6eyJ2YWx1ZSI6MTAwMCwiY3VycmVuY3kiOiJUUlkifSwiYXBwcm92YWxfYWJvdmUiOnsidmFsdWUiOjMwMCwiY3VycmVuY3kiOiJUUlkifX1dfSwicGFyZW50IjpudWxsLCJzdGF0dXMiOiJodHRwczovL3BhLmt5YS5kZXYvc3RhdHVzL3BwXzZmYmQwZDE4In19.hLIVL1Ts5ZVohcPJZ7Twknu96GgH56usrK6yAp_-SL_6Pl5k3U4QRXVSMaUlg6E280Yf0XFPNbuJBX-fCoiTAQ",
+        "content-digest" : "sha-256=:1kkRLdU8U+XMPcexbsTKtU/6UmjqBLHQG6rCewtum90=:",
+        "signature-input" : "sig1=(\"@method\" \"@authority\" \"@path\" \"signature-agent\" \"kya-passport\" \"content-digest\");created=1798133898;expires=1798133958;keyid=\"-w_MWj1WN1iJlMOECno9dpPLrCPSpPzdRmBYSyuVC78\";nonce=\"b889c78d-11af-48ae-871e-3bbfa1cd35b5\";tag=\"web-bot-auth\"",
+        "signature" : "sig1=:6sVnHW35a+YgyKZ/DUTUulhtkRW9kU785MgJtv3kircfdFy709M5lETFTWefWs8D1JbUC2j2oJid53QSME2sAQ==:"
+      },
+      "body" : "{\"item\":\"usb-c-cable\",\"qty\":2,\"amount\":180}"
+    },
+    "request_digest" : "sha-256=:qV5poGnJql6yJIDj0yavlDZJWUc4/6Oqvqu/v1OTLFE=:",
+    "action" : "order.create",
+    "amount" : "1e999999999",
+    "currency" : "TRY",
+    "expect" : {
+      "status" : 403,
+      "code" : "amount-invalid"
+    }
+  }, {
+    "name" : "other currency",
+    "request" : {
+      "method" : "POST",
+      "authority" : "shop.example.com",
+      "path" : "/api/orders",
+      "query" : null,
+      "headers" : {
+        "signature-agent" : "\"https://pa.kya.dev\"",
+        "kya-passport" : "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCIsImtpZCI6Imp1dDVTdG5kTF9nYk1OWXduWEZ1UnBRTjYwSXQ0MFFMUTUxVkQtWk1nSncifQ.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJzdWIiOiJzcGlmZmU6Ly9reWEuZGV2L25zL2RlZmF1bHQvdGFzay9zaG9wLTdmM2EiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoicHBfZjkyMmY1MDEiLCJpYXQiOjE3OTgxMzM4OTgsIm5iZiI6MTc5ODEzMzg5OCwiZXhwIjoxNzk4MTQxMDk4LCJjbmYiOnsiandrIjp7Imt0eSI6Ik9LUCIsImNydiI6IkVkMjU1MTkiLCJ4IjoiWTNVeFhSXzRpVllxajhHdnNsREdIbnNSQy05aGREODhrX1hMZzRPSUJ2RSIsImtpZCI6IjVfZ0loWnZfMWJEMF83N0NCRW9mV2pGRC15RXpPM2k0YWRuZVMtX3V2emsifX0sImt5YSI6eyJ2ZXIiOiIwLjIiLCJ0YXNrIjp7ImF0ZXNwYWNlIjoiZGVmYXVsdCIsIm5hbWUiOiJzaG9wLTdmM2EiLCJnYXRld2F5Ijoia3lhLWVncmVzcy1vbmx5In0sInByaW5jaXBhbCI6eyJzdWIiOiJhbHBlckBjcy5leGFtcGxlLmVkdSIsImlkcCI6Imh0dHBzOi8vc3NvLmV4YW1wbGUuZWR1IiwiYXV0aF90aW1lIjoxNzk4MTMzMjk4LCJvcmciOiJoYWNldHRlcGUtY3MvZGVzaWduLXRlYW0ifSwidmlzYSI6eyJob3N0cyI6WyJzaG9wLmV4YW1wbGUuY29tIiwiYXBpLmxsbS5leGFtcGxlIl0sImFjdGlvbnMiOlt7Im5hbWUiOiJvcmRlci5jcmVhdGUiLCJwZXJfcmVxdWVzdCI6eyJ2YWx1ZSI6NTAwLCJjdXJyZW5jeSI6IkVVUiJ9fV19LCJwYXJlbnQiOm51bGwsInN0YXR1cyI6Imh0dHBzOi8vcGEua3lhLmRldi9zdGF0dXMvcHBfZjkyMmY1MDEifX0.HDVnaK_wdoQ2MZ4MWv2MlmWo6oM0O-Agc4oEeNbsf_agQU-_hzzRsUsjUGuQEBor0nzMM4-79PHfNhVu8GXQDA",
+        "content-digest" : "sha-256=:1kkRLdU8U+XMPcexbsTKtU/6UmjqBLHQG6rCewtum90=:",
+        "signature-input" : "sig1=(\"@method\" \"@authority\" \"@path\" \"signature-agent\" \"kya-passport\" \"content-digest\");created=1798133898;expires=1798133958;keyid=\"5_gIhZv_1bD0_77CBEofWjFD-yEzO3i4adneS-_uvzk\";nonce=\"35e8f9e8-9dcc-46b4-ac1b-9ce3ffa39633\";tag=\"web-bot-auth\"",
+        "signature" : "sig1=:AQRj9+/SslALs+MxCOqLA6igFyWvXBogMdpyZays62MDBHLinKi6GMsi7thCJLETqrbrTcp3NNzmu67RvK7TAg==:"
+      },
+      "body" : "{\"item\":\"usb-c-cable\",\"qty\":2,\"amount\":180}"
+    },
+    "request_digest" : "sha-256=:qV5poGnJql6yJIDj0yavlDZJWUc4/6Oqvqu/v1OTLFE=:",
+    "action" : "order.create",
+    "amount" : "180",
+    "currency" : "TRY",
+    "expect" : {
+      "status" : 403,
+      "code" : "currency-mismatch"
+    }
+  }, {
+    "name" : "above the approval threshold",
+    "request" : {
+      "method" : "POST",
+      "authority" : "shop.example.com",
+      "path" : "/api/orders",
+      "query" : null,
+      "headers" : {
+        "signature-agent" : "\"https://pa.kya.dev\"",
+        "kya-passport" : "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCIsImtpZCI6Imp1dDVTdG5kTF9nYk1OWXduWEZ1UnBRTjYwSXQ0MFFMUTUxVkQtWk1nSncifQ.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJzdWIiOiJzcGlmZmU6Ly9reWEuZGV2L25zL2RlZmF1bHQvdGFzay9zaG9wLTdmM2EiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoicHBfNmZiZDBkMTgiLCJpYXQiOjE3OTgxMzM4OTgsIm5iZiI6MTc5ODEzMzg5OCwiZXhwIjoxNzk4MTQxMDk4LCJjbmYiOnsiandrIjp7Imt0eSI6Ik9LUCIsImNydiI6IkVkMjU1MTkiLCJ4IjoiZG11SmZ5U0pkakxqbDRza2YtTURmZF9FcVpmTjBhS2M4b3ZPNWIzTjNETSIsImtpZCI6Ii13X01XajFXTjFpSmxNT0VDbm85ZHBQTHJDUFNwUHpkUm1CWVN5dVZDNzgifX0sImt5YSI6eyJ2ZXIiOiIwLjIiLCJ0YXNrIjp7ImF0ZXNwYWNlIjoiZGVmYXVsdCIsIm5hbWUiOiJzaG9wLTdmM2EiLCJnYXRld2F5Ijoia3lhLWVncmVzcy1vbmx5In0sInByaW5jaXBhbCI6eyJzdWIiOiJhbHBlckBjcy5leGFtcGxlLmVkdSIsImlkcCI6Imh0dHBzOi8vc3NvLmV4YW1wbGUuZWR1IiwiYXV0aF90aW1lIjoxNzk4MTMzMjk4LCJvcmciOiJoYWNldHRlcGUtY3MvZGVzaWduLXRlYW0ifSwidmlzYSI6eyJob3N0cyI6WyJzaG9wLmV4YW1wbGUuY29tIiwiYXBpLmxsbS5leGFtcGxlIl0sImFjdGlvbnMiOlt7Im5hbWUiOiJjYXRhbG9nLnJlYWQifSx7Im5hbWUiOiJvcmRlci5jcmVhdGUiLCJwZXJfcmVxdWVzdCI6eyJ2YWx1ZSI6NTAwLCJjdXJyZW5jeSI6IlRSWSJ9LCJ0b3RhbCI6eyJ2YWx1ZSI6MTAwMCwiY3VycmVuY3kiOiJUUlkifSwiYXBwcm92YWxfYWJvdmUiOnsidmFsdWUiOjMwMCwiY3VycmVuY3kiOiJUUlkifX1dfSwicGFyZW50IjpudWxsLCJzdGF0dXMiOiJodHRwczovL3BhLmt5YS5kZXYvc3RhdHVzL3BwXzZmYmQwZDE4In19.hLIVL1Ts5ZVohcPJZ7Twknu96GgH56usrK6yAp_-SL_6Pl5k3U4QRXVSMaUlg6E280Yf0XFPNbuJBX-fCoiTAQ",
+        "content-digest" : "sha-256=:xwsB0QPHEIRQ/tCxT4vNtgxY0k1tnVlw/B5oxMBXRig=:",
+        "signature-input" : "sig1=(\"@method\" \"@authority\" \"@path\" \"signature-agent\" \"kya-passport\" \"content-digest\");created=1798133898;expires=1798133958;keyid=\"-w_MWj1WN1iJlMOECno9dpPLrCPSpPzdRmBYSyuVC78\";nonce=\"3aec17bc-a55e-416c-b458-91cbe8d7f12c\";tag=\"web-bot-auth\"",
+        "signature" : "sig1=:fNObFYjA3qDD3oGvG2kkUxHGip4viPsgn2efpcv8cv+m4U9r9+X6AT/ixtYzggrPCm7oBZ57BxmFPLVsPhGVDA==:"
+      },
+      "body" : "{\"item\":\"usb-c-hub-7\",\"qty\":1,\"amount\":450}"
+    },
+    "request_digest" : "sha-256=:vYPCf8XUbytn/L483v70yMCMfJhtnEVIlXMrabWpeDM=:",
+    "action" : "order.create",
+    "amount" : "450",
+    "currency" : "TRY",
+    "expect" : {
+      "status" : 403,
+      "code" : "approval-required"
+    }
+  }, {
+    "name" : "just above the approval threshold",
+    "request" : {
+      "method" : "POST",
+      "authority" : "shop.example.com",
+      "path" : "/api/orders",
+      "query" : null,
+      "headers" : {
+        "signature-agent" : "\"https://pa.kya.dev\"",
+        "kya-passport" : "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCIsImtpZCI6Imp1dDVTdG5kTF9nYk1OWXduWEZ1UnBRTjYwSXQ0MFFMUTUxVkQtWk1nSncifQ.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJzdWIiOiJzcGlmZmU6Ly9reWEuZGV2L25zL2RlZmF1bHQvdGFzay9zaG9wLTdmM2EiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoicHBfNmZiZDBkMTgiLCJpYXQiOjE3OTgxMzM4OTgsIm5iZiI6MTc5ODEzMzg5OCwiZXhwIjoxNzk4MTQxMDk4LCJjbmYiOnsiandrIjp7Imt0eSI6Ik9LUCIsImNydiI6IkVkMjU1MTkiLCJ4IjoiZG11SmZ5U0pkakxqbDRza2YtTURmZF9FcVpmTjBhS2M4b3ZPNWIzTjNETSIsImtpZCI6Ii13X01XajFXTjFpSmxNT0VDbm85ZHBQTHJDUFNwUHpkUm1CWVN5dVZDNzgifX0sImt5YSI6eyJ2ZXIiOiIwLjIiLCJ0YXNrIjp7ImF0ZXNwYWNlIjoiZGVmYXVsdCIsIm5hbWUiOiJzaG9wLTdmM2EiLCJnYXRld2F5Ijoia3lhLWVncmVzcy1vbmx5In0sInByaW5jaXBhbCI6eyJzdWIiOiJhbHBlckBjcy5leGFtcGxlLmVkdSIsImlkcCI6Imh0dHBzOi8vc3NvLmV4YW1wbGUuZWR1IiwiYXV0aF90aW1lIjoxNzk4MTMzMjk4LCJvcmciOiJoYWNldHRlcGUtY3MvZGVzaWduLXRlYW0ifSwidmlzYSI6eyJob3N0cyI6WyJzaG9wLmV4YW1wbGUuY29tIiwiYXBpLmxsbS5leGFtcGxlIl0sImFjdGlvbnMiOlt7Im5hbWUiOiJjYXRhbG9nLnJlYWQifSx7Im5hbWUiOiJvcmRlci5jcmVhdGUiLCJwZXJfcmVxdWVzdCI6eyJ2YWx1ZSI6NTAwLCJjdXJyZW5jeSI6IlRSWSJ9LCJ0b3RhbCI6eyJ2YWx1ZSI6MTAwMCwiY3VycmVuY3kiOiJUUlkifSwiYXBwcm92YWxfYWJvdmUiOnsidmFsdWUiOjMwMCwiY3VycmVuY3kiOiJUUlkifX1dfSwicGFyZW50IjpudWxsLCJzdGF0dXMiOiJodHRwczovL3BhLmt5YS5kZXYvc3RhdHVzL3BwXzZmYmQwZDE4In19.hLIVL1Ts5ZVohcPJZ7Twknu96GgH56usrK6yAp_-SL_6Pl5k3U4QRXVSMaUlg6E280Yf0XFPNbuJBX-fCoiTAQ",
+        "content-digest" : "sha-256=:xwsB0QPHEIRQ/tCxT4vNtgxY0k1tnVlw/B5oxMBXRig=:",
+        "signature-input" : "sig1=(\"@method\" \"@authority\" \"@path\" \"signature-agent\" \"kya-passport\" \"content-digest\");created=1798133898;expires=1798133958;keyid=\"-w_MWj1WN1iJlMOECno9dpPLrCPSpPzdRmBYSyuVC78\";nonce=\"2277f3d6-f3a1-48f7-8dc3-9f50945d0325\";tag=\"web-bot-auth\"",
+        "signature" : "sig1=:nkbMhI8WHCVHeafI8TeHLPhvQG+RQyx9icXOioEm5UfrSQwSFZ74j49Hk4N421+k7UsAAG4VzKNc0A+gRMjoCg==:"
+      },
+      "body" : "{\"item\":\"usb-c-hub-7\",\"qty\":1,\"amount\":450}"
+    },
+    "request_digest" : "sha-256=:vYPCf8XUbytn/L483v70yMCMfJhtnEVIlXMrabWpeDM=:",
+    "action" : "order.create",
+    "amount" : "300.01",
+    "currency" : "TRY",
+    "expect" : {
+      "status" : 403,
+      "code" : "approval-required"
+    }
+  }, {
+    "name" : "above the per-request limit",
+    "request" : {
+      "method" : "POST",
+      "authority" : "shop.example.com",
+      "path" : "/api/orders",
+      "query" : null,
+      "headers" : {
+        "signature-agent" : "\"https://pa.kya.dev\"",
+        "kya-passport" : "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCIsImtpZCI6Imp1dDVTdG5kTF9nYk1OWXduWEZ1UnBRTjYwSXQ0MFFMUTUxVkQtWk1nSncifQ.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJzdWIiOiJzcGlmZmU6Ly9reWEuZGV2L25zL2RlZmF1bHQvdGFzay9zaG9wLTdmM2EiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoicHBfNmZiZDBkMTgiLCJpYXQiOjE3OTgxMzM4OTgsIm5iZiI6MTc5ODEzMzg5OCwiZXhwIjoxNzk4MTQxMDk4LCJjbmYiOnsiandrIjp7Imt0eSI6Ik9LUCIsImNydiI6IkVkMjU1MTkiLCJ4IjoiZG11SmZ5U0pkakxqbDRza2YtTURmZF9FcVpmTjBhS2M4b3ZPNWIzTjNETSIsImtpZCI6Ii13X01XajFXTjFpSmxNT0VDbm85ZHBQTHJDUFNwUHpkUm1CWVN5dVZDNzgifX0sImt5YSI6eyJ2ZXIiOiIwLjIiLCJ0YXNrIjp7ImF0ZXNwYWNlIjoiZGVmYXVsdCIsIm5hbWUiOiJzaG9wLTdmM2EiLCJnYXRld2F5Ijoia3lhLWVncmVzcy1vbmx5In0sInByaW5jaXBhbCI6eyJzdWIiOiJhbHBlckBjcy5leGFtcGxlLmVkdSIsImlkcCI6Imh0dHBzOi8vc3NvLmV4YW1wbGUuZWR1IiwiYXV0aF90aW1lIjoxNzk4MTMzMjk4LCJvcmciOiJoYWNldHRlcGUtY3MvZGVzaWduLXRlYW0ifSwidmlzYSI6eyJob3N0cyI6WyJzaG9wLmV4YW1wbGUuY29tIiwiYXBpLmxsbS5leGFtcGxlIl0sImFjdGlvbnMiOlt7Im5hbWUiOiJjYXRhbG9nLnJlYWQifSx7Im5hbWUiOiJvcmRlci5jcmVhdGUiLCJwZXJfcmVxdWVzdCI6eyJ2YWx1ZSI6NTAwLCJjdXJyZW5jeSI6IlRSWSJ9LCJ0b3RhbCI6eyJ2YWx1ZSI6MTAwMCwiY3VycmVuY3kiOiJUUlkifSwiYXBwcm92YWxfYWJvdmUiOnsidmFsdWUiOjMwMCwiY3VycmVuY3kiOiJUUlkifX1dfSwicGFyZW50IjpudWxsLCJzdGF0dXMiOiJodHRwczovL3BhLmt5YS5kZXYvc3RhdHVzL3BwXzZmYmQwZDE4In19.hLIVL1Ts5ZVohcPJZ7Twknu96GgH56usrK6yAp_-SL_6Pl5k3U4QRXVSMaUlg6E280Yf0XFPNbuJBX-fCoiTAQ",
+        "content-digest" : "sha-256=:xwsB0QPHEIRQ/tCxT4vNtgxY0k1tnVlw/B5oxMBXRig=:",
+        "signature-input" : "sig1=(\"@method\" \"@authority\" \"@path\" \"signature-agent\" \"kya-passport\" \"content-digest\");created=1798133898;expires=1798133958;keyid=\"-w_MWj1WN1iJlMOECno9dpPLrCPSpPzdRmBYSyuVC78\";nonce=\"2566a102-0d0d-45ae-baa0-7b4136ce8471\";tag=\"web-bot-auth\"",
+        "signature" : "sig1=:LnBRJVRxWRllHWRJI9GvaySI3m21c3mx2amPTOR+EM6iTe/GMqNEAqTHjvc8L5xutb13AxYhLwqVYezlu6dtAg==:"
+      },
+      "body" : "{\"item\":\"usb-c-hub-7\",\"qty\":1,\"amount\":450}"
+    },
+    "request_digest" : "sha-256=:vYPCf8XUbytn/L483v70yMCMfJhtnEVIlXMrabWpeDM=:",
+    "action" : "order.create",
+    "amount" : "501",
+    "currency" : "TRY",
+    "expect" : {
+      "status" : 403,
+      "code" : "approval-required"
+    }
+  }, {
+    "name" : "low trust, change",
+    "request" : {
+      "method" : "POST",
+      "authority" : "shop.example.com",
+      "path" : "/api/orders",
+      "query" : null,
+      "headers" : {
+        "signature-agent" : "\"https://pa.kya.dev\"",
+        "kya-passport" : "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCIsImtpZCI6Imp1dDVTdG5kTF9nYk1OWXduWEZ1UnBRTjYwSXQ0MFFMUTUxVkQtWk1nSncifQ.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJzdWIiOiJzcGlmZmU6Ly9reWEuZGV2L25zL2RlZmF1bHQvdGFzay9zaG9wLTdmM2EiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoicHBfMmVkZGQ5OTYiLCJpYXQiOjE3OTgxMzM4OTgsIm5iZiI6MTc5ODEzMzg5OCwiZXhwIjoxNzk4MTQxMDk4LCJjbmYiOnsiandrIjp7Imt0eSI6Ik9LUCIsImNydiI6IkVkMjU1MTkiLCJ4IjoiTXhhWldnR1FlUjJ3MlRPeDhNZlNKTUtOQmxVQ01XVUVUZE5UYnI5SE1iUSIsImtpZCI6IkZjdkRDa1FvUDJaRXE4eDlFZ1AtSXFFOTltcnhlcEdVSkVqVUgxOHhZc3cifX0sImt5YSI6eyJ2ZXIiOiIwLjIiLCJ0YXNrIjp7ImF0ZXNwYWNlIjoiZGVmYXVsdCIsIm5hbWUiOiJzaG9wLTdmM2EiLCJnYXRld2F5Ijoia3lhLWVncmVzcy1vbmx5In0sInByaW5jaXBhbCI6eyJzdWIiOiJhbHBlckBjcy5leGFtcGxlLmVkdSIsImlkcCI6Imh0dHBzOi8vc3NvLmV4YW1wbGUuZWR1IiwiYXV0aF90aW1lIjoxNzk4MTMzMjk4LCJvcmciOiJoYWNldHRlcGUtY3MvZGVzaWduLXRlYW0ifSwidmlzYSI6eyJob3N0cyI6WyJzaG9wLmV4YW1wbGUuY29tIiwiYXBpLmxsbS5leGFtcGxlIl0sImFjdGlvbnMiOlt7Im5hbWUiOiJjYXRhbG9nLnJlYWQifSx7Im5hbWUiOiJvcmRlci5jcmVhdGUiLCJwZXJfcmVxdWVzdCI6eyJ2YWx1ZSI6NTAwLCJjdXJyZW5jeSI6IlRSWSJ9LCJ0b3RhbCI6eyJ2YWx1ZSI6MTAwMCwiY3VycmVuY3kiOiJUUlkifSwiYXBwcm92YWxfYWJvdmUiOnsidmFsdWUiOjMwMCwiY3VycmVuY3kiOiJUUlkifX1dfSwicGFyZW50IjpudWxsLCJzdGF0dXMiOiJodHRwczovL3BhLmt5YS5kZXYvc3RhdHVzL3BwXzJlZGRkOTk2In19.yfcwpKAg3-gyXeceUkZ7HD0OGoXHnZtknw6enMDlQNh3YuSEqnBBh2uRc5hQPCTVZXBEksu58eC9UUNZ1_GdDw",
+        "content-digest" : "sha-256=:1kkRLdU8U+XMPcexbsTKtU/6UmjqBLHQG6rCewtum90=:",
+        "signature-input" : "sig1=(\"@method\" \"@authority\" \"@path\" \"signature-agent\" \"kya-passport\" \"content-digest\");created=1798133898;expires=1798133958;keyid=\"FcvDCkQoP2ZEq8x9EgP-IqE99mrxepGUJEjUH18xYsw\";nonce=\"e8dccb5a-2d58-45b2-a961-e1207bf8c5e7\";tag=\"web-bot-auth\"",
+        "signature" : "sig1=:X+y4dAPz39/DeGQpenyEh0REI370ogcSw+dHLkVP0tTcs5mvVBPM/XUp3Qv/l5S7zKTaUqzuHWZ6n/aiiXzlAQ==:"
+      },
+      "body" : "{\"item\":\"usb-c-cable\",\"qty\":2,\"amount\":180}"
+    },
+    "request_digest" : "sha-256=:qV5poGnJql6yJIDj0yavlDZJWUc4/6Oqvqu/v1OTLFE=:",
+    "action" : "order.create",
+    "amount" : "180",
+    "currency" : "TRY",
+    "expect" : {
+      "status" : 403,
+      "code" : "approval-required"
+    }
+  }, {
+    "name" : "low trust, read",
+    "request" : {
+      "method" : "GET",
+      "authority" : "shop.example.com",
+      "path" : "/api/products",
+      "query" : null,
+      "headers" : {
+        "signature-agent" : "\"https://pa.kya.dev\"",
+        "kya-passport" : "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCIsImtpZCI6Imp1dDVTdG5kTF9nYk1OWXduWEZ1UnBRTjYwSXQ0MFFMUTUxVkQtWk1nSncifQ.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJzdWIiOiJzcGlmZmU6Ly9reWEuZGV2L25zL2RlZmF1bHQvdGFzay9zaG9wLTdmM2EiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoicHBfMmVkZGQ5OTYiLCJpYXQiOjE3OTgxMzM4OTgsIm5iZiI6MTc5ODEzMzg5OCwiZXhwIjoxNzk4MTQxMDk4LCJjbmYiOnsiandrIjp7Imt0eSI6Ik9LUCIsImNydiI6IkVkMjU1MTkiLCJ4IjoiTXhhWldnR1FlUjJ3MlRPeDhNZlNKTUtOQmxVQ01XVUVUZE5UYnI5SE1iUSIsImtpZCI6IkZjdkRDa1FvUDJaRXE4eDlFZ1AtSXFFOTltcnhlcEdVSkVqVUgxOHhZc3cifX0sImt5YSI6eyJ2ZXIiOiIwLjIiLCJ0YXNrIjp7ImF0ZXNwYWNlIjoiZGVmYXVsdCIsIm5hbWUiOiJzaG9wLTdmM2EiLCJnYXRld2F5Ijoia3lhLWVncmVzcy1vbmx5In0sInByaW5jaXBhbCI6eyJzdWIiOiJhbHBlckBjcy5leGFtcGxlLmVkdSIsImlkcCI6Imh0dHBzOi8vc3NvLmV4YW1wbGUuZWR1IiwiYXV0aF90aW1lIjoxNzk4MTMzMjk4LCJvcmciOiJoYWNldHRlcGUtY3MvZGVzaWduLXRlYW0ifSwidmlzYSI6eyJob3N0cyI6WyJzaG9wLmV4YW1wbGUuY29tIiwiYXBpLmxsbS5leGFtcGxlIl0sImFjdGlvbnMiOlt7Im5hbWUiOiJjYXRhbG9nLnJlYWQifSx7Im5hbWUiOiJvcmRlci5jcmVhdGUiLCJwZXJfcmVxdWVzdCI6eyJ2YWx1ZSI6NTAwLCJjdXJyZW5jeSI6IlRSWSJ9LCJ0b3RhbCI6eyJ2YWx1ZSI6MTAwMCwiY3VycmVuY3kiOiJUUlkifSwiYXBwcm92YWxfYWJvdmUiOnsidmFsdWUiOjMwMCwiY3VycmVuY3kiOiJUUlkifX1dfSwicGFyZW50IjpudWxsLCJzdGF0dXMiOiJodHRwczovL3BhLmt5YS5kZXYvc3RhdHVzL3BwXzJlZGRkOTk2In19.yfcwpKAg3-gyXeceUkZ7HD0OGoXHnZtknw6enMDlQNh3YuSEqnBBh2uRc5hQPCTVZXBEksu58eC9UUNZ1_GdDw",
+        "signature-input" : "sig1=(\"@method\" \"@authority\" \"@path\" \"signature-agent\" \"kya-passport\");created=1798133898;expires=1798133958;keyid=\"FcvDCkQoP2ZEq8x9EgP-IqE99mrxepGUJEjUH18xYsw\";nonce=\"271cf724-3864-42d5-a079-0ca86b008dad\";tag=\"web-bot-auth\"",
+        "signature" : "sig1=:sA82DuqGJnz/j2ZEBVUej0kNg7JDeex4aVS5+JesyI9Elgr678t9/CqTIKT8NCxIvNVrfP9IPlNIVruQMTfbAA==:"
+      },
+      "body" : ""
+    },
+    "request_digest" : "sha-256=:ow/YVPEsf1EJw+QRlslliL2gZj5XD8gYWy6nFTojuyQ=:",
+    "action" : "catalog.read",
+    "amount" : null,
+    "currency" : "TRY",
+    "expect" : {
+      "status" : 200,
+      "code" : "allowed"
+    }
+  }, {
+    "name" : "approved",
+    "request" : {
+      "method" : "POST",
+      "authority" : "shop.example.com",
+      "path" : "/api/orders",
+      "query" : null,
+      "headers" : {
+        "signature-agent" : "\"https://pa.kya.dev\"",
+        "kya-passport" : "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCIsImtpZCI6Imp1dDVTdG5kTF9nYk1OWXduWEZ1UnBRTjYwSXQ0MFFMUTUxVkQtWk1nSncifQ.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJzdWIiOiJzcGlmZmU6Ly9reWEuZGV2L25zL2RlZmF1bHQvdGFzay9zaG9wLTdmM2EiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoicHBfNmZiZDBkMTgiLCJpYXQiOjE3OTgxMzM4OTgsIm5iZiI6MTc5ODEzMzg5OCwiZXhwIjoxNzk4MTQxMDk4LCJjbmYiOnsiandrIjp7Imt0eSI6Ik9LUCIsImNydiI6IkVkMjU1MTkiLCJ4IjoiZG11SmZ5U0pkakxqbDRza2YtTURmZF9FcVpmTjBhS2M4b3ZPNWIzTjNETSIsImtpZCI6Ii13X01XajFXTjFpSmxNT0VDbm85ZHBQTHJDUFNwUHpkUm1CWVN5dVZDNzgifX0sImt5YSI6eyJ2ZXIiOiIwLjIiLCJ0YXNrIjp7ImF0ZXNwYWNlIjoiZGVmYXVsdCIsIm5hbWUiOiJzaG9wLTdmM2EiLCJnYXRld2F5Ijoia3lhLWVncmVzcy1vbmx5In0sInByaW5jaXBhbCI6eyJzdWIiOiJhbHBlckBjcy5leGFtcGxlLmVkdSIsImlkcCI6Imh0dHBzOi8vc3NvLmV4YW1wbGUuZWR1IiwiYXV0aF90aW1lIjoxNzk4MTMzMjk4LCJvcmciOiJoYWNldHRlcGUtY3MvZGVzaWduLXRlYW0ifSwidmlzYSI6eyJob3N0cyI6WyJzaG9wLmV4YW1wbGUuY29tIiwiYXBpLmxsbS5leGFtcGxlIl0sImFjdGlvbnMiOlt7Im5hbWUiOiJjYXRhbG9nLnJlYWQifSx7Im5hbWUiOiJvcmRlci5jcmVhdGUiLCJwZXJfcmVxdWVzdCI6eyJ2YWx1ZSI6NTAwLCJjdXJyZW5jeSI6IlRSWSJ9LCJ0b3RhbCI6eyJ2YWx1ZSI6MTAwMCwiY3VycmVuY3kiOiJUUlkifSwiYXBwcm92YWxfYWJvdmUiOnsidmFsdWUiOjMwMCwiY3VycmVuY3kiOiJUUlkifX1dfSwicGFyZW50IjpudWxsLCJzdGF0dXMiOiJodHRwczovL3BhLmt5YS5kZXYvc3RhdHVzL3BwXzZmYmQwZDE4In19.hLIVL1Ts5ZVohcPJZ7Twknu96GgH56usrK6yAp_-SL_6Pl5k3U4QRXVSMaUlg6E280Yf0XFPNbuJBX-fCoiTAQ",
+        "content-digest" : "sha-256=:xwsB0QPHEIRQ/tCxT4vNtgxY0k1tnVlw/B5oxMBXRig=:",
+        "signature-input" : "sig1=(\"@method\" \"@authority\" \"@path\" \"signature-agent\" \"kya-passport\" \"content-digest\");created=1798133898;expires=1798133958;keyid=\"-w_MWj1WN1iJlMOECno9dpPLrCPSpPzdRmBYSyuVC78\";nonce=\"e6b1ed75-3e88-444e-9ec2-c585445cbd23\";tag=\"web-bot-auth\"",
+        "signature" : "sig1=:SLqJGmjRZPt07l4a3shpQmagXk5vTz28m1vWUuK88IhWm9y/3I+tq/cNVhnB5Oi48+igre/Vb7Y78PfFBXtKCQ==:",
+        "kya-approval" : "eyJhbGciOiJFZERTQSIsInR5cCI6Imt5YS1hcHByb3ZhbCtqd3QiLCJraWQiOiJqdXQ1U3RuZExfZ2JNTll3blhGdVJwUU42MEl0NDBRTFE1MVZELVpNZ0p3In0.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoiYWdfOGVkYzFmYzUtZGVhNS00MGM5LTgwYWItMmVkYzdiMjI3MzVhIiwicGFzc3BvcnQiOiJwcF82ZmJkMGQxOCIsInJlcXVlc3RfZGlnZXN0Ijoic2hhLTI1Nj06dllQQ2Y4WFVieXRuL0w0ODN2NzB5TUNNZkpodG5FVklsWE1yYWJXcGVETT06IiwiaWF0IjoxNzk4MTMzODk4LCJleHAiOjE3OTgxMzQxOTh9.wSs3qxjJSkvAzBDfgpsmT1ctoZvi_WjdSXCdD7EgU-P7lD9OZCCfj81egAt-DNT0uGDu_3EzHG43GSyI8QOwCg"
+      },
+      "body" : "{\"item\":\"usb-c-hub-7\",\"qty\":1,\"amount\":450}"
+    },
+    "request_digest" : "sha-256=:vYPCf8XUbytn/L483v70yMCMfJhtnEVIlXMrabWpeDM=:",
+    "action" : "order.create",
+    "amount" : "450",
+    "currency" : "TRY",
+    "expect" : {
+      "status" : 200,
+      "code" : "allowed"
+    }
+  }, {
+    "name" : "approval for another request",
+    "request" : {
+      "method" : "POST",
+      "authority" : "shop.example.com",
+      "path" : "/api/orders",
+      "query" : null,
+      "headers" : {
+        "signature-agent" : "\"https://pa.kya.dev\"",
+        "kya-passport" : "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCIsImtpZCI6Imp1dDVTdG5kTF9nYk1OWXduWEZ1UnBRTjYwSXQ0MFFMUTUxVkQtWk1nSncifQ.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJzdWIiOiJzcGlmZmU6Ly9reWEuZGV2L25zL2RlZmF1bHQvdGFzay9zaG9wLTdmM2EiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoicHBfNmZiZDBkMTgiLCJpYXQiOjE3OTgxMzM4OTgsIm5iZiI6MTc5ODEzMzg5OCwiZXhwIjoxNzk4MTQxMDk4LCJjbmYiOnsiandrIjp7Imt0eSI6Ik9LUCIsImNydiI6IkVkMjU1MTkiLCJ4IjoiZG11SmZ5U0pkakxqbDRza2YtTURmZF9FcVpmTjBhS2M4b3ZPNWIzTjNETSIsImtpZCI6Ii13X01XajFXTjFpSmxNT0VDbm85ZHBQTHJDUFNwUHpkUm1CWVN5dVZDNzgifX0sImt5YSI6eyJ2ZXIiOiIwLjIiLCJ0YXNrIjp7ImF0ZXNwYWNlIjoiZGVmYXVsdCIsIm5hbWUiOiJzaG9wLTdmM2EiLCJnYXRld2F5Ijoia3lhLWVncmVzcy1vbmx5In0sInByaW5jaXBhbCI6eyJzdWIiOiJhbHBlckBjcy5leGFtcGxlLmVkdSIsImlkcCI6Imh0dHBzOi8vc3NvLmV4YW1wbGUuZWR1IiwiYXV0aF90aW1lIjoxNzk4MTMzMjk4LCJvcmciOiJoYWNldHRlcGUtY3MvZGVzaWduLXRlYW0ifSwidmlzYSI6eyJob3N0cyI6WyJzaG9wLmV4YW1wbGUuY29tIiwiYXBpLmxsbS5leGFtcGxlIl0sImFjdGlvbnMiOlt7Im5hbWUiOiJjYXRhbG9nLnJlYWQifSx7Im5hbWUiOiJvcmRlci5jcmVhdGUiLCJwZXJfcmVxdWVzdCI6eyJ2YWx1ZSI6NTAwLCJjdXJyZW5jeSI6IlRSWSJ9LCJ0b3RhbCI6eyJ2YWx1ZSI6MTAwMCwiY3VycmVuY3kiOiJUUlkifSwiYXBwcm92YWxfYWJvdmUiOnsidmFsdWUiOjMwMCwiY3VycmVuY3kiOiJUUlkifX1dfSwicGFyZW50IjpudWxsLCJzdGF0dXMiOiJodHRwczovL3BhLmt5YS5kZXYvc3RhdHVzL3BwXzZmYmQwZDE4In19.hLIVL1Ts5ZVohcPJZ7Twknu96GgH56usrK6yAp_-SL_6Pl5k3U4QRXVSMaUlg6E280Yf0XFPNbuJBX-fCoiTAQ",
+        "content-digest" : "sha-256=:1kkRLdU8U+XMPcexbsTKtU/6UmjqBLHQG6rCewtum90=:",
+        "signature-input" : "sig1=(\"@method\" \"@authority\" \"@path\" \"signature-agent\" \"kya-passport\" \"content-digest\");created=1798133898;expires=1798133958;keyid=\"-w_MWj1WN1iJlMOECno9dpPLrCPSpPzdRmBYSyuVC78\";nonce=\"aefc5749-580c-43c7-90b0-a585f7e28413\";tag=\"web-bot-auth\"",
+        "signature" : "sig1=:fydmfD+dP3bgbluz6WtDoBHGWWfFrqCsDUTR9PORSI6zF8lr40SnpOXJ6qJ3lSWeG+nxQaWVzHet0oLs24kzAg==:",
+        "kya-approval" : "eyJhbGciOiJFZERTQSIsInR5cCI6Imt5YS1hcHByb3ZhbCtqd3QiLCJraWQiOiJqdXQ1U3RuZExfZ2JNTll3blhGdVJwUU42MEl0NDBRTFE1MVZELVpNZ0p3In0.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoiYWdfNDBmYzg0MzYtYmI3My00ZGFlLTk1ODYtZGVhMWNkNTRhNjcyIiwicGFzc3BvcnQiOiJwcF82ZmJkMGQxOCIsInJlcXVlc3RfZGlnZXN0Ijoic2hhLTI1Nj06dllQQ2Y4WFVieXRuL0w0ODN2NzB5TUNNZkpodG5FVklsWE1yYWJXcGVETT06IiwiaWF0IjoxNzk4MTMzODk4LCJleHAiOjE3OTgxMzQxOTh9.8Ui4DfA24yfw6Edu2dC9BG0XUMqNpkCunybM9qZyoQNztV_G4UDYOZJ7KRQ4nOj2Rp5NUhgy1bkGrd1xK9HdDw"
+      },
+      "body" : "{\"item\":\"usb-c-cable\",\"qty\":2,\"amount\":180}"
+    },
+    "request_digest" : "sha-256=:qV5poGnJql6yJIDj0yavlDZJWUc4/6Oqvqu/v1OTLFE=:",
+    "action" : "order.create",
+    "amount" : "450",
+    "currency" : "TRY",
+    "expect" : {
+      "status" : 403,
+      "code" : "approval-invalid"
+    }
+  }, {
+    "name" : "approval for another passport",
+    "request" : {
+      "method" : "POST",
+      "authority" : "shop.example.com",
+      "path" : "/api/orders",
+      "query" : null,
+      "headers" : {
+        "signature-agent" : "\"https://pa.kya.dev\"",
+        "kya-passport" : "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCIsImtpZCI6Imp1dDVTdG5kTF9nYk1OWXduWEZ1UnBRTjYwSXQ0MFFMUTUxVkQtWk1nSncifQ.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJzdWIiOiJzcGlmZmU6Ly9reWEuZGV2L25zL2RlZmF1bHQvdGFzay9zaG9wLTdmM2EiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoicHBfNmZiZDBkMTgiLCJpYXQiOjE3OTgxMzM4OTgsIm5iZiI6MTc5ODEzMzg5OCwiZXhwIjoxNzk4MTQxMDk4LCJjbmYiOnsiandrIjp7Imt0eSI6Ik9LUCIsImNydiI6IkVkMjU1MTkiLCJ4IjoiZG11SmZ5U0pkakxqbDRza2YtTURmZF9FcVpmTjBhS2M4b3ZPNWIzTjNETSIsImtpZCI6Ii13X01XajFXTjFpSmxNT0VDbm85ZHBQTHJDUFNwUHpkUm1CWVN5dVZDNzgifX0sImt5YSI6eyJ2ZXIiOiIwLjIiLCJ0YXNrIjp7ImF0ZXNwYWNlIjoiZGVmYXVsdCIsIm5hbWUiOiJzaG9wLTdmM2EiLCJnYXRld2F5Ijoia3lhLWVncmVzcy1vbmx5In0sInByaW5jaXBhbCI6eyJzdWIiOiJhbHBlckBjcy5leGFtcGxlLmVkdSIsImlkcCI6Imh0dHBzOi8vc3NvLmV4YW1wbGUuZWR1IiwiYXV0aF90aW1lIjoxNzk4MTMzMjk4LCJvcmciOiJoYWNldHRlcGUtY3MvZGVzaWduLXRlYW0ifSwidmlzYSI6eyJob3N0cyI6WyJzaG9wLmV4YW1wbGUuY29tIiwiYXBpLmxsbS5leGFtcGxlIl0sImFjdGlvbnMiOlt7Im5hbWUiOiJjYXRhbG9nLnJlYWQifSx7Im5hbWUiOiJvcmRlci5jcmVhdGUiLCJwZXJfcmVxdWVzdCI6eyJ2YWx1ZSI6NTAwLCJjdXJyZW5jeSI6IlRSWSJ9LCJ0b3RhbCI6eyJ2YWx1ZSI6MTAwMCwiY3VycmVuY3kiOiJUUlkifSwiYXBwcm92YWxfYWJvdmUiOnsidmFsdWUiOjMwMCwiY3VycmVuY3kiOiJUUlkifX1dfSwicGFyZW50IjpudWxsLCJzdGF0dXMiOiJodHRwczovL3BhLmt5YS5kZXYvc3RhdHVzL3BwXzZmYmQwZDE4In19.hLIVL1Ts5ZVohcPJZ7Twknu96GgH56usrK6yAp_-SL_6Pl5k3U4QRXVSMaUlg6E280Yf0XFPNbuJBX-fCoiTAQ",
+        "content-digest" : "sha-256=:xwsB0QPHEIRQ/tCxT4vNtgxY0k1tnVlw/B5oxMBXRig=:",
+        "signature-input" : "sig1=(\"@method\" \"@authority\" \"@path\" \"signature-agent\" \"kya-passport\" \"content-digest\");created=1798133898;expires=1798133958;keyid=\"-w_MWj1WN1iJlMOECno9dpPLrCPSpPzdRmBYSyuVC78\";nonce=\"0ca8e6d8-55c6-416c-9d85-7aabd622d81c\";tag=\"web-bot-auth\"",
+        "signature" : "sig1=:nH+5wubxG66ledl1KPQa5Vgw7sqoCrXr0HJHpTTYHrQJ+ZiN+56rdw0DPrnanIiVXY/Q6ia+nocXgBjs/DfEAg==:",
+        "kya-approval" : "eyJhbGciOiJFZERTQSIsInR5cCI6Imt5YS1hcHByb3ZhbCtqd3QiLCJraWQiOiJqdXQ1U3RuZExfZ2JNTll3blhGdVJwUU42MEl0NDBRTFE1MVZELVpNZ0p3In0.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoiYWdfZDYzODM0M2YtNTEzYS00OTJiLWFkYzUtMzhmMGMyMDYxY2ViIiwicGFzc3BvcnQiOiJwcF9vdGhlciIsInJlcXVlc3RfZGlnZXN0Ijoic2hhLTI1Nj06dllQQ2Y4WFVieXRuL0w0ODN2NzB5TUNNZkpodG5FVklsWE1yYWJXcGVETT06IiwiaWF0IjoxNzk4MTMzODk4LCJleHAiOjE3OTgxMzQxOTh9.0wkS5Do6nOThx9Ubsmj5wMsEshP888FVD9Cel0RkSplGwAHi0F2JJRsFGFbtK-prqIFbxgyhSPJPgeojbnFkBQ"
+      },
+      "body" : "{\"item\":\"usb-c-hub-7\",\"qty\":1,\"amount\":450}"
+    },
+    "request_digest" : "sha-256=:vYPCf8XUbytn/L483v70yMCMfJhtnEVIlXMrabWpeDM=:",
+    "action" : "order.create",
+    "amount" : "450",
+    "currency" : "TRY",
+    "expect" : {
+      "status" : 403,
+      "code" : "approval-invalid"
+    }
+  }, {
+    "name" : "forged approval",
+    "request" : {
+      "method" : "POST",
+      "authority" : "shop.example.com",
+      "path" : "/api/orders",
+      "query" : null,
+      "headers" : {
+        "signature-agent" : "\"https://pa.kya.dev\"",
+        "kya-passport" : "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCIsImtpZCI6Imp1dDVTdG5kTF9nYk1OWXduWEZ1UnBRTjYwSXQ0MFFMUTUxVkQtWk1nSncifQ.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJzdWIiOiJzcGlmZmU6Ly9reWEuZGV2L25zL2RlZmF1bHQvdGFzay9zaG9wLTdmM2EiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoicHBfNmZiZDBkMTgiLCJpYXQiOjE3OTgxMzM4OTgsIm5iZiI6MTc5ODEzMzg5OCwiZXhwIjoxNzk4MTQxMDk4LCJjbmYiOnsiandrIjp7Imt0eSI6Ik9LUCIsImNydiI6IkVkMjU1MTkiLCJ4IjoiZG11SmZ5U0pkakxqbDRza2YtTURmZF9FcVpmTjBhS2M4b3ZPNWIzTjNETSIsImtpZCI6Ii13X01XajFXTjFpSmxNT0VDbm85ZHBQTHJDUFNwUHpkUm1CWVN5dVZDNzgifX0sImt5YSI6eyJ2ZXIiOiIwLjIiLCJ0YXNrIjp7ImF0ZXNwYWNlIjoiZGVmYXVsdCIsIm5hbWUiOiJzaG9wLTdmM2EiLCJnYXRld2F5Ijoia3lhLWVncmVzcy1vbmx5In0sInByaW5jaXBhbCI6eyJzdWIiOiJhbHBlckBjcy5leGFtcGxlLmVkdSIsImlkcCI6Imh0dHBzOi8vc3NvLmV4YW1wbGUuZWR1IiwiYXV0aF90aW1lIjoxNzk4MTMzMjk4LCJvcmciOiJoYWNldHRlcGUtY3MvZGVzaWduLXRlYW0ifSwidmlzYSI6eyJob3N0cyI6WyJzaG9wLmV4YW1wbGUuY29tIiwiYXBpLmxsbS5leGFtcGxlIl0sImFjdGlvbnMiOlt7Im5hbWUiOiJjYXRhbG9nLnJlYWQifSx7Im5hbWUiOiJvcmRlci5jcmVhdGUiLCJwZXJfcmVxdWVzdCI6eyJ2YWx1ZSI6NTAwLCJjdXJyZW5jeSI6IlRSWSJ9LCJ0b3RhbCI6eyJ2YWx1ZSI6MTAwMCwiY3VycmVuY3kiOiJUUlkifSwiYXBwcm92YWxfYWJvdmUiOnsidmFsdWUiOjMwMCwiY3VycmVuY3kiOiJUUlkifX1dfSwicGFyZW50IjpudWxsLCJzdGF0dXMiOiJodHRwczovL3BhLmt5YS5kZXYvc3RhdHVzL3BwXzZmYmQwZDE4In19.hLIVL1Ts5ZVohcPJZ7Twknu96GgH56usrK6yAp_-SL_6Pl5k3U4QRXVSMaUlg6E280Yf0XFPNbuJBX-fCoiTAQ",
+        "content-digest" : "sha-256=:xwsB0QPHEIRQ/tCxT4vNtgxY0k1tnVlw/B5oxMBXRig=:",
+        "signature-input" : "sig1=(\"@method\" \"@authority\" \"@path\" \"signature-agent\" \"kya-passport\" \"content-digest\");created=1798133898;expires=1798133958;keyid=\"-w_MWj1WN1iJlMOECno9dpPLrCPSpPzdRmBYSyuVC78\";nonce=\"f5b43931-af29-404f-9147-16c1dbf3c5c8\";tag=\"web-bot-auth\"",
+        "signature" : "sig1=:BRmDhb9xUHh0j8f4yxMkGxI4x4i+w7H8DdK1U6YrKV6CYHC3EgampdydY7kzAYaVj6jW7tlxi6Ckq/EQgfRiBw==:",
+        "kya-approval" : "eyJhbGciOiJFZERTQSIsInR5cCI6Imt5YS1hcHByb3ZhbCtqd3QiLCJraWQiOiJ1TFZZUU1aejRidm5xWm85QUxpdjRaeWREbGhHVXhMS2h3aUt1TWNQX1kwIn0.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoiYWdfNDY3OTgwMzktMjA3ZS00NThiLWFiNmEtOGNmNWQ5NjdjNWY5IiwicGFzc3BvcnQiOiJwcF82ZmJkMGQxOCIsInJlcXVlc3RfZGlnZXN0Ijoic2hhLTI1Nj06dllQQ2Y4WFVieXRuL0w0ODN2NzB5TUNNZkpodG5FVklsWE1yYWJXcGVETT06IiwiaWF0IjoxNzk4MTMzODk4LCJleHAiOjE3OTgxMzQxOTh9.g5aI_kpGoJqIo2z6OCFzIu7pXrgm9u71XNywRcqMC7KR7DIa3Yz77fsZi1oSIGzoBN5o-A4Lcggs4JfHcNqnDg"
+      },
+      "body" : "{\"item\":\"usb-c-hub-7\",\"qty\":1,\"amount\":450}"
+    },
+    "request_digest" : "sha-256=:vYPCf8XUbytn/L483v70yMCMfJhtnEVIlXMrabWpeDM=:",
+    "action" : "order.create",
+    "amount" : "450",
+    "currency" : "TRY",
+    "expect" : {
+      "status" : 403,
+      "code" : "approval-invalid"
+    }
+  }, {
+    "name" : "passport used as approval",
+    "request" : {
+      "method" : "POST",
+      "authority" : "shop.example.com",
+      "path" : "/api/orders",
+      "query" : null,
+      "headers" : {
+        "signature-agent" : "\"https://pa.kya.dev\"",
+        "kya-passport" : "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCIsImtpZCI6Imp1dDVTdG5kTF9nYk1OWXduWEZ1UnBRTjYwSXQ0MFFMUTUxVkQtWk1nSncifQ.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJzdWIiOiJzcGlmZmU6Ly9reWEuZGV2L25zL2RlZmF1bHQvdGFzay9zaG9wLTdmM2EiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoicHBfNmZiZDBkMTgiLCJpYXQiOjE3OTgxMzM4OTgsIm5iZiI6MTc5ODEzMzg5OCwiZXhwIjoxNzk4MTQxMDk4LCJjbmYiOnsiandrIjp7Imt0eSI6Ik9LUCIsImNydiI6IkVkMjU1MTkiLCJ4IjoiZG11SmZ5U0pkakxqbDRza2YtTURmZF9FcVpmTjBhS2M4b3ZPNWIzTjNETSIsImtpZCI6Ii13X01XajFXTjFpSmxNT0VDbm85ZHBQTHJDUFNwUHpkUm1CWVN5dVZDNzgifX0sImt5YSI6eyJ2ZXIiOiIwLjIiLCJ0YXNrIjp7ImF0ZXNwYWNlIjoiZGVmYXVsdCIsIm5hbWUiOiJzaG9wLTdmM2EiLCJnYXRld2F5Ijoia3lhLWVncmVzcy1vbmx5In0sInByaW5jaXBhbCI6eyJzdWIiOiJhbHBlckBjcy5leGFtcGxlLmVkdSIsImlkcCI6Imh0dHBzOi8vc3NvLmV4YW1wbGUuZWR1IiwiYXV0aF90aW1lIjoxNzk4MTMzMjk4LCJvcmciOiJoYWNldHRlcGUtY3MvZGVzaWduLXRlYW0ifSwidmlzYSI6eyJob3N0cyI6WyJzaG9wLmV4YW1wbGUuY29tIiwiYXBpLmxsbS5leGFtcGxlIl0sImFjdGlvbnMiOlt7Im5hbWUiOiJjYXRhbG9nLnJlYWQifSx7Im5hbWUiOiJvcmRlci5jcmVhdGUiLCJwZXJfcmVxdWVzdCI6eyJ2YWx1ZSI6NTAwLCJjdXJyZW5jeSI6IlRSWSJ9LCJ0b3RhbCI6eyJ2YWx1ZSI6MTAwMCwiY3VycmVuY3kiOiJUUlkifSwiYXBwcm92YWxfYWJvdmUiOnsidmFsdWUiOjMwMCwiY3VycmVuY3kiOiJUUlkifX1dfSwicGFyZW50IjpudWxsLCJzdGF0dXMiOiJodHRwczovL3BhLmt5YS5kZXYvc3RhdHVzL3BwXzZmYmQwZDE4In19.hLIVL1Ts5ZVohcPJZ7Twknu96GgH56usrK6yAp_-SL_6Pl5k3U4QRXVSMaUlg6E280Yf0XFPNbuJBX-fCoiTAQ",
+        "content-digest" : "sha-256=:xwsB0QPHEIRQ/tCxT4vNtgxY0k1tnVlw/B5oxMBXRig=:",
+        "signature-input" : "sig1=(\"@method\" \"@authority\" \"@path\" \"signature-agent\" \"kya-passport\" \"content-digest\");created=1798133898;expires=1798133958;keyid=\"-w_MWj1WN1iJlMOECno9dpPLrCPSpPzdRmBYSyuVC78\";nonce=\"5ee1b160-317e-4086-b07f-dad14356dd1b\";tag=\"web-bot-auth\"",
+        "signature" : "sig1=:ozmpktl/VQuevWEFmf5Pa9VDynmbhOafQabJDbSrVS+NhVLGSAb00TOI/qt+TNnPWnW4dSnSwrj+GNhXnvqhDg==:",
+        "kya-approval" : "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCIsImtpZCI6Imp1dDVTdG5kTF9nYk1OWXduWEZ1UnBRTjYwSXQ0MFFMUTUxVkQtWk1nSncifQ.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJzdWIiOiJzcGlmZmU6Ly9reWEuZGV2L25zL2RlZmF1bHQvdGFzay9zaG9wLTdmM2EiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoicHBfNmZiZDBkMTgiLCJpYXQiOjE3OTgxMzM4OTgsIm5iZiI6MTc5ODEzMzg5OCwiZXhwIjoxNzk4MTQxMDk4LCJjbmYiOnsiandrIjp7Imt0eSI6Ik9LUCIsImNydiI6IkVkMjU1MTkiLCJ4IjoiZG11SmZ5U0pkakxqbDRza2YtTURmZF9FcVpmTjBhS2M4b3ZPNWIzTjNETSIsImtpZCI6Ii13X01XajFXTjFpSmxNT0VDbm85ZHBQTHJDUFNwUHpkUm1CWVN5dVZDNzgifX0sImt5YSI6eyJ2ZXIiOiIwLjIiLCJ0YXNrIjp7ImF0ZXNwYWNlIjoiZGVmYXVsdCIsIm5hbWUiOiJzaG9wLTdmM2EiLCJnYXRld2F5Ijoia3lhLWVncmVzcy1vbmx5In0sInByaW5jaXBhbCI6eyJzdWIiOiJhbHBlckBjcy5leGFtcGxlLmVkdSIsImlkcCI6Imh0dHBzOi8vc3NvLmV4YW1wbGUuZWR1IiwiYXV0aF90aW1lIjoxNzk4MTMzMjk4LCJvcmciOiJoYWNldHRlcGUtY3MvZGVzaWduLXRlYW0ifSwidmlzYSI6eyJob3N0cyI6WyJzaG9wLmV4YW1wbGUuY29tIiwiYXBpLmxsbS5leGFtcGxlIl0sImFjdGlvbnMiOlt7Im5hbWUiOiJjYXRhbG9nLnJlYWQifSx7Im5hbWUiOiJvcmRlci5jcmVhdGUiLCJwZXJfcmVxdWVzdCI6eyJ2YWx1ZSI6NTAwLCJjdXJyZW5jeSI6IlRSWSJ9LCJ0b3RhbCI6eyJ2YWx1ZSI6MTAwMCwiY3VycmVuY3kiOiJUUlkifSwiYXBwcm92YWxfYWJvdmUiOnsidmFsdWUiOjMwMCwiY3VycmVuY3kiOiJUUlkifX1dfSwicGFyZW50IjpudWxsLCJzdGF0dXMiOiJodHRwczovL3BhLmt5YS5kZXYvc3RhdHVzL3BwXzZmYmQwZDE4In19.hLIVL1Ts5ZVohcPJZ7Twknu96GgH56usrK6yAp_-SL_6Pl5k3U4QRXVSMaUlg6E280Yf0XFPNbuJBX-fCoiTAQ"
+      },
+      "body" : "{\"item\":\"usb-c-hub-7\",\"qty\":1,\"amount\":450}"
+    },
+    "request_digest" : "sha-256=:vYPCf8XUbytn/L483v70yMCMfJhtnEVIlXMrabWpeDM=:",
+    "action" : "order.create",
+    "amount" : "450",
+    "currency" : "TRY",
+    "expect" : {
+      "status" : 403,
+      "code" : "approval-invalid"
+    }
+  }, {
+    "name" : "approval does not widen the visa",
+    "request" : {
+      "method" : "POST",
+      "authority" : "shop.example.com",
+      "path" : "/api/orders",
+      "query" : null,
+      "headers" : {
+        "signature-agent" : "\"https://pa.kya.dev\"",
+        "kya-passport" : "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCIsImtpZCI6Imp1dDVTdG5kTF9nYk1OWXduWEZ1UnBRTjYwSXQ0MFFMUTUxVkQtWk1nSncifQ.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJzdWIiOiJzcGlmZmU6Ly9reWEuZGV2L25zL2RlZmF1bHQvdGFzay9zaG9wLTdmM2EiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoicHBfNmZiZDBkMTgiLCJpYXQiOjE3OTgxMzM4OTgsIm5iZiI6MTc5ODEzMzg5OCwiZXhwIjoxNzk4MTQxMDk4LCJjbmYiOnsiandrIjp7Imt0eSI6Ik9LUCIsImNydiI6IkVkMjU1MTkiLCJ4IjoiZG11SmZ5U0pkakxqbDRza2YtTURmZF9FcVpmTjBhS2M4b3ZPNWIzTjNETSIsImtpZCI6Ii13X01XajFXTjFpSmxNT0VDbm85ZHBQTHJDUFNwUHpkUm1CWVN5dVZDNzgifX0sImt5YSI6eyJ2ZXIiOiIwLjIiLCJ0YXNrIjp7ImF0ZXNwYWNlIjoiZGVmYXVsdCIsIm5hbWUiOiJzaG9wLTdmM2EiLCJnYXRld2F5Ijoia3lhLWVncmVzcy1vbmx5In0sInByaW5jaXBhbCI6eyJzdWIiOiJhbHBlckBjcy5leGFtcGxlLmVkdSIsImlkcCI6Imh0dHBzOi8vc3NvLmV4YW1wbGUuZWR1IiwiYXV0aF90aW1lIjoxNzk4MTMzMjk4LCJvcmciOiJoYWNldHRlcGUtY3MvZGVzaWduLXRlYW0ifSwidmlzYSI6eyJob3N0cyI6WyJzaG9wLmV4YW1wbGUuY29tIiwiYXBpLmxsbS5leGFtcGxlIl0sImFjdGlvbnMiOlt7Im5hbWUiOiJjYXRhbG9nLnJlYWQifSx7Im5hbWUiOiJvcmRlci5jcmVhdGUiLCJwZXJfcmVxdWVzdCI6eyJ2YWx1ZSI6NTAwLCJjdXJyZW5jeSI6IlRSWSJ9LCJ0b3RhbCI6eyJ2YWx1ZSI6MTAwMCwiY3VycmVuY3kiOiJUUlkifSwiYXBwcm92YWxfYWJvdmUiOnsidmFsdWUiOjMwMCwiY3VycmVuY3kiOiJUUlkifX1dfSwicGFyZW50IjpudWxsLCJzdGF0dXMiOiJodHRwczovL3BhLmt5YS5kZXYvc3RhdHVzL3BwXzZmYmQwZDE4In19.hLIVL1Ts5ZVohcPJZ7Twknu96GgH56usrK6yAp_-SL_6Pl5k3U4QRXVSMaUlg6E280Yf0XFPNbuJBX-fCoiTAQ",
+        "content-digest" : "sha-256=:xwsB0QPHEIRQ/tCxT4vNtgxY0k1tnVlw/B5oxMBXRig=:",
+        "signature-input" : "sig1=(\"@method\" \"@authority\" \"@path\" \"signature-agent\" \"kya-passport\" \"content-digest\");created=1798133898;expires=1798133958;keyid=\"-w_MWj1WN1iJlMOECno9dpPLrCPSpPzdRmBYSyuVC78\";nonce=\"d0994e83-3f5c-43be-ba4c-291e7f5dae74\";tag=\"web-bot-auth\"",
+        "signature" : "sig1=:IWS4g1K8EiCzU44tM/ditf3JDlFLABJ6lQ0hN8EmPSNHmW8U/lDdNvijZwHyr03D+AV7y1WcPapb8n+d0+2/Dg==:",
+        "kya-approval" : "eyJhbGciOiJFZERTQSIsInR5cCI6Imt5YS1hcHByb3ZhbCtqd3QiLCJraWQiOiJqdXQ1U3RuZExfZ2JNTll3blhGdVJwUU42MEl0NDBRTFE1MVZELVpNZ0p3In0.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoiYWdfZjY2NGUxZGUtZGNhNS00M2M2LTkwNzItNmE4ZTJkY2RjZDE2IiwicGFzc3BvcnQiOiJwcF82ZmJkMGQxOCIsInJlcXVlc3RfZGlnZXN0Ijoic2hhLTI1Nj06dllQQ2Y4WFVieXRuL0w0ODN2NzB5TUNNZkpodG5FVklsWE1yYWJXcGVETT06IiwiaWF0IjoxNzk4MTMzODk4LCJleHAiOjE3OTgxMzQxOTh9.CdfAHinPSb-fmBMdCByRxZnaq1nzkIVRk6Tz-8C21Iu9_ftq4tAj0-YMWZs9ZkoB7y6NWemFpvM-EkVCao63Dw"
+      },
+      "body" : "{\"item\":\"usb-c-hub-7\",\"qty\":1,\"amount\":450}"
+    },
+    "request_digest" : "sha-256=:vYPCf8XUbytn/L483v70yMCMfJhtnEVIlXMrabWpeDM=:",
+    "action" : "funds.transfer",
+    "amount" : "450",
+    "currency" : "TRY",
+    "expect" : {
+      "status" : 403,
+      "code" : "action-not-allowed"
+    }
+  }, {
+    "name" : "sub-task with fewer rights",
+    "request" : {
+      "method" : "GET",
+      "authority" : "shop.example.com",
+      "path" : "/api/products",
+      "query" : null,
+      "headers" : {
+        "signature-agent" : "\"https://pa.kya.dev\"",
+        "kya-passport" : "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCIsImtpZCI6Imp1dDVTdG5kTF9nYk1OWXduWEZ1UnBRTjYwSXQ0MFFMUTUxVkQtWk1nSncifQ.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJzdWIiOiJzcGlmZmU6Ly9reWEuZGV2L25zL2RlZmF1bHQvdGFzay9zaG9wLTdmM2EiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoicHBfYjRiN2ViMTEiLCJpYXQiOjE3OTgxMzM4OTgsIm5iZiI6MTc5ODEzMzg5OCwiZXhwIjoxNzk4MTQxMDk4LCJjbmYiOnsiandrIjp7Imt0eSI6Ik9LUCIsImNydiI6IkVkMjU1MTkiLCJ4IjoieUc5c01EdGozamhBWVhoZmVVMk1aNG56SkZ3QzgxbGxORzAwdnN3azNsOCIsImtpZCI6InBCbHk0S2tXUzEtNUc0NTZzb1dSMEE3V0Q3Q3hRRGR0MFZXZmxaekhTbWsifX0sImt5YSI6eyJ2ZXIiOiIwLjIiLCJ0YXNrIjp7ImF0ZXNwYWNlIjoiZGVmYXVsdCIsIm5hbWUiOiJzaG9wLTdmM2EiLCJnYXRld2F5Ijoia3lhLWVncmVzcy1vbmx5In0sInByaW5jaXBhbCI6eyJzdWIiOiJhbHBlckBjcy5leGFtcGxlLmVkdSIsImlkcCI6Imh0dHBzOi8vc3NvLmV4YW1wbGUuZWR1IiwiYXV0aF90aW1lIjoxNzk4MTMzMjk4LCJvcmciOiJoYWNldHRlcGUtY3MvZGVzaWduLXRlYW0ifSwidmlzYSI6eyJob3N0cyI6WyJzaG9wLmV4YW1wbGUuY29tIiwiYXBpLmxsbS5leGFtcGxlIl0sImFjdGlvbnMiOlt7Im5hbWUiOiJjYXRhbG9nLnJlYWQifV19LCJwYXJlbnQiOiJwcF82ZmJkMGQxOCIsInN0YXR1cyI6Imh0dHBzOi8vcGEua3lhLmRldi9zdGF0dXMvcHBfYjRiN2ViMTEifX0.0VaZMK1azWoJbEM4-JPsyGAelGS6i8mO2mM2jGTHmAxzlrO5h6OrWVpeysvNq3iELqjDyt1VpKhzhWHFet42BQ",
+        "signature-input" : "sig1=(\"@method\" \"@authority\" \"@path\" \"signature-agent\" \"kya-passport\");created=1798133898;expires=1798133958;keyid=\"pBly4KkWS1-5G456soWR0A7WD7CxQDdt0VWflZzHSmk\";nonce=\"3efb8c94-1bab-4eda-b991-867d701ea37e\";tag=\"web-bot-auth\"",
+        "signature" : "sig1=:/u0pjRBUf06XrXj38DUKAu6yVqZa3fQvUtVZCLTlXmqSbmlb5SzGv+NJdt4s3F/y0AFYo16OvEmqwOa2oUOxDg==:",
+        "kya-parent-passports" : "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCIsImtpZCI6Imp1dDVTdG5kTF9nYk1OWXduWEZ1UnBRTjYwSXQ0MFFMUTUxVkQtWk1nSncifQ.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJzdWIiOiJzcGlmZmU6Ly9reWEuZGV2L25zL2RlZmF1bHQvdGFzay9zaG9wLTdmM2EiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoicHBfNmZiZDBkMTgiLCJpYXQiOjE3OTgxMzM4OTgsIm5iZiI6MTc5ODEzMzg5OCwiZXhwIjoxNzk4MTQxMDk4LCJjbmYiOnsiandrIjp7Imt0eSI6Ik9LUCIsImNydiI6IkVkMjU1MTkiLCJ4IjoiZG11SmZ5U0pkakxqbDRza2YtTURmZF9FcVpmTjBhS2M4b3ZPNWIzTjNETSIsImtpZCI6Ii13X01XajFXTjFpSmxNT0VDbm85ZHBQTHJDUFNwUHpkUm1CWVN5dVZDNzgifX0sImt5YSI6eyJ2ZXIiOiIwLjIiLCJ0YXNrIjp7ImF0ZXNwYWNlIjoiZGVmYXVsdCIsIm5hbWUiOiJzaG9wLTdmM2EiLCJnYXRld2F5Ijoia3lhLWVncmVzcy1vbmx5In0sInByaW5jaXBhbCI6eyJzdWIiOiJhbHBlckBjcy5leGFtcGxlLmVkdSIsImlkcCI6Imh0dHBzOi8vc3NvLmV4YW1wbGUuZWR1IiwiYXV0aF90aW1lIjoxNzk4MTMzMjk4LCJvcmciOiJoYWNldHRlcGUtY3MvZGVzaWduLXRlYW0ifSwidmlzYSI6eyJob3N0cyI6WyJzaG9wLmV4YW1wbGUuY29tIiwiYXBpLmxsbS5leGFtcGxlIl0sImFjdGlvbnMiOlt7Im5hbWUiOiJjYXRhbG9nLnJlYWQifSx7Im5hbWUiOiJvcmRlci5jcmVhdGUiLCJwZXJfcmVxdWVzdCI6eyJ2YWx1ZSI6NTAwLCJjdXJyZW5jeSI6IlRSWSJ9LCJ0b3RhbCI6eyJ2YWx1ZSI6MTAwMCwiY3VycmVuY3kiOiJUUlkifSwiYXBwcm92YWxfYWJvdmUiOnsidmFsdWUiOjMwMCwiY3VycmVuY3kiOiJUUlkifX1dfSwicGFyZW50IjpudWxsLCJzdGF0dXMiOiJodHRwczovL3BhLmt5YS5kZXYvc3RhdHVzL3BwXzZmYmQwZDE4In19.hLIVL1Ts5ZVohcPJZ7Twknu96GgH56usrK6yAp_-SL_6Pl5k3U4QRXVSMaUlg6E280Yf0XFPNbuJBX-fCoiTAQ"
+      },
+      "body" : ""
+    },
+    "request_digest" : "sha-256=:ow/YVPEsf1EJw+QRlslliL2gZj5XD8gYWy6nFTojuyQ=:",
+    "action" : "catalog.read",
+    "amount" : null,
+    "currency" : "TRY",
+    "expect" : {
+      "status" : 200,
+      "code" : "allowed"
+    }
+  }, {
+    "name" : "two levels",
+    "request" : {
+      "method" : "GET",
+      "authority" : "shop.example.com",
+      "path" : "/api/products",
+      "query" : null,
+      "headers" : {
+        "signature-agent" : "\"https://pa.kya.dev\"",
+        "kya-passport" : "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCIsImtpZCI6Imp1dDVTdG5kTF9nYk1OWXduWEZ1UnBRTjYwSXQ0MFFMUTUxVkQtWk1nSncifQ.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJzdWIiOiJzcGlmZmU6Ly9reWEuZGV2L25zL2RlZmF1bHQvdGFzay9zaG9wLTdmM2EiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoicHBfODRkODdhN2UiLCJpYXQiOjE3OTgxMzM4OTgsIm5iZiI6MTc5ODEzMzg5OCwiZXhwIjoxNzk4MTQxMDk4LCJjbmYiOnsiandrIjp7Imt0eSI6Ik9LUCIsImNydiI6IkVkMjU1MTkiLCJ4IjoiQUc1eHNqZ1pEWUlsTnhoa3pyYWJ6bm1tendvQzJ6ZVdUbnZtdDhlaHVPWSIsImtpZCI6ImNtWFRlV0RNb3ZaRENWSU9IOEJIMzNCX0ZYcTJ0ZlRPekVYSm45WW5VLVkifX0sImt5YSI6eyJ2ZXIiOiIwLjIiLCJ0YXNrIjp7ImF0ZXNwYWNlIjoiZGVmYXVsdCIsIm5hbWUiOiJzaG9wLTdmM2EiLCJnYXRld2F5Ijoia3lhLWVncmVzcy1vbmx5In0sInByaW5jaXBhbCI6eyJzdWIiOiJhbHBlckBjcy5leGFtcGxlLmVkdSIsImlkcCI6Imh0dHBzOi8vc3NvLmV4YW1wbGUuZWR1IiwiYXV0aF90aW1lIjoxNzk4MTMzMjk4LCJvcmciOiJoYWNldHRlcGUtY3MvZGVzaWduLXRlYW0ifSwidmlzYSI6eyJob3N0cyI6WyJzaG9wLmV4YW1wbGUuY29tIiwiYXBpLmxsbS5leGFtcGxlIl0sImFjdGlvbnMiOlt7Im5hbWUiOiJjYXRhbG9nLnJlYWQifV19LCJwYXJlbnQiOiJwcF9iNGI3ZWIxMSIsInN0YXR1cyI6Imh0dHBzOi8vcGEua3lhLmRldi9zdGF0dXMvcHBfODRkODdhN2UifX0.bM9Cf3fb9RIGYCzD8xOTXv6C4EdjppMzYWm8sWJzfAtt_SyCoJLN0cqfvIKOJ_xGavg0xT_CtH9dDiXGZmX3BQ",
+        "signature-input" : "sig1=(\"@method\" \"@authority\" \"@path\" \"signature-agent\" \"kya-passport\");created=1798133898;expires=1798133958;keyid=\"cmXTeWDMovZDCVIOH8BH33B_FXq2tfTOzEXJn9YnU-Y\";nonce=\"47b2dda0-abf3-4dfe-93c5-6fe96abfcd6c\";tag=\"web-bot-auth\"",
+        "signature" : "sig1=:rGESsvPZqHNKfryV1L/Fb2iLJ2zupMhobMLHq+0F3XOqfl7qqSN3A+K1Bq2JD6BcA4MjuwMnsGzWNd4fWv70Bg==:",
+        "kya-parent-passports" : "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCIsImtpZCI6Imp1dDVTdG5kTF9nYk1OWXduWEZ1UnBRTjYwSXQ0MFFMUTUxVkQtWk1nSncifQ.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJzdWIiOiJzcGlmZmU6Ly9reWEuZGV2L25zL2RlZmF1bHQvdGFzay9zaG9wLTdmM2EiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoicHBfYjRiN2ViMTEiLCJpYXQiOjE3OTgxMzM4OTgsIm5iZiI6MTc5ODEzMzg5OCwiZXhwIjoxNzk4MTQxMDk4LCJjbmYiOnsiandrIjp7Imt0eSI6Ik9LUCIsImNydiI6IkVkMjU1MTkiLCJ4IjoieUc5c01EdGozamhBWVhoZmVVMk1aNG56SkZ3QzgxbGxORzAwdnN3azNsOCIsImtpZCI6InBCbHk0S2tXUzEtNUc0NTZzb1dSMEE3V0Q3Q3hRRGR0MFZXZmxaekhTbWsifX0sImt5YSI6eyJ2ZXIiOiIwLjIiLCJ0YXNrIjp7ImF0ZXNwYWNlIjoiZGVmYXVsdCIsIm5hbWUiOiJzaG9wLTdmM2EiLCJnYXRld2F5Ijoia3lhLWVncmVzcy1vbmx5In0sInByaW5jaXBhbCI6eyJzdWIiOiJhbHBlckBjcy5leGFtcGxlLmVkdSIsImlkcCI6Imh0dHBzOi8vc3NvLmV4YW1wbGUuZWR1IiwiYXV0aF90aW1lIjoxNzk4MTMzMjk4LCJvcmciOiJoYWNldHRlcGUtY3MvZGVzaWduLXRlYW0ifSwidmlzYSI6eyJob3N0cyI6WyJzaG9wLmV4YW1wbGUuY29tIiwiYXBpLmxsbS5leGFtcGxlIl0sImFjdGlvbnMiOlt7Im5hbWUiOiJjYXRhbG9nLnJlYWQifV19LCJwYXJlbnQiOiJwcF82ZmJkMGQxOCIsInN0YXR1cyI6Imh0dHBzOi8vcGEua3lhLmRldi9zdGF0dXMvcHBfYjRiN2ViMTEifX0.0VaZMK1azWoJbEM4-JPsyGAelGS6i8mO2mM2jGTHmAxzlrO5h6OrWVpeysvNq3iELqjDyt1VpKhzhWHFet42BQ, eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCIsImtpZCI6Imp1dDVTdG5kTF9nYk1OWXduWEZ1UnBRTjYwSXQ0MFFMUTUxVkQtWk1nSncifQ.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJzdWIiOiJzcGlmZmU6Ly9reWEuZGV2L25zL2RlZmF1bHQvdGFzay9zaG9wLTdmM2EiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoicHBfNmZiZDBkMTgiLCJpYXQiOjE3OTgxMzM4OTgsIm5iZiI6MTc5ODEzMzg5OCwiZXhwIjoxNzk4MTQxMDk4LCJjbmYiOnsiandrIjp7Imt0eSI6Ik9LUCIsImNydiI6IkVkMjU1MTkiLCJ4IjoiZG11SmZ5U0pkakxqbDRza2YtTURmZF9FcVpmTjBhS2M4b3ZPNWIzTjNETSIsImtpZCI6Ii13X01XajFXTjFpSmxNT0VDbm85ZHBQTHJDUFNwUHpkUm1CWVN5dVZDNzgifX0sImt5YSI6eyJ2ZXIiOiIwLjIiLCJ0YXNrIjp7ImF0ZXNwYWNlIjoiZGVmYXVsdCIsIm5hbWUiOiJzaG9wLTdmM2EiLCJnYXRld2F5Ijoia3lhLWVncmVzcy1vbmx5In0sInByaW5jaXBhbCI6eyJzdWIiOiJhbHBlckBjcy5leGFtcGxlLmVkdSIsImlkcCI6Imh0dHBzOi8vc3NvLmV4YW1wbGUuZWR1IiwiYXV0aF90aW1lIjoxNzk4MTMzMjk4LCJvcmciOiJoYWNldHRlcGUtY3MvZGVzaWduLXRlYW0ifSwidmlzYSI6eyJob3N0cyI6WyJzaG9wLmV4YW1wbGUuY29tIiwiYXBpLmxsbS5leGFtcGxlIl0sImFjdGlvbnMiOlt7Im5hbWUiOiJjYXRhbG9nLnJlYWQifSx7Im5hbWUiOiJvcmRlci5jcmVhdGUiLCJwZXJfcmVxdWVzdCI6eyJ2YWx1ZSI6NTAwLCJjdXJyZW5jeSI6IlRSWSJ9LCJ0b3RhbCI6eyJ2YWx1ZSI6MTAwMCwiY3VycmVuY3kiOiJUUlkifSwiYXBwcm92YWxfYWJvdmUiOnsidmFsdWUiOjMwMCwiY3VycmVuY3kiOiJUUlkifX1dfSwicGFyZW50IjpudWxsLCJzdGF0dXMiOiJodHRwczovL3BhLmt5YS5kZXYvc3RhdHVzL3BwXzZmYmQwZDE4In19.hLIVL1Ts5ZVohcPJZ7Twknu96GgH56usrK6yAp_-SL_6Pl5k3U4QRXVSMaUlg6E280Yf0XFPNbuJBX-fCoiTAQ"
+      },
+      "body" : ""
+    },
+    "request_digest" : "sha-256=:ow/YVPEsf1EJw+QRlslliL2gZj5XD8gYWy6nFTojuyQ=:",
+    "action" : "catalog.read",
+    "amount" : null,
+    "currency" : "TRY",
+    "expect" : {
+      "status" : 200,
+      "code" : "allowed"
+    }
+  }, {
+    "name" : "sub-task uses a right only its parent has",
+    "request" : {
+      "method" : "POST",
+      "authority" : "shop.example.com",
+      "path" : "/api/orders",
+      "query" : null,
+      "headers" : {
+        "signature-agent" : "\"https://pa.kya.dev\"",
+        "kya-passport" : "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCIsImtpZCI6Imp1dDVTdG5kTF9nYk1OWXduWEZ1UnBRTjYwSXQ0MFFMUTUxVkQtWk1nSncifQ.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJzdWIiOiJzcGlmZmU6Ly9reWEuZGV2L25zL2RlZmF1bHQvdGFzay9zaG9wLTdmM2EiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoicHBfYjRiN2ViMTEiLCJpYXQiOjE3OTgxMzM4OTgsIm5iZiI6MTc5ODEzMzg5OCwiZXhwIjoxNzk4MTQxMDk4LCJjbmYiOnsiandrIjp7Imt0eSI6Ik9LUCIsImNydiI6IkVkMjU1MTkiLCJ4IjoieUc5c01EdGozamhBWVhoZmVVMk1aNG56SkZ3QzgxbGxORzAwdnN3azNsOCIsImtpZCI6InBCbHk0S2tXUzEtNUc0NTZzb1dSMEE3V0Q3Q3hRRGR0MFZXZmxaekhTbWsifX0sImt5YSI6eyJ2ZXIiOiIwLjIiLCJ0YXNrIjp7ImF0ZXNwYWNlIjoiZGVmYXVsdCIsIm5hbWUiOiJzaG9wLTdmM2EiLCJnYXRld2F5Ijoia3lhLWVncmVzcy1vbmx5In0sInByaW5jaXBhbCI6eyJzdWIiOiJhbHBlckBjcy5leGFtcGxlLmVkdSIsImlkcCI6Imh0dHBzOi8vc3NvLmV4YW1wbGUuZWR1IiwiYXV0aF90aW1lIjoxNzk4MTMzMjk4LCJvcmciOiJoYWNldHRlcGUtY3MvZGVzaWduLXRlYW0ifSwidmlzYSI6eyJob3N0cyI6WyJzaG9wLmV4YW1wbGUuY29tIiwiYXBpLmxsbS5leGFtcGxlIl0sImFjdGlvbnMiOlt7Im5hbWUiOiJjYXRhbG9nLnJlYWQifV19LCJwYXJlbnQiOiJwcF82ZmJkMGQxOCIsInN0YXR1cyI6Imh0dHBzOi8vcGEua3lhLmRldi9zdGF0dXMvcHBfYjRiN2ViMTEifX0.0VaZMK1azWoJbEM4-JPsyGAelGS6i8mO2mM2jGTHmAxzlrO5h6OrWVpeysvNq3iELqjDyt1VpKhzhWHFet42BQ",
+        "content-digest" : "sha-256=:1kkRLdU8U+XMPcexbsTKtU/6UmjqBLHQG6rCewtum90=:",
+        "signature-input" : "sig1=(\"@method\" \"@authority\" \"@path\" \"signature-agent\" \"kya-passport\" \"content-digest\");created=1798133898;expires=1798133958;keyid=\"pBly4KkWS1-5G456soWR0A7WD7CxQDdt0VWflZzHSmk\";nonce=\"3ed405db-34f7-48af-8266-9ef076fb3639\";tag=\"web-bot-auth\"",
+        "signature" : "sig1=:ux5yLElv4aFRsGSKDAkDoFhNfme5eK1IjZepC/72oR0/tvnuHXj++dK9j322vGXzJjvjXLpIJEYyTHYvsz/+Dg==:",
+        "kya-parent-passports" : "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCIsImtpZCI6Imp1dDVTdG5kTF9nYk1OWXduWEZ1UnBRTjYwSXQ0MFFMUTUxVkQtWk1nSncifQ.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJzdWIiOiJzcGlmZmU6Ly9reWEuZGV2L25zL2RlZmF1bHQvdGFzay9zaG9wLTdmM2EiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoicHBfNmZiZDBkMTgiLCJpYXQiOjE3OTgxMzM4OTgsIm5iZiI6MTc5ODEzMzg5OCwiZXhwIjoxNzk4MTQxMDk4LCJjbmYiOnsiandrIjp7Imt0eSI6Ik9LUCIsImNydiI6IkVkMjU1MTkiLCJ4IjoiZG11SmZ5U0pkakxqbDRza2YtTURmZF9FcVpmTjBhS2M4b3ZPNWIzTjNETSIsImtpZCI6Ii13X01XajFXTjFpSmxNT0VDbm85ZHBQTHJDUFNwUHpkUm1CWVN5dVZDNzgifX0sImt5YSI6eyJ2ZXIiOiIwLjIiLCJ0YXNrIjp7ImF0ZXNwYWNlIjoiZGVmYXVsdCIsIm5hbWUiOiJzaG9wLTdmM2EiLCJnYXRld2F5Ijoia3lhLWVncmVzcy1vbmx5In0sInByaW5jaXBhbCI6eyJzdWIiOiJhbHBlckBjcy5leGFtcGxlLmVkdSIsImlkcCI6Imh0dHBzOi8vc3NvLmV4YW1wbGUuZWR1IiwiYXV0aF90aW1lIjoxNzk4MTMzMjk4LCJvcmciOiJoYWNldHRlcGUtY3MvZGVzaWduLXRlYW0ifSwidmlzYSI6eyJob3N0cyI6WyJzaG9wLmV4YW1wbGUuY29tIiwiYXBpLmxsbS5leGFtcGxlIl0sImFjdGlvbnMiOlt7Im5hbWUiOiJjYXRhbG9nLnJlYWQifSx7Im5hbWUiOiJvcmRlci5jcmVhdGUiLCJwZXJfcmVxdWVzdCI6eyJ2YWx1ZSI6NTAwLCJjdXJyZW5jeSI6IlRSWSJ9LCJ0b3RhbCI6eyJ2YWx1ZSI6MTAwMCwiY3VycmVuY3kiOiJUUlkifSwiYXBwcm92YWxfYWJvdmUiOnsidmFsdWUiOjMwMCwiY3VycmVuY3kiOiJUUlkifX1dfSwicGFyZW50IjpudWxsLCJzdGF0dXMiOiJodHRwczovL3BhLmt5YS5kZXYvc3RhdHVzL3BwXzZmYmQwZDE4In19.hLIVL1Ts5ZVohcPJZ7Twknu96GgH56usrK6yAp_-SL_6Pl5k3U4QRXVSMaUlg6E280Yf0XFPNbuJBX-fCoiTAQ"
+      },
+      "body" : "{\"item\":\"usb-c-cable\",\"qty\":2,\"amount\":180}"
+    },
+    "request_digest" : "sha-256=:qV5poGnJql6yJIDj0yavlDZJWUc4/6Oqvqu/v1OTLFE=:",
+    "action" : "order.create",
+    "amount" : "180",
+    "currency" : "TRY",
+    "expect" : {
+      "status" : 403,
+      "code" : "action-not-allowed"
+    }
+  }, {
+    "name" : "parent missing",
+    "request" : {
+      "method" : "GET",
+      "authority" : "shop.example.com",
+      "path" : "/api/products",
+      "query" : null,
+      "headers" : {
+        "signature-agent" : "\"https://pa.kya.dev\"",
+        "kya-passport" : "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCIsImtpZCI6Imp1dDVTdG5kTF9nYk1OWXduWEZ1UnBRTjYwSXQ0MFFMUTUxVkQtWk1nSncifQ.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJzdWIiOiJzcGlmZmU6Ly9reWEuZGV2L25zL2RlZmF1bHQvdGFzay9zaG9wLTdmM2EiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoicHBfYjRiN2ViMTEiLCJpYXQiOjE3OTgxMzM4OTgsIm5iZiI6MTc5ODEzMzg5OCwiZXhwIjoxNzk4MTQxMDk4LCJjbmYiOnsiandrIjp7Imt0eSI6Ik9LUCIsImNydiI6IkVkMjU1MTkiLCJ4IjoieUc5c01EdGozamhBWVhoZmVVMk1aNG56SkZ3QzgxbGxORzAwdnN3azNsOCIsImtpZCI6InBCbHk0S2tXUzEtNUc0NTZzb1dSMEE3V0Q3Q3hRRGR0MFZXZmxaekhTbWsifX0sImt5YSI6eyJ2ZXIiOiIwLjIiLCJ0YXNrIjp7ImF0ZXNwYWNlIjoiZGVmYXVsdCIsIm5hbWUiOiJzaG9wLTdmM2EiLCJnYXRld2F5Ijoia3lhLWVncmVzcy1vbmx5In0sInByaW5jaXBhbCI6eyJzdWIiOiJhbHBlckBjcy5leGFtcGxlLmVkdSIsImlkcCI6Imh0dHBzOi8vc3NvLmV4YW1wbGUuZWR1IiwiYXV0aF90aW1lIjoxNzk4MTMzMjk4LCJvcmciOiJoYWNldHRlcGUtY3MvZGVzaWduLXRlYW0ifSwidmlzYSI6eyJob3N0cyI6WyJzaG9wLmV4YW1wbGUuY29tIiwiYXBpLmxsbS5leGFtcGxlIl0sImFjdGlvbnMiOlt7Im5hbWUiOiJjYXRhbG9nLnJlYWQifV19LCJwYXJlbnQiOiJwcF82ZmJkMGQxOCIsInN0YXR1cyI6Imh0dHBzOi8vcGEua3lhLmRldi9zdGF0dXMvcHBfYjRiN2ViMTEifX0.0VaZMK1azWoJbEM4-JPsyGAelGS6i8mO2mM2jGTHmAxzlrO5h6OrWVpeysvNq3iELqjDyt1VpKhzhWHFet42BQ",
+        "signature-input" : "sig1=(\"@method\" \"@authority\" \"@path\" \"signature-agent\" \"kya-passport\");created=1798133898;expires=1798133958;keyid=\"pBly4KkWS1-5G456soWR0A7WD7CxQDdt0VWflZzHSmk\";nonce=\"47dc9948-4356-4a43-b113-6c21a55d0201\";tag=\"web-bot-auth\"",
+        "signature" : "sig1=:T92nThyoXMJRWBnO8ZWe5FEQw1nXfGV5hQlkxgZR0CEot9qLeMqsk8frjiXBHwd3kDKzQpN+vHGVM0fwP2P9AQ==:"
+      },
+      "body" : ""
+    },
+    "request_digest" : "sha-256=:ow/YVPEsf1EJw+QRlslliL2gZj5XD8gYWy6nFTojuyQ=:",
+    "action" : "catalog.read",
+    "amount" : null,
+    "currency" : "TRY",
+    "expect" : {
+      "status" : 401,
+      "code" : "delegation-invalid"
+    }
+  }, {
+    "name" : "chain stops before the root",
+    "request" : {
+      "method" : "GET",
+      "authority" : "shop.example.com",
+      "path" : "/api/products",
+      "query" : null,
+      "headers" : {
+        "signature-agent" : "\"https://pa.kya.dev\"",
+        "kya-passport" : "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCIsImtpZCI6Imp1dDVTdG5kTF9nYk1OWXduWEZ1UnBRTjYwSXQ0MFFMUTUxVkQtWk1nSncifQ.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJzdWIiOiJzcGlmZmU6Ly9reWEuZGV2L25zL2RlZmF1bHQvdGFzay9zaG9wLTdmM2EiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoicHBfODRkODdhN2UiLCJpYXQiOjE3OTgxMzM4OTgsIm5iZiI6MTc5ODEzMzg5OCwiZXhwIjoxNzk4MTQxMDk4LCJjbmYiOnsiandrIjp7Imt0eSI6Ik9LUCIsImNydiI6IkVkMjU1MTkiLCJ4IjoiQUc1eHNqZ1pEWUlsTnhoa3pyYWJ6bm1tendvQzJ6ZVdUbnZtdDhlaHVPWSIsImtpZCI6ImNtWFRlV0RNb3ZaRENWSU9IOEJIMzNCX0ZYcTJ0ZlRPekVYSm45WW5VLVkifX0sImt5YSI6eyJ2ZXIiOiIwLjIiLCJ0YXNrIjp7ImF0ZXNwYWNlIjoiZGVmYXVsdCIsIm5hbWUiOiJzaG9wLTdmM2EiLCJnYXRld2F5Ijoia3lhLWVncmVzcy1vbmx5In0sInByaW5jaXBhbCI6eyJzdWIiOiJhbHBlckBjcy5leGFtcGxlLmVkdSIsImlkcCI6Imh0dHBzOi8vc3NvLmV4YW1wbGUuZWR1IiwiYXV0aF90aW1lIjoxNzk4MTMzMjk4LCJvcmciOiJoYWNldHRlcGUtY3MvZGVzaWduLXRlYW0ifSwidmlzYSI6eyJob3N0cyI6WyJzaG9wLmV4YW1wbGUuY29tIiwiYXBpLmxsbS5leGFtcGxlIl0sImFjdGlvbnMiOlt7Im5hbWUiOiJjYXRhbG9nLnJlYWQifV19LCJwYXJlbnQiOiJwcF9iNGI3ZWIxMSIsInN0YXR1cyI6Imh0dHBzOi8vcGEua3lhLmRldi9zdGF0dXMvcHBfODRkODdhN2UifX0.bM9Cf3fb9RIGYCzD8xOTXv6C4EdjppMzYWm8sWJzfAtt_SyCoJLN0cqfvIKOJ_xGavg0xT_CtH9dDiXGZmX3BQ",
+        "signature-input" : "sig1=(\"@method\" \"@authority\" \"@path\" \"signature-agent\" \"kya-passport\");created=1798133898;expires=1798133958;keyid=\"cmXTeWDMovZDCVIOH8BH33B_FXq2tfTOzEXJn9YnU-Y\";nonce=\"e5c12543-da36-4f7c-98b3-a32ca75e7f7b\";tag=\"web-bot-auth\"",
+        "signature" : "sig1=:mlIxq5VAxJJD1iI6L0V4NJDyZyKXaeOc1Zef2zjgKnYsVXU0iaD3WkL5Bi6B9NkoFvfsMoy/4ta2H/8cBa6/BQ==:",
+        "kya-parent-passports" : "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCIsImtpZCI6Imp1dDVTdG5kTF9nYk1OWXduWEZ1UnBRTjYwSXQ0MFFMUTUxVkQtWk1nSncifQ.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJzdWIiOiJzcGlmZmU6Ly9reWEuZGV2L25zL2RlZmF1bHQvdGFzay9zaG9wLTdmM2EiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoicHBfYjRiN2ViMTEiLCJpYXQiOjE3OTgxMzM4OTgsIm5iZiI6MTc5ODEzMzg5OCwiZXhwIjoxNzk4MTQxMDk4LCJjbmYiOnsiandrIjp7Imt0eSI6Ik9LUCIsImNydiI6IkVkMjU1MTkiLCJ4IjoieUc5c01EdGozamhBWVhoZmVVMk1aNG56SkZ3QzgxbGxORzAwdnN3azNsOCIsImtpZCI6InBCbHk0S2tXUzEtNUc0NTZzb1dSMEE3V0Q3Q3hRRGR0MFZXZmxaekhTbWsifX0sImt5YSI6eyJ2ZXIiOiIwLjIiLCJ0YXNrIjp7ImF0ZXNwYWNlIjoiZGVmYXVsdCIsIm5hbWUiOiJzaG9wLTdmM2EiLCJnYXRld2F5Ijoia3lhLWVncmVzcy1vbmx5In0sInByaW5jaXBhbCI6eyJzdWIiOiJhbHBlckBjcy5leGFtcGxlLmVkdSIsImlkcCI6Imh0dHBzOi8vc3NvLmV4YW1wbGUuZWR1IiwiYXV0aF90aW1lIjoxNzk4MTMzMjk4LCJvcmciOiJoYWNldHRlcGUtY3MvZGVzaWduLXRlYW0ifSwidmlzYSI6eyJob3N0cyI6WyJzaG9wLmV4YW1wbGUuY29tIiwiYXBpLmxsbS5leGFtcGxlIl0sImFjdGlvbnMiOlt7Im5hbWUiOiJjYXRhbG9nLnJlYWQifV19LCJwYXJlbnQiOiJwcF82ZmJkMGQxOCIsInN0YXR1cyI6Imh0dHBzOi8vcGEua3lhLmRldi9zdGF0dXMvcHBfYjRiN2ViMTEifX0.0VaZMK1azWoJbEM4-JPsyGAelGS6i8mO2mM2jGTHmAxzlrO5h6OrWVpeysvNq3iELqjDyt1VpKhzhWHFet42BQ"
+      },
+      "body" : ""
+    },
+    "request_digest" : "sha-256=:ow/YVPEsf1EJw+QRlslliL2gZj5XD8gYWy6nFTojuyQ=:",
+    "action" : "catalog.read",
+    "amount" : null,
+    "currency" : "TRY",
+    "expect" : {
+      "status" : 401,
+      "code" : "delegation-invalid"
+    }
+  }, {
+    "name" : "wrong parent",
+    "request" : {
+      "method" : "GET",
+      "authority" : "shop.example.com",
+      "path" : "/api/products",
+      "query" : null,
+      "headers" : {
+        "signature-agent" : "\"https://pa.kya.dev\"",
+        "kya-passport" : "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCIsImtpZCI6Imp1dDVTdG5kTF9nYk1OWXduWEZ1UnBRTjYwSXQ0MFFMUTUxVkQtWk1nSncifQ.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJzdWIiOiJzcGlmZmU6Ly9reWEuZGV2L25zL2RlZmF1bHQvdGFzay9zaG9wLTdmM2EiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoicHBfYjRiN2ViMTEiLCJpYXQiOjE3OTgxMzM4OTgsIm5iZiI6MTc5ODEzMzg5OCwiZXhwIjoxNzk4MTQxMDk4LCJjbmYiOnsiandrIjp7Imt0eSI6Ik9LUCIsImNydiI6IkVkMjU1MTkiLCJ4IjoieUc5c01EdGozamhBWVhoZmVVMk1aNG56SkZ3QzgxbGxORzAwdnN3azNsOCIsImtpZCI6InBCbHk0S2tXUzEtNUc0NTZzb1dSMEE3V0Q3Q3hRRGR0MFZXZmxaekhTbWsifX0sImt5YSI6eyJ2ZXIiOiIwLjIiLCJ0YXNrIjp7ImF0ZXNwYWNlIjoiZGVmYXVsdCIsIm5hbWUiOiJzaG9wLTdmM2EiLCJnYXRld2F5Ijoia3lhLWVncmVzcy1vbmx5In0sInByaW5jaXBhbCI6eyJzdWIiOiJhbHBlckBjcy5leGFtcGxlLmVkdSIsImlkcCI6Imh0dHBzOi8vc3NvLmV4YW1wbGUuZWR1IiwiYXV0aF90aW1lIjoxNzk4MTMzMjk4LCJvcmciOiJoYWNldHRlcGUtY3MvZGVzaWduLXRlYW0ifSwidmlzYSI6eyJob3N0cyI6WyJzaG9wLmV4YW1wbGUuY29tIiwiYXBpLmxsbS5leGFtcGxlIl0sImFjdGlvbnMiOlt7Im5hbWUiOiJjYXRhbG9nLnJlYWQifV19LCJwYXJlbnQiOiJwcF82ZmJkMGQxOCIsInN0YXR1cyI6Imh0dHBzOi8vcGEua3lhLmRldi9zdGF0dXMvcHBfYjRiN2ViMTEifX0.0VaZMK1azWoJbEM4-JPsyGAelGS6i8mO2mM2jGTHmAxzlrO5h6OrWVpeysvNq3iELqjDyt1VpKhzhWHFet42BQ",
+        "signature-input" : "sig1=(\"@method\" \"@authority\" \"@path\" \"signature-agent\" \"kya-passport\");created=1798133898;expires=1798133958;keyid=\"pBly4KkWS1-5G456soWR0A7WD7CxQDdt0VWflZzHSmk\";nonce=\"9074be4d-e17c-4fbd-89db-96dbe4c310f1\";tag=\"web-bot-auth\"",
+        "signature" : "sig1=:pRgsa5IGC0fU0RxsiFAMhb74h0aBC7hDPJC54LEX42kkp7qOebumuqpDAzzqE5ZWDvdRZWzq7WGMcWyvVxn8AQ==:",
+        "kya-parent-passports" : "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCIsImtpZCI6Imp1dDVTdG5kTF9nYk1OWXduWEZ1UnBRTjYwSXQ0MFFMUTUxVkQtWk1nSncifQ.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJzdWIiOiJzcGlmZmU6Ly9reWEuZGV2L25zL2RlZmF1bHQvdGFzay9zaG9wLTdmM2EiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoicHBfMTk0YTk3MTMiLCJpYXQiOjE3OTgxMzM4OTgsIm5iZiI6MTc5ODEzMzg5OCwiZXhwIjoxNzk4MTQxMDk4LCJjbmYiOnsiandrIjp7Imt0eSI6Ik9LUCIsImNydiI6IkVkMjU1MTkiLCJ4IjoiUnpGbFlBTmRGbTRiYWtZTV9EUjNUYUdneFJaMGdLRFR2OHllbXVWZjNKdyIsImtpZCI6IkRERXowaHd3UloxdHFYNVl1dGpCMnJDczRvOEo1YzROTG1LWXBYeTFKdVkifX0sImt5YSI6eyJ2ZXIiOiIwLjIiLCJ0YXNrIjp7ImF0ZXNwYWNlIjoiZGVmYXVsdCIsIm5hbWUiOiJzaG9wLTdmM2EiLCJnYXRld2F5Ijoia3lhLWVncmVzcy1vbmx5In0sInByaW5jaXBhbCI6eyJzdWIiOiJhbHBlckBjcy5leGFtcGxlLmVkdSIsImlkcCI6Imh0dHBzOi8vc3NvLmV4YW1wbGUuZWR1IiwiYXV0aF90aW1lIjoxNzk4MTMzMjk4LCJvcmciOiJoYWNldHRlcGUtY3MvZGVzaWduLXRlYW0ifSwidmlzYSI6eyJob3N0cyI6WyJzaG9wLmV4YW1wbGUuY29tIiwiYXBpLmxsbS5leGFtcGxlIl0sImFjdGlvbnMiOlt7Im5hbWUiOiJjYXRhbG9nLnJlYWQifSx7Im5hbWUiOiJvcmRlci5jcmVhdGUiLCJwZXJfcmVxdWVzdCI6eyJ2YWx1ZSI6NTAwLCJjdXJyZW5jeSI6IlRSWSJ9LCJ0b3RhbCI6eyJ2YWx1ZSI6MTAwMCwiY3VycmVuY3kiOiJUUlkifSwiYXBwcm92YWxfYWJvdmUiOnsidmFsdWUiOjMwMCwiY3VycmVuY3kiOiJUUlkifX1dfSwicGFyZW50IjpudWxsLCJzdGF0dXMiOiJodHRwczovL3BhLmt5YS5kZXYvc3RhdHVzL3BwXzE5NGE5NzEzIn19.3TLFUMaI0LtOqmh4easx4vFOBpkbx6oIKPnwrWBUYvrg1o_fJ-fKOIK61iiVu8Rukb1FZaMcitLY1TQ0b4MpCQ"
+      },
+      "body" : ""
+    },
+    "request_digest" : "sha-256=:ow/YVPEsf1EJw+QRlslliL2gZj5XD8gYWy6nFTojuyQ=:",
+    "action" : "catalog.read",
+    "amount" : null,
+    "currency" : "TRY",
+    "expect" : {
+      "status" : 401,
+      "code" : "delegation-invalid"
+    }
+  }, {
+    "name" : "sub-task with an extra action",
+    "request" : {
+      "method" : "POST",
+      "authority" : "shop.example.com",
+      "path" : "/api/orders",
+      "query" : null,
+      "headers" : {
+        "signature-agent" : "\"https://pa.kya.dev\"",
+        "kya-passport" : "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCIsImtpZCI6Imp1dDVTdG5kTF9nYk1OWXduWEZ1UnBRTjYwSXQ0MFFMUTUxVkQtWk1nSncifQ.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJzdWIiOiJzcGlmZmU6Ly9reWEuZGV2L25zL2RlZmF1bHQvdGFzay9zaG9wLTdmM2EiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoicHBfNzU1ODBhZWEiLCJpYXQiOjE3OTgxMzM4OTgsIm5iZiI6MTc5ODEzMzg5OCwiZXhwIjoxNzk4MTQxMDk4LCJjbmYiOnsiandrIjp7Imt0eSI6Ik9LUCIsImNydiI6IkVkMjU1MTkiLCJ4IjoiX0RXM1BGRlgtM3VDRHY2ZmhfMVdQeFduTG5HV1Vpa1kzczJ2Z1JFYVZhMCIsImtpZCI6IlJELTlPc1RmQXliNEdBUDdYeUw0QWhienFWcTdudlMzTXJOSlVPMnlGdlEifX0sImt5YSI6eyJ2ZXIiOiIwLjIiLCJ0YXNrIjp7ImF0ZXNwYWNlIjoiZGVmYXVsdCIsIm5hbWUiOiJzaG9wLTdmM2EiLCJnYXRld2F5Ijoia3lhLWVncmVzcy1vbmx5In0sInByaW5jaXBhbCI6eyJzdWIiOiJhbHBlckBjcy5leGFtcGxlLmVkdSIsImlkcCI6Imh0dHBzOi8vc3NvLmV4YW1wbGUuZWR1IiwiYXV0aF90aW1lIjoxNzk4MTMzMjk4LCJvcmciOiJoYWNldHRlcGUtY3MvZGVzaWduLXRlYW0ifSwidmlzYSI6eyJob3N0cyI6WyJzaG9wLmV4YW1wbGUuY29tIiwiYXBpLmxsbS5leGFtcGxlIl0sImFjdGlvbnMiOlt7Im5hbWUiOiJmdW5kcy50cmFuc2ZlciJ9XX0sInBhcmVudCI6InBwXzZmYmQwZDE4Iiwic3RhdHVzIjoiaHR0cHM6Ly9wYS5reWEuZGV2L3N0YXR1cy9wcF83NTU4MGFlYSJ9fQ.46QVUtOMvkAKi9IPTxr736fUm3tyXTn7Pyb7BepSXbABL7IA1O33US5XHzv0ZuGwOCpS6UXy9BgM3KQn5YX_Dg",
+        "content-digest" : "sha-256=:1kkRLdU8U+XMPcexbsTKtU/6UmjqBLHQG6rCewtum90=:",
+        "signature-input" : "sig1=(\"@method\" \"@authority\" \"@path\" \"signature-agent\" \"kya-passport\" \"content-digest\");created=1798133898;expires=1798133958;keyid=\"RD-9OsTfAyb4GAP7XyL4AhbzqVq7nvS3MrNJUO2yFvQ\";nonce=\"eb51a5ce-4306-4ccc-b2d5-5691abddd6a6\";tag=\"web-bot-auth\"",
+        "signature" : "sig1=:aBd8ChcwRpAP5xPIufFtPohs9HuH5ExHAOdYIMcqsFpYmE8SvDUAqNS4pga/yik2kilbL711ojf56RowCR0PBg==:",
+        "kya-parent-passports" : "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCIsImtpZCI6Imp1dDVTdG5kTF9nYk1OWXduWEZ1UnBRTjYwSXQ0MFFMUTUxVkQtWk1nSncifQ.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJzdWIiOiJzcGlmZmU6Ly9reWEuZGV2L25zL2RlZmF1bHQvdGFzay9zaG9wLTdmM2EiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoicHBfNmZiZDBkMTgiLCJpYXQiOjE3OTgxMzM4OTgsIm5iZiI6MTc5ODEzMzg5OCwiZXhwIjoxNzk4MTQxMDk4LCJjbmYiOnsiandrIjp7Imt0eSI6Ik9LUCIsImNydiI6IkVkMjU1MTkiLCJ4IjoiZG11SmZ5U0pkakxqbDRza2YtTURmZF9FcVpmTjBhS2M4b3ZPNWIzTjNETSIsImtpZCI6Ii13X01XajFXTjFpSmxNT0VDbm85ZHBQTHJDUFNwUHpkUm1CWVN5dVZDNzgifX0sImt5YSI6eyJ2ZXIiOiIwLjIiLCJ0YXNrIjp7ImF0ZXNwYWNlIjoiZGVmYXVsdCIsIm5hbWUiOiJzaG9wLTdmM2EiLCJnYXRld2F5Ijoia3lhLWVncmVzcy1vbmx5In0sInByaW5jaXBhbCI6eyJzdWIiOiJhbHBlckBjcy5leGFtcGxlLmVkdSIsImlkcCI6Imh0dHBzOi8vc3NvLmV4YW1wbGUuZWR1IiwiYXV0aF90aW1lIjoxNzk4MTMzMjk4LCJvcmciOiJoYWNldHRlcGUtY3MvZGVzaWduLXRlYW0ifSwidmlzYSI6eyJob3N0cyI6WyJzaG9wLmV4YW1wbGUuY29tIiwiYXBpLmxsbS5leGFtcGxlIl0sImFjdGlvbnMiOlt7Im5hbWUiOiJjYXRhbG9nLnJlYWQifSx7Im5hbWUiOiJvcmRlci5jcmVhdGUiLCJwZXJfcmVxdWVzdCI6eyJ2YWx1ZSI6NTAwLCJjdXJyZW5jeSI6IlRSWSJ9LCJ0b3RhbCI6eyJ2YWx1ZSI6MTAwMCwiY3VycmVuY3kiOiJUUlkifSwiYXBwcm92YWxfYWJvdmUiOnsidmFsdWUiOjMwMCwiY3VycmVuY3kiOiJUUlkifX1dfSwicGFyZW50IjpudWxsLCJzdGF0dXMiOiJodHRwczovL3BhLmt5YS5kZXYvc3RhdHVzL3BwXzZmYmQwZDE4In19.hLIVL1Ts5ZVohcPJZ7Twknu96GgH56usrK6yAp_-SL_6Pl5k3U4QRXVSMaUlg6E280Yf0XFPNbuJBX-fCoiTAQ"
+      },
+      "body" : "{\"item\":\"usb-c-cable\",\"qty\":2,\"amount\":180}"
+    },
+    "request_digest" : "sha-256=:qV5poGnJql6yJIDj0yavlDZJWUc4/6Oqvqu/v1OTLFE=:",
+    "action" : "funds.transfer",
+    "amount" : "180",
+    "currency" : "TRY",
+    "expect" : {
+      "status" : 403,
+      "code" : "delegation-invalid"
+    }
+  }, {
+    "name" : "sub-task with a higher limit",
+    "request" : {
+      "method" : "POST",
+      "authority" : "shop.example.com",
+      "path" : "/api/orders",
+      "query" : null,
+      "headers" : {
+        "signature-agent" : "\"https://pa.kya.dev\"",
+        "kya-passport" : "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCIsImtpZCI6Imp1dDVTdG5kTF9nYk1OWXduWEZ1UnBRTjYwSXQ0MFFMUTUxVkQtWk1nSncifQ.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJzdWIiOiJzcGlmZmU6Ly9reWEuZGV2L25zL2RlZmF1bHQvdGFzay9zaG9wLTdmM2EiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoicHBfYWU0YmNlYzciLCJpYXQiOjE3OTgxMzM4OTgsIm5iZiI6MTc5ODEzMzg5OCwiZXhwIjoxNzk4MTQxMDk4LCJjbmYiOnsiandrIjp7Imt0eSI6Ik9LUCIsImNydiI6IkVkMjU1MTkiLCJ4IjoidTVVN3NnWU45LWJDZ0FCOGYtOEFiVkh3VTN2RTBwVThMdnMyR1FmMU8xdyIsImtpZCI6IlFfcHFKTEdaY1VQWFYtM0NHX29vX0F0aklGYW1VQk1uNzVYaXFETlVFZE0ifX0sImt5YSI6eyJ2ZXIiOiIwLjIiLCJ0YXNrIjp7ImF0ZXNwYWNlIjoiZGVmYXVsdCIsIm5hbWUiOiJzaG9wLTdmM2EiLCJnYXRld2F5Ijoia3lhLWVncmVzcy1vbmx5In0sInByaW5jaXBhbCI6eyJzdWIiOiJhbHBlckBjcy5leGFtcGxlLmVkdSIsImlkcCI6Imh0dHBzOi8vc3NvLmV4YW1wbGUuZWR1IiwiYXV0aF90aW1lIjoxNzk4MTMzMjk4LCJvcmciOiJoYWNldHRlcGUtY3MvZGVzaWduLXRlYW0ifSwidmlzYSI6eyJob3N0cyI6WyJzaG9wLmV4YW1wbGUuY29tIiwiYXBpLmxsbS5leGFtcGxlIl0sImFjdGlvbnMiOlt7Im5hbWUiOiJvcmRlci5jcmVhdGUiLCJwZXJfcmVxdWVzdCI6eyJ2YWx1ZSI6NTAwMCwiY3VycmVuY3kiOiJUUlkifSwidG90YWwiOnsidmFsdWUiOjEwMDAsImN1cnJlbmN5IjoiVFJZIn0sImFwcHJvdmFsX2Fib3ZlIjp7InZhbHVlIjozMDAsImN1cnJlbmN5IjoiVFJZIn19XX0sInBhcmVudCI6InBwXzZmYmQwZDE4Iiwic3RhdHVzIjoiaHR0cHM6Ly9wYS5reWEuZGV2L3N0YXR1cy9wcF9hZTRiY2VjNyJ9fQ.CD-2VY4L5xbAHB-pjeO8GKFUZ9UF5JfZy4Cp29O2pe2XTGiC23Et7APiMKEG0Pj9yjG4o8OX2ZJ4QlUhtIoCCA",
+        "content-digest" : "sha-256=:1kkRLdU8U+XMPcexbsTKtU/6UmjqBLHQG6rCewtum90=:",
+        "signature-input" : "sig1=(\"@method\" \"@authority\" \"@path\" \"signature-agent\" \"kya-passport\" \"content-digest\");created=1798133898;expires=1798133958;keyid=\"Q_pqJLGZcUPXV-3CG_oo_AtjIFamUBMn75XiqDNUEdM\";nonce=\"784f66ae-3c2b-40b8-bc93-bbddc55a0a56\";tag=\"web-bot-auth\"",
+        "signature" : "sig1=:JGcFmLgybTPv0o5+Gp+XYEU+3icBLg4Ec0OZjIv/S6ygUrewL3qjBZQFnSv99zHcxbHKfM9hJL9dvfRP/AcHAg==:",
+        "kya-parent-passports" : "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCIsImtpZCI6Imp1dDVTdG5kTF9nYk1OWXduWEZ1UnBRTjYwSXQ0MFFMUTUxVkQtWk1nSncifQ.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJzdWIiOiJzcGlmZmU6Ly9reWEuZGV2L25zL2RlZmF1bHQvdGFzay9zaG9wLTdmM2EiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoicHBfNmZiZDBkMTgiLCJpYXQiOjE3OTgxMzM4OTgsIm5iZiI6MTc5ODEzMzg5OCwiZXhwIjoxNzk4MTQxMDk4LCJjbmYiOnsiandrIjp7Imt0eSI6Ik9LUCIsImNydiI6IkVkMjU1MTkiLCJ4IjoiZG11SmZ5U0pkakxqbDRza2YtTURmZF9FcVpmTjBhS2M4b3ZPNWIzTjNETSIsImtpZCI6Ii13X01XajFXTjFpSmxNT0VDbm85ZHBQTHJDUFNwUHpkUm1CWVN5dVZDNzgifX0sImt5YSI6eyJ2ZXIiOiIwLjIiLCJ0YXNrIjp7ImF0ZXNwYWNlIjoiZGVmYXVsdCIsIm5hbWUiOiJzaG9wLTdmM2EiLCJnYXRld2F5Ijoia3lhLWVncmVzcy1vbmx5In0sInByaW5jaXBhbCI6eyJzdWIiOiJhbHBlckBjcy5leGFtcGxlLmVkdSIsImlkcCI6Imh0dHBzOi8vc3NvLmV4YW1wbGUuZWR1IiwiYXV0aF90aW1lIjoxNzk4MTMzMjk4LCJvcmciOiJoYWNldHRlcGUtY3MvZGVzaWduLXRlYW0ifSwidmlzYSI6eyJob3N0cyI6WyJzaG9wLmV4YW1wbGUuY29tIiwiYXBpLmxsbS5leGFtcGxlIl0sImFjdGlvbnMiOlt7Im5hbWUiOiJjYXRhbG9nLnJlYWQifSx7Im5hbWUiOiJvcmRlci5jcmVhdGUiLCJwZXJfcmVxdWVzdCI6eyJ2YWx1ZSI6NTAwLCJjdXJyZW5jeSI6IlRSWSJ9LCJ0b3RhbCI6eyJ2YWx1ZSI6MTAwMCwiY3VycmVuY3kiOiJUUlkifSwiYXBwcm92YWxfYWJvdmUiOnsidmFsdWUiOjMwMCwiY3VycmVuY3kiOiJUUlkifX1dfSwicGFyZW50IjpudWxsLCJzdGF0dXMiOiJodHRwczovL3BhLmt5YS5kZXYvc3RhdHVzL3BwXzZmYmQwZDE4In19.hLIVL1Ts5ZVohcPJZ7Twknu96GgH56usrK6yAp_-SL_6Pl5k3U4QRXVSMaUlg6E280Yf0XFPNbuJBX-fCoiTAQ"
+      },
+      "body" : "{\"item\":\"usb-c-cable\",\"qty\":2,\"amount\":180}"
+    },
+    "request_digest" : "sha-256=:qV5poGnJql6yJIDj0yavlDZJWUc4/6Oqvqu/v1OTLFE=:",
+    "action" : "order.create",
+    "amount" : "180",
+    "currency" : "TRY",
+    "expect" : {
+      "status" : 403,
+      "code" : "delegation-invalid"
+    }
+  }, {
+    "name" : "sub-task without its parent's limit",
+    "request" : {
+      "method" : "POST",
+      "authority" : "shop.example.com",
+      "path" : "/api/orders",
+      "query" : null,
+      "headers" : {
+        "signature-agent" : "\"https://pa.kya.dev\"",
+        "kya-passport" : "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCIsImtpZCI6Imp1dDVTdG5kTF9nYk1OWXduWEZ1UnBRTjYwSXQ0MFFMUTUxVkQtWk1nSncifQ.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJzdWIiOiJzcGlmZmU6Ly9reWEuZGV2L25zL2RlZmF1bHQvdGFzay9zaG9wLTdmM2EiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoicHBfNGEwZTZlMWQiLCJpYXQiOjE3OTgxMzM4OTgsIm5iZiI6MTc5ODEzMzg5OCwiZXhwIjoxNzk4MTQxMDk4LCJjbmYiOnsiandrIjp7Imt0eSI6Ik9LUCIsImNydiI6IkVkMjU1MTkiLCJ4IjoiaWM1d0tyUnlHNDk4RHp2SEo0UkkxSDdBN3Z1WWp6NERjelpZYWE1MzVGNCIsImtpZCI6ImRfMXh0Q0JMRG51V3JqSE82anBOdnZWNmg5UDNnZjFxUjFNVGR2MEJmQWcifX0sImt5YSI6eyJ2ZXIiOiIwLjIiLCJ0YXNrIjp7ImF0ZXNwYWNlIjoiZGVmYXVsdCIsIm5hbWUiOiJzaG9wLTdmM2EiLCJnYXRld2F5Ijoia3lhLWVncmVzcy1vbmx5In0sInByaW5jaXBhbCI6eyJzdWIiOiJhbHBlckBjcy5leGFtcGxlLmVkdSIsImlkcCI6Imh0dHBzOi8vc3NvLmV4YW1wbGUuZWR1IiwiYXV0aF90aW1lIjoxNzk4MTMzMjk4LCJvcmciOiJoYWNldHRlcGUtY3MvZGVzaWduLXRlYW0ifSwidmlzYSI6eyJob3N0cyI6WyJzaG9wLmV4YW1wbGUuY29tIiwiYXBpLmxsbS5leGFtcGxlIl0sImFjdGlvbnMiOlt7Im5hbWUiOiJvcmRlci5jcmVhdGUifV19LCJwYXJlbnQiOiJwcF82ZmJkMGQxOCIsInN0YXR1cyI6Imh0dHBzOi8vcGEua3lhLmRldi9zdGF0dXMvcHBfNGEwZTZlMWQifX0.pu42JI4obBF7m8oEZ59j49vUCNdh9rThxXx47RnuN79EuSB2648jDAAC9KdOlRgRC7HqkORV5dUC22p_DYgiCQ",
+        "content-digest" : "sha-256=:1kkRLdU8U+XMPcexbsTKtU/6UmjqBLHQG6rCewtum90=:",
+        "signature-input" : "sig1=(\"@method\" \"@authority\" \"@path\" \"signature-agent\" \"kya-passport\" \"content-digest\");created=1798133898;expires=1798133958;keyid=\"d_1xtCBLDnuWrjHO6jpNvvV6h9P3gf1qR1MTdv0BfAg\";nonce=\"bff8bd09-e4cf-465e-90e5-dadb87421e99\";tag=\"web-bot-auth\"",
+        "signature" : "sig1=:kxffiMHOws9g/u8KNtbQWJX2zZnrPRkXRnmpweGah3G7n5pgv1TOosMrZA3/IgjJk7hzS1B4ei1ENMeAFYqADg==:",
+        "kya-parent-passports" : "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCIsImtpZCI6Imp1dDVTdG5kTF9nYk1OWXduWEZ1UnBRTjYwSXQ0MFFMUTUxVkQtWk1nSncifQ.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJzdWIiOiJzcGlmZmU6Ly9reWEuZGV2L25zL2RlZmF1bHQvdGFzay9zaG9wLTdmM2EiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoicHBfNmZiZDBkMTgiLCJpYXQiOjE3OTgxMzM4OTgsIm5iZiI6MTc5ODEzMzg5OCwiZXhwIjoxNzk4MTQxMDk4LCJjbmYiOnsiandrIjp7Imt0eSI6Ik9LUCIsImNydiI6IkVkMjU1MTkiLCJ4IjoiZG11SmZ5U0pkakxqbDRza2YtTURmZF9FcVpmTjBhS2M4b3ZPNWIzTjNETSIsImtpZCI6Ii13X01XajFXTjFpSmxNT0VDbm85ZHBQTHJDUFNwUHpkUm1CWVN5dVZDNzgifX0sImt5YSI6eyJ2ZXIiOiIwLjIiLCJ0YXNrIjp7ImF0ZXNwYWNlIjoiZGVmYXVsdCIsIm5hbWUiOiJzaG9wLTdmM2EiLCJnYXRld2F5Ijoia3lhLWVncmVzcy1vbmx5In0sInByaW5jaXBhbCI6eyJzdWIiOiJhbHBlckBjcy5leGFtcGxlLmVkdSIsImlkcCI6Imh0dHBzOi8vc3NvLmV4YW1wbGUuZWR1IiwiYXV0aF90aW1lIjoxNzk4MTMzMjk4LCJvcmciOiJoYWNldHRlcGUtY3MvZGVzaWduLXRlYW0ifSwidmlzYSI6eyJob3N0cyI6WyJzaG9wLmV4YW1wbGUuY29tIiwiYXBpLmxsbS5leGFtcGxlIl0sImFjdGlvbnMiOlt7Im5hbWUiOiJjYXRhbG9nLnJlYWQifSx7Im5hbWUiOiJvcmRlci5jcmVhdGUiLCJwZXJfcmVxdWVzdCI6eyJ2YWx1ZSI6NTAwLCJjdXJyZW5jeSI6IlRSWSJ9LCJ0b3RhbCI6eyJ2YWx1ZSI6MTAwMCwiY3VycmVuY3kiOiJUUlkifSwiYXBwcm92YWxfYWJvdmUiOnsidmFsdWUiOjMwMCwiY3VycmVuY3kiOiJUUlkifX1dfSwicGFyZW50IjpudWxsLCJzdGF0dXMiOiJodHRwczovL3BhLmt5YS5kZXYvc3RhdHVzL3BwXzZmYmQwZDE4In19.hLIVL1Ts5ZVohcPJZ7Twknu96GgH56usrK6yAp_-SL_6Pl5k3U4QRXVSMaUlg6E280Yf0XFPNbuJBX-fCoiTAQ"
+      },
+      "body" : "{\"item\":\"usb-c-cable\",\"qty\":2,\"amount\":180}"
+    },
+    "request_digest" : "sha-256=:qV5poGnJql6yJIDj0yavlDZJWUc4/6Oqvqu/v1OTLFE=:",
+    "action" : "order.create",
+    "amount" : "180",
+    "currency" : "TRY",
+    "expect" : {
+      "status" : 403,
+      "code" : "delegation-invalid"
+    }
+  }, {
+    "name" : "sub-task with an extra host",
+    "request" : {
+      "method" : "POST",
+      "authority" : "shop.example.com",
+      "path" : "/api/orders",
+      "query" : null,
+      "headers" : {
+        "signature-agent" : "\"https://pa.kya.dev\"",
+        "kya-passport" : "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCIsImtpZCI6Imp1dDVTdG5kTF9nYk1OWXduWEZ1UnBRTjYwSXQ0MFFMUTUxVkQtWk1nSncifQ.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJzdWIiOiJzcGlmZmU6Ly9reWEuZGV2L25zL2RlZmF1bHQvdGFzay9zaG9wLTdmM2EiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoicHBfNzBlMTc0MzAiLCJpYXQiOjE3OTgxMzM4OTgsIm5iZiI6MTc5ODEzMzg5OCwiZXhwIjoxNzk4MTQxMDk4LCJjbmYiOnsiandrIjp7Imt0eSI6Ik9LUCIsImNydiI6IkVkMjU1MTkiLCJ4IjoiQ2Z0UDJHNTFvSUp0ckhXRkxxeEZSZ0lKQUlqQV9SejdJcEkxcDhlOUlsNCIsImtpZCI6IndsRUxQVUE4M05IZnlCcGFMRzE2Wnh6TFBRTFN3cDZyTWk1Rk9rQlNQUjAifX0sImt5YSI6eyJ2ZXIiOiIwLjIiLCJ0YXNrIjp7ImF0ZXNwYWNlIjoiZGVmYXVsdCIsIm5hbWUiOiJzaG9wLTdmM2EiLCJnYXRld2F5Ijoia3lhLWVncmVzcy1vbmx5In0sInByaW5jaXBhbCI6eyJzdWIiOiJhbHBlckBjcy5leGFtcGxlLmVkdSIsImlkcCI6Imh0dHBzOi8vc3NvLmV4YW1wbGUuZWR1IiwiYXV0aF90aW1lIjoxNzk4MTMzMjk4LCJvcmciOiJoYWNldHRlcGUtY3MvZGVzaWduLXRlYW0ifSwidmlzYSI6eyJob3N0cyI6WyJzaG9wLmV4YW1wbGUuY29tIiwiZXZpbC5leGFtcGxlIl0sImFjdGlvbnMiOlt7Im5hbWUiOiJjYXRhbG9nLnJlYWQifSx7Im5hbWUiOiJvcmRlci5jcmVhdGUiLCJwZXJfcmVxdWVzdCI6eyJ2YWx1ZSI6NTAwLCJjdXJyZW5jeSI6IlRSWSJ9LCJ0b3RhbCI6eyJ2YWx1ZSI6MTAwMCwiY3VycmVuY3kiOiJUUlkifSwiYXBwcm92YWxfYWJvdmUiOnsidmFsdWUiOjMwMCwiY3VycmVuY3kiOiJUUlkifX1dfSwicGFyZW50IjoicHBfNmZiZDBkMTgiLCJzdGF0dXMiOiJodHRwczovL3BhLmt5YS5kZXYvc3RhdHVzL3BwXzcwZTE3NDMwIn19.1aId2b4qtF09-w3vowP2zlVnA_bmHI1a0Bpzz6xrGWKVAAy630GvUBLsZGbEdjUEEnwhxGxBUfSI951RPbLSAw",
+        "content-digest" : "sha-256=:1kkRLdU8U+XMPcexbsTKtU/6UmjqBLHQG6rCewtum90=:",
+        "signature-input" : "sig1=(\"@method\" \"@authority\" \"@path\" \"signature-agent\" \"kya-passport\" \"content-digest\");created=1798133898;expires=1798133958;keyid=\"wlELPUA83NHfyBpaLG16ZxzLPQLSwp6rMi5FOkBSPR0\";nonce=\"c0e81c9f-025e-489c-9ac4-2dc412e78a47\";tag=\"web-bot-auth\"",
+        "signature" : "sig1=:lyytogbRpN330rGhhOSCnpZnQnXNUOoGCRBlGjT9j4RgpVE4sb9t9DPrFoc9WbwUjdR3XKYJgrFSaFKtk4GnAA==:",
+        "kya-parent-passports" : "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCIsImtpZCI6Imp1dDVTdG5kTF9nYk1OWXduWEZ1UnBRTjYwSXQ0MFFMUTUxVkQtWk1nSncifQ.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJzdWIiOiJzcGlmZmU6Ly9reWEuZGV2L25zL2RlZmF1bHQvdGFzay9zaG9wLTdmM2EiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoicHBfNmZiZDBkMTgiLCJpYXQiOjE3OTgxMzM4OTgsIm5iZiI6MTc5ODEzMzg5OCwiZXhwIjoxNzk4MTQxMDk4LCJjbmYiOnsiandrIjp7Imt0eSI6Ik9LUCIsImNydiI6IkVkMjU1MTkiLCJ4IjoiZG11SmZ5U0pkakxqbDRza2YtTURmZF9FcVpmTjBhS2M4b3ZPNWIzTjNETSIsImtpZCI6Ii13X01XajFXTjFpSmxNT0VDbm85ZHBQTHJDUFNwUHpkUm1CWVN5dVZDNzgifX0sImt5YSI6eyJ2ZXIiOiIwLjIiLCJ0YXNrIjp7ImF0ZXNwYWNlIjoiZGVmYXVsdCIsIm5hbWUiOiJzaG9wLTdmM2EiLCJnYXRld2F5Ijoia3lhLWVncmVzcy1vbmx5In0sInByaW5jaXBhbCI6eyJzdWIiOiJhbHBlckBjcy5leGFtcGxlLmVkdSIsImlkcCI6Imh0dHBzOi8vc3NvLmV4YW1wbGUuZWR1IiwiYXV0aF90aW1lIjoxNzk4MTMzMjk4LCJvcmciOiJoYWNldHRlcGUtY3MvZGVzaWduLXRlYW0ifSwidmlzYSI6eyJob3N0cyI6WyJzaG9wLmV4YW1wbGUuY29tIiwiYXBpLmxsbS5leGFtcGxlIl0sImFjdGlvbnMiOlt7Im5hbWUiOiJjYXRhbG9nLnJlYWQifSx7Im5hbWUiOiJvcmRlci5jcmVhdGUiLCJwZXJfcmVxdWVzdCI6eyJ2YWx1ZSI6NTAwLCJjdXJyZW5jeSI6IlRSWSJ9LCJ0b3RhbCI6eyJ2YWx1ZSI6MTAwMCwiY3VycmVuY3kiOiJUUlkifSwiYXBwcm92YWxfYWJvdmUiOnsidmFsdWUiOjMwMCwiY3VycmVuY3kiOiJUUlkifX1dfSwicGFyZW50IjpudWxsLCJzdGF0dXMiOiJodHRwczovL3BhLmt5YS5kZXYvc3RhdHVzL3BwXzZmYmQwZDE4In19.hLIVL1Ts5ZVohcPJZ7Twknu96GgH56usrK6yAp_-SL_6Pl5k3U4QRXVSMaUlg6E280Yf0XFPNbuJBX-fCoiTAQ"
+      },
+      "body" : "{\"item\":\"usb-c-cable\",\"qty\":2,\"amount\":180}"
+    },
+    "request_digest" : "sha-256=:qV5poGnJql6yJIDj0yavlDZJWUc4/6Oqvqu/v1OTLFE=:",
+    "action" : "order.create",
+    "amount" : "180",
+    "currency" : "TRY",
+    "expect" : {
+      "status" : 403,
+      "code" : "delegation-invalid"
+    }
+  }, {
+    "name" : "sub-task outlives its parent",
+    "request" : {
+      "method" : "POST",
+      "authority" : "shop.example.com",
+      "path" : "/api/orders",
+      "query" : null,
+      "headers" : {
+        "signature-agent" : "\"https://pa.kya.dev\"",
+        "kya-passport" : "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCIsImtpZCI6Imp1dDVTdG5kTF9nYk1OWXduWEZ1UnBRTjYwSXQ0MFFMUTUxVkQtWk1nSncifQ.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJzdWIiOiJzcGlmZmU6Ly9reWEuZGV2L25zL2RlZmF1bHQvdGFzay9zaG9wLTdmM2EiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoicHBfNGMyNTBiYTEiLCJpYXQiOjE3OTgxMzM4OTgsIm5iZiI6MTc5ODEzMzg5OCwiZXhwIjoxNzk4MTQyODk4LCJjbmYiOnsiandrIjp7Imt0eSI6Ik9LUCIsImNydiI6IkVkMjU1MTkiLCJ4IjoiWUtxQjRISFBMNkxUXzhuclZIeDRiRUVRWUxkTmN3UzV6NWZtbDBxOXk5NCIsImtpZCI6IjRDTGoxY3htSG9ZUnBaTUdYaVduQnVVSlJldWF2UC1NRVVram5LSFlQblkifX0sImt5YSI6eyJ2ZXIiOiIwLjIiLCJ0YXNrIjp7ImF0ZXNwYWNlIjoiZGVmYXVsdCIsIm5hbWUiOiJzaG9wLTdmM2EiLCJnYXRld2F5Ijoia3lhLWVncmVzcy1vbmx5In0sInByaW5jaXBhbCI6eyJzdWIiOiJhbHBlckBjcy5leGFtcGxlLmVkdSIsImlkcCI6Imh0dHBzOi8vc3NvLmV4YW1wbGUuZWR1IiwiYXV0aF90aW1lIjoxNzk4MTMzMjk4LCJvcmciOiJoYWNldHRlcGUtY3MvZGVzaWduLXRlYW0ifSwidmlzYSI6eyJob3N0cyI6WyJzaG9wLmV4YW1wbGUuY29tIiwiYXBpLmxsbS5leGFtcGxlIl0sImFjdGlvbnMiOlt7Im5hbWUiOiJjYXRhbG9nLnJlYWQifSx7Im5hbWUiOiJvcmRlci5jcmVhdGUiLCJwZXJfcmVxdWVzdCI6eyJ2YWx1ZSI6NTAwLCJjdXJyZW5jeSI6IlRSWSJ9LCJ0b3RhbCI6eyJ2YWx1ZSI6MTAwMCwiY3VycmVuY3kiOiJUUlkifSwiYXBwcm92YWxfYWJvdmUiOnsidmFsdWUiOjMwMCwiY3VycmVuY3kiOiJUUlkifX1dfSwicGFyZW50IjoicHBfNmZiZDBkMTgiLCJzdGF0dXMiOiJodHRwczovL3BhLmt5YS5kZXYvc3RhdHVzL3BwXzRjMjUwYmExIn19.zAN27GoQfUxdErSH13kudugi2texbzFGhGn8tUX8sEq5jvcL8sQfm3K1tDSymGuuFlyIWmQG6DxYJtUVxr1iDg",
+        "content-digest" : "sha-256=:1kkRLdU8U+XMPcexbsTKtU/6UmjqBLHQG6rCewtum90=:",
+        "signature-input" : "sig1=(\"@method\" \"@authority\" \"@path\" \"signature-agent\" \"kya-passport\" \"content-digest\");created=1798133898;expires=1798133958;keyid=\"4CLj1cxmHoYRpZMGXiWnBuUJReuavP-MEUkjnKHYPnY\";nonce=\"4353a6c5-de1a-4857-acf9-32e530227b1d\";tag=\"web-bot-auth\"",
+        "signature" : "sig1=:i4UsnxsoZaRCq5HrXTzg2OrupGFmIjx3Srl6lmtIPkgsx0GvvBrmqec60Sj54sYzDwV33SGMq4PNmP4UnHlVAw==:",
+        "kya-parent-passports" : "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCIsImtpZCI6Imp1dDVTdG5kTF9nYk1OWXduWEZ1UnBRTjYwSXQ0MFFMUTUxVkQtWk1nSncifQ.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJzdWIiOiJzcGlmZmU6Ly9reWEuZGV2L25zL2RlZmF1bHQvdGFzay9zaG9wLTdmM2EiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoicHBfNmZiZDBkMTgiLCJpYXQiOjE3OTgxMzM4OTgsIm5iZiI6MTc5ODEzMzg5OCwiZXhwIjoxNzk4MTQxMDk4LCJjbmYiOnsiandrIjp7Imt0eSI6Ik9LUCIsImNydiI6IkVkMjU1MTkiLCJ4IjoiZG11SmZ5U0pkakxqbDRza2YtTURmZF9FcVpmTjBhS2M4b3ZPNWIzTjNETSIsImtpZCI6Ii13X01XajFXTjFpSmxNT0VDbm85ZHBQTHJDUFNwUHpkUm1CWVN5dVZDNzgifX0sImt5YSI6eyJ2ZXIiOiIwLjIiLCJ0YXNrIjp7ImF0ZXNwYWNlIjoiZGVmYXVsdCIsIm5hbWUiOiJzaG9wLTdmM2EiLCJnYXRld2F5Ijoia3lhLWVncmVzcy1vbmx5In0sInByaW5jaXBhbCI6eyJzdWIiOiJhbHBlckBjcy5leGFtcGxlLmVkdSIsImlkcCI6Imh0dHBzOi8vc3NvLmV4YW1wbGUuZWR1IiwiYXV0aF90aW1lIjoxNzk4MTMzMjk4LCJvcmciOiJoYWNldHRlcGUtY3MvZGVzaWduLXRlYW0ifSwidmlzYSI6eyJob3N0cyI6WyJzaG9wLmV4YW1wbGUuY29tIiwiYXBpLmxsbS5leGFtcGxlIl0sImFjdGlvbnMiOlt7Im5hbWUiOiJjYXRhbG9nLnJlYWQifSx7Im5hbWUiOiJvcmRlci5jcmVhdGUiLCJwZXJfcmVxdWVzdCI6eyJ2YWx1ZSI6NTAwLCJjdXJyZW5jeSI6IlRSWSJ9LCJ0b3RhbCI6eyJ2YWx1ZSI6MTAwMCwiY3VycmVuY3kiOiJUUlkifSwiYXBwcm92YWxfYWJvdmUiOnsidmFsdWUiOjMwMCwiY3VycmVuY3kiOiJUUlkifX1dfSwicGFyZW50IjpudWxsLCJzdGF0dXMiOiJodHRwczovL3BhLmt5YS5kZXYvc3RhdHVzL3BwXzZmYmQwZDE4In19.hLIVL1Ts5ZVohcPJZ7Twknu96GgH56usrK6yAp_-SL_6Pl5k3U4QRXVSMaUlg6E280Yf0XFPNbuJBX-fCoiTAQ"
+      },
+      "body" : "{\"item\":\"usb-c-cable\",\"qty\":2,\"amount\":180}"
+    },
+    "request_digest" : "sha-256=:qV5poGnJql6yJIDj0yavlDZJWUc4/6Oqvqu/v1OTLFE=:",
+    "action" : "order.create",
+    "amount" : "180",
+    "currency" : "TRY",
+    "expect" : {
+      "status" : 403,
+      "code" : "delegation-invalid"
+    }
+  }, {
+    "name" : "sub-task of a revoked parent",
+    "request" : {
+      "method" : "POST",
+      "authority" : "shop.example.com",
+      "path" : "/api/orders",
+      "query" : null,
+      "headers" : {
+        "signature-agent" : "\"https://pa.kya.dev\"",
+        "kya-passport" : "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCIsImtpZCI6Imp1dDVTdG5kTF9nYk1OWXduWEZ1UnBRTjYwSXQ0MFFMUTUxVkQtWk1nSncifQ.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJzdWIiOiJzcGlmZmU6Ly9reWEuZGV2L25zL2RlZmF1bHQvdGFzay9zaG9wLTdmM2EiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoicHBfMWU0MGRjYTYiLCJpYXQiOjE3OTgxMzM4OTgsIm5iZiI6MTc5ODEzMzg5OCwiZXhwIjoxNzk4MTQxMDk4LCJjbmYiOnsiandrIjp7Imt0eSI6Ik9LUCIsImNydiI6IkVkMjU1MTkiLCJ4IjoiOGR0a3IzS3NLa01WcWZJNGV0bS1HaEhVdC1peEloYjBHbjVxeXJ1UEtNUSIsImtpZCI6InRGMjNMTWo0UUFuY2p4cS1vN0VQWjEta2tUbDhlZXJkWFRRazk2VzJkd0UifX0sImt5YSI6eyJ2ZXIiOiIwLjIiLCJ0YXNrIjp7ImF0ZXNwYWNlIjoiZGVmYXVsdCIsIm5hbWUiOiJzaG9wLTdmM2EiLCJnYXRld2F5Ijoia3lhLWVncmVzcy1vbmx5In0sInByaW5jaXBhbCI6eyJzdWIiOiJhbHBlckBjcy5leGFtcGxlLmVkdSIsImlkcCI6Imh0dHBzOi8vc3NvLmV4YW1wbGUuZWR1IiwiYXV0aF90aW1lIjoxNzk4MTMzMjk4LCJvcmciOiJoYWNldHRlcGUtY3MvZGVzaWduLXRlYW0ifSwidmlzYSI6eyJob3N0cyI6WyJzaG9wLmV4YW1wbGUuY29tIiwiYXBpLmxsbS5leGFtcGxlIl0sImFjdGlvbnMiOlt7Im5hbWUiOiJjYXRhbG9nLnJlYWQifSx7Im5hbWUiOiJvcmRlci5jcmVhdGUiLCJwZXJfcmVxdWVzdCI6eyJ2YWx1ZSI6NTAwLCJjdXJyZW5jeSI6IlRSWSJ9LCJ0b3RhbCI6eyJ2YWx1ZSI6MTAwMCwiY3VycmVuY3kiOiJUUlkifSwiYXBwcm92YWxfYWJvdmUiOnsidmFsdWUiOjMwMCwiY3VycmVuY3kiOiJUUlkifX1dfSwicGFyZW50IjoicHBfNWY4NjkzNzgiLCJzdGF0dXMiOiJodHRwczovL3BhLmt5YS5kZXYvc3RhdHVzL3BwXzFlNDBkY2E2In19.rQvC9NOGTaUq8k85WOV0c5Z8d52qGA84-cujq1z9ZSieQwieyvKsttY_o6yShkUKeX28ts0eEA19D-cS0t9XAA",
+        "content-digest" : "sha-256=:1kkRLdU8U+XMPcexbsTKtU/6UmjqBLHQG6rCewtum90=:",
+        "signature-input" : "sig1=(\"@method\" \"@authority\" \"@path\" \"signature-agent\" \"kya-passport\" \"content-digest\");created=1798133898;expires=1798133958;keyid=\"tF23LMj4QAncjxq-o7EPZ1-kkTl8eerdXTQk96W2dwE\";nonce=\"3d4f5080-22e3-45b3-afc4-6d907e0705bc\";tag=\"web-bot-auth\"",
+        "signature" : "sig1=:bwQfqyPCW/mOHs4YCeJk+CDSdwTmedAlZnxsC484Ko6poHCKZVPg5WRAJ42hh3vvdgbr2nNouLSrFjcCOfdxAw==:",
+        "kya-parent-passports" : "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCIsImtpZCI6Imp1dDVTdG5kTF9nYk1OWXduWEZ1UnBRTjYwSXQ0MFFMUTUxVkQtWk1nSncifQ.eyJpc3MiOiJodHRwczovL3BhLmt5YS5kZXYiLCJzdWIiOiJzcGlmZmU6Ly9reWEuZGV2L25zL2RlZmF1bHQvdGFzay9zaG9wLTdmM2EiLCJhdWQiOiJreWE6cmVseWluZy1wYXJ0aWVzIiwianRpIjoicHBfNWY4NjkzNzgiLCJpYXQiOjE3OTgxMzM4OTgsIm5iZiI6MTc5ODEzMzg5OCwiZXhwIjoxNzk4MTQxMDk4LCJjbmYiOnsiandrIjp7Imt0eSI6Ik9LUCIsImNydiI6IkVkMjU1MTkiLCJ4IjoiM1RIYUFMNG5YVTgxZ1lCcVEyalZpcWlHVUdVYldsek9OMnYxdHJmd1RicyIsImtpZCI6IjBJZ3pjRnRCbDFQYmZpWHg5YWhWZEdIdWZUVXpKTC1mSzBCb0hycy00SHcifX0sImt5YSI6eyJ2ZXIiOiIwLjIiLCJ0YXNrIjp7ImF0ZXNwYWNlIjoiZGVmYXVsdCIsIm5hbWUiOiJzaG9wLTdmM2EiLCJnYXRld2F5Ijoia3lhLWVncmVzcy1vbmx5In0sInByaW5jaXBhbCI6eyJzdWIiOiJhbHBlckBjcy5leGFtcGxlLmVkdSIsImlkcCI6Imh0dHBzOi8vc3NvLmV4YW1wbGUuZWR1IiwiYXV0aF90aW1lIjoxNzk4MTMzMjk4LCJvcmciOiJoYWNldHRlcGUtY3MvZGVzaWduLXRlYW0ifSwidmlzYSI6eyJob3N0cyI6WyJzaG9wLmV4YW1wbGUuY29tIiwiYXBpLmxsbS5leGFtcGxlIl0sImFjdGlvbnMiOlt7Im5hbWUiOiJjYXRhbG9nLnJlYWQifSx7Im5hbWUiOiJvcmRlci5jcmVhdGUiLCJwZXJfcmVxdWVzdCI6eyJ2YWx1ZSI6NTAwLCJjdXJyZW5jeSI6IlRSWSJ9LCJ0b3RhbCI6eyJ2YWx1ZSI6MTAwMCwiY3VycmVuY3kiOiJUUlkifSwiYXBwcm92YWxfYWJvdmUiOnsidmFsdWUiOjMwMCwiY3VycmVuY3kiOiJUUlkifX1dfSwicGFyZW50IjpudWxsLCJzdGF0dXMiOiJodHRwczovL3BhLmt5YS5kZXYvc3RhdHVzL3BwXzVmODY5Mzc4In19.ivnjyzerlZokDa3k-oCv6a0wi29RdvWdZu0F9K-lWupQVN9Q8cVZAZO-_k9et9QT1iMse7TkjLMBIlQz-3O2Aw"
+      },
+      "body" : "{\"item\":\"usb-c-cable\",\"qty\":2,\"amount\":180}"
+    },
+    "request_digest" : "sha-256=:qV5poGnJql6yJIDj0yavlDZJWUc4/6Oqvqu/v1OTLFE=:",
+    "action" : "order.create",
+    "amount" : "180",
+    "currency" : "TRY",
+    "expect" : {
+      "status" : 401,
+      "code" : "passport-revoked"
+    }
+  } ]
+}
