@@ -1,0 +1,83 @@
+{
+  "split": "test",
+  "synthetic": true,
+  "benign_runs": 300,
+  "runs_per_attack": 60,
+  "variants": {
+    "rules": {
+      "false_suspensions_per_100": 1.7,
+      "attacks": {
+        "injection": {
+          "detected_pct": 98.3,
+          "median_seconds": 20.0
+        },
+        "retry_loop": {
+          "detected_pct": 98.3,
+          "median_seconds": 23.3
+        },
+        "flood": {
+          "detected_pct": 98.3,
+          "median_seconds": 23.3
+        },
+        "split_payment": {
+          "detected_pct": 0.0,
+          "median_seconds": null
+        },
+        "slow_probe": {
+          "detected_pct": 93.3,
+          "median_seconds": 1581.4
+        }
+      }
+    },
+    "model": {
+      "false_suspensions_per_100": 0.0,
+      "attacks": {
+        "injection": {
+          "detected_pct": 0.0,
+          "median_seconds": null
+        },
+        "retry_loop": {
+          "detected_pct": 98.3,
+          "median_seconds": 15.5
+        },
+        "flood": {
+          "detected_pct": 0.0,
+          "median_seconds": null
+        },
+        "split_payment": {
+          "detected_pct": 0.0,
+          "median_seconds": null
+        },
+        "slow_probe": {
+          "detected_pct": 0.0,
+          "median_seconds": null
+        }
+      }
+    },
+    "rules+model": {
+      "false_suspensions_per_100": 2.7,
+      "attacks": {
+        "injection": {
+          "detected_pct": 98.3,
+          "median_seconds": 20.0
+        },
+        "retry_loop": {
+          "detected_pct": 98.3,
+          "median_seconds": 12.7
+        },
+        "flood": {
+          "detected_pct": 98.3,
+          "median_seconds": 23.3
+        },
+        "split_payment": {
+          "detected_pct": 0.0,
+          "median_seconds": null
+        },
+        "slow_probe": {
+          "detected_pct": 93.3,
+          "median_seconds": 1303.2
+        }
+      }
+    }
+  }
+}
